@@ -103,6 +103,43 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |
 | シナリオ | Scenario | | story chapter | |
+| 柴田まりあ / まりあ | Maria Shibata / Maria | | rival Deus, Angel Tsubaki | |
+| 聖 / ひじり | Hijiri | | Maria's frail younger brother | |
+| 有栖 / ありす | Arisu | | Madoka's younger sister, creator of Mao | Aris |
+| 藤崎円香 / 円香 | Madoka Fujisaki / Madoka | | Deus of Mao | |
+| 斉藤楓 / 楓 | Kaede Saito / Kaede | | Deus of Blanche | Saitou |
+| 城乃内最 / 最 | Sai Jonouchi / Sai | | Deus of Shirahime, the "Ice Machine" | Jounouchi |
+| 田中千歳 / 千歳 | Chitose Tanaka / Chitose | | tall Deus of Elaine | |
+| 稲田修二 / 修二 | Shuji Inada / Shuji | | Angelic Layer employee, Deus of SI174 | |
+| 瀬戸林子 / 林子 | Ringo Seto / Ringo | | idol and Deus of Ranga | |
+| シュウ | Shu | | three-time champion Deus | Shuu |
+| 夕子 | Yuko | | Hatoko's friend (speaker tag YUKO) | |
+| ひろみ | Hiromi | | operator assisting Ojiro | |
+| ナターシャ | Natasha | | Angel | |
+| アイスマシーン | Ice Machine | | epithet for Sai Jonouchi | |
+| ダンシングスタート | Dancing Start | | Ringo's battle call | |
+| エンジェリック、ファイト！ / エンジェリック！！ファイト！！ | Angelic Fight!! | | host's battle-start call | |
+| エンジェル、降臨！！ | Angel, descend!! | | standard summon call | |
+| エントリィーー！！　エンジェル！！ | Entryy!! Angel!! | | host's entry call | Entries!! Angels!! |
+| イーストコーナー / ウエストコーナー | East corner / West corner | | host's corner calls | |
+| 関西大会 | Kansai Tournament | | regional championship | |
+| 関東大会 | Kanto Tournament | | regional championship | |
+| 関東よせん | Kanto preliminaries / Kanto prelims | | Kanto preliminary rounds | |
+| ウンピョウ | Unpyo | | Angel built by Arisu and Madoka | |
+| モスドバーガー | Mosdo Burger | | burger shop | |
+| 王ちゃん | O-chan | | Shuko's nickname for Ojiro | |
+| つうしん対戦 | Link Battle | | two-player battle mode | |
+| つうしん対戦レイヤー | Link Battle Layer | | | |
+| 移動フェーズ | Move Phase | | battle phase | |
+| モジュール選択フェーズ | Module Pick Phase | | battle phase | |
+| リズムコンビネーション | Rhythm Combination | | battle tutorial term | |
+| レイヤーアウト | Layer Out | | battle term | |
+| ディフェンシブターン | Defense Turn | | battle phase | |
+| カウンターストライク | Counter Strike | | counter move | |
+| 返しぞくせい | Counter | | module attribute (Counter Module) | |
+| マイエンジェルストーリー | My Angel Story | | game mode | |
+| 男Ａ / 男Ｂ / 女Ａ / 女Ｂ | Man A / Man B / Woman A / Woman B | | crowd labels | |
+| 男の子Ａ / 男の子 | Boy A / Boy | | crowd labels | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -116,6 +153,15 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 | ウィザード | Wizard | | tutorial opponent | |
 | アンジェル? | | | | |
+| しのおどり / しのおどり２ | Dance of Death / Dance of Death 2 | | Mao's move | |
+| 風彩龍刃 | Windy Dragon Blade | | Ranga's special move | |
+| アストラルエミッション | Astral Emission | | Athena's special move | |
+| ローリングサンダー / ＣＴＲローリングサンダー | Rolling Thunder / CTR Rolling Thunder | | Suzuka's special move | |
+| ミドルキック | Middle Kick | | tutorial move | |
+| アッパーカット | Uppercut | | move | |
+| キャッチアンドスロー | Catch and Throw | | move | |
+| マジックガード | Magic Guard | | Wizard's move | |
+| レッグロックスロー | Leg Lock Throw | | move (CTR Leg Lock Throw) | |
 
 ## Decisions from earlier batches
 - (none yet; batches b001-b024 split into work/tl, unassigned)
