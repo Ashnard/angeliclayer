@@ -1221,108 +1221,108 @@ u051f74_12	u051f74	12	虎太郎	story	22	虎太郎：２回戦も　このちょ
 u051f74_13	u051f74	13	みさき	story	22	[f5]みさき：そやけどわたし　このちょうしで[n]　　　　ええんやろか・・・	[f5]MISAKI: But I wonder[n]  if I can keep this[n]  up like this...
 u051f74_14	u051f74	14	虎太郎	story	22	虎太郎：大丈夫だよ　じしんもてって	KOTARO: It is okay.[n]  Have confidence in[n]  yourself!
 u051f74_15	u051f74	15	みさき	story	22	みさき：だって勝ったのは　たまたま[n]　　　　運がよかったから・・・	MISAKI: Because I only[n]  won by chance. I was[n]  just lucky...
-u051f74_16	u051f74	16	虎太郎	story	22	虎太郎：運のよさも強さのうちだよ[n]　　　　鈴原のヒカルを信じるきもちが[n]　　　　勝負のながれをひきよせたのさ	
-u051f74_17	u051f74	17	みさき	story	22	[f1]みさき：ヒカルを信じるきもち・・・	
-u051f74_18	u051f74	18	鳩子	story	22	[x,6,12,$17,$15][g6,s3uuu]鳩子：さすがは、虎太郎ね	
-u051f74_19	u051f74	19	みさき	story	22	[wm][a6,0,16][af0,2,16][af5,2,16][s$67]みさき：な！	
-u051f74_20	u051f74	20	虎太郎	story	22	虎太郎：鳩子！　お兄ちゃんって　よべって[n]　　　　いってるだろ！！	
-u051f74_21	u051f74	21	鳩子	story	22	[br4]鳩子：いったでしょ　あなたも[n]　　　強くなるって	
-u051f74_22	u051f74	22	鳩子	story	22	鳩子：みさきは・・・・	
-u051f74_23	u051f74	23	虎太郎	story	22	虎太郎：コラ！　しつれいだろ[n]　　　　年上にむかって！！	
-u051f74_24	u051f74	24	みさき	story	22	みさき：ええんよ　エンジェリックレイヤーは[n]　　　　鳩子ちゃんのほうが　せんぱいやし[n]　　　　強いし	
-u051f74_25	u051f74	25	鳩子	story	22	鳩子：みさきは、エンジェリックレイヤーに[n]　　　とって一番大切なものを[n]　　　もってる・・・・	
-u051f74_26	u051f74	26	みさき	story	22	みさき：一番大切な・・・もの	
-u051f74_27	u051f74	27	鳩子	story	22	鳩子：エンジェルと一緒に[n]　　　強くなりたいっていう思いよ！	
-u051f74_28	u051f74	28	みさき	story	22	みさき：ヒカルと、一緒に・・・	
-u051f74_29	u051f74	29	一般人Ａ	story	22	一般人Ａ：小林鳩子だ！	
-u051f74_30	u051f74	30	一般人Ｂ	story	22	一般人Ｂ：鈴鹿のデウスの鳩子ちゃんだ！	
-u051f74_31	u051f74	31	鳩子	story	22	[g57,rrrd][g66,llll][wm][wt20][af6,2,16]鳩子：こんにちは	
-u051f74_32	u051f74	32	鳩子	story	22	[a6,0,16]鳩子：がんばってね、みさき！	
-u051f74_33	u051f74	33	鳩子	story	22	鳩子：いつか対戦をするときがきたら[n]　　　いいファイトをしましょう！！	
-u051f74_34	u051f74	34	一般人Ａ	story	22	[wt20][af6,2,16][br-][bl-]一般人Ａ：すいませんサイン下さい	
-u051f74_35	u051f74	35	一般人Ｂ	story	22	一般人Ｂ：試合がんばって下さい[n]　　　　　おうえんしてます	
-u051f74_36	u051f74	36	虎太郎	story	22	[wt30]虎太郎：こりゃぁ　しばらくかいほう[n]　　　　されないなぁ・・・	
-u051f74_37	u051f74	37	みさき	story	22	みさき：わたし　がんばるよ！鳩子ちゃんと[n]　　　　対戦できるようにっ！！	
+u051f74_16	u051f74	16	虎太郎	story	22	虎太郎：運のよさも強さのうちだよ[n]　　　　鈴原のヒカルを信じるきもちが[n]　　　　勝負のながれをひきよせたのさ	KOTARO: Luck is also[n]  strength. Faith in[n]  Hikaru won the day.
+u051f74_17	u051f74	17	みさき	story	22	[f1]みさき：ヒカルを信じるきもち・・・	[f1]MISAKI: My faith in[n]  Hikaru...
+u051f74_18	u051f74	18	鳩子	story	22	[x,6,12,$17,$15][g6,s3uuu]鳩子：さすがは、虎太郎ね	[x,6,12,$17,$15][g6,s3uuu]HATOKO: As expected of[n]  Kotaro.
+u051f74_19	u051f74	19	みさき	story	22	[wm][a6,0,16][af0,2,16][af5,2,16][s$67]みさき：な！	[wm][a6,0,16][af0,2,16][af5,2,16][s$67]MISAKI: Huh!?
+u051f74_20	u051f74	20	虎太郎	story	22	虎太郎：鳩子！　お兄ちゃんって　よべって[n]　　　　いってるだろ！！	KOTARO: Hatoko! I told[n]  you to call me big[n]  brother!!
+u051f74_21	u051f74	21	鳩子	story	22	[br4]鳩子：いったでしょ　あなたも[n]　　　強くなるって	[br4]HATOKO: I told you,[n]  you would get[n]  stronger too.
+u051f74_22	u051f74	22	鳩子	story	22	鳩子：みさきは・・・・	HATOKO: Misaki...
+u051f74_23	u051f74	23	虎太郎	story	22	虎太郎：コラ！　しつれいだろ[n]　　　　年上にむかって！！	KOTARO: Hey! That is[n]  rude to an elder!!
+u051f74_24	u051f74	24	みさき	story	22	みさき：ええんよ　エンジェリックレイヤーは[n]　　　　鳩子ちゃんのほうが　せんぱいやし[n]　　　　強いし	MISAKI: Fine! Hatoko[n]  is senior in Angelic[n]  Layer, and stronger.
+u051f74_25	u051f74	25	鳩子	story	22	鳩子：みさきは、エンジェリックレイヤーに[n]　　　とって一番大切なものを[n]　　　もってる・・・・	HATOKO: You have the[n]  most important thing[n]  for Angelic Layer...
+u051f74_26	u051f74	26	みさき	story	22	みさき：一番大切な・・・もの	MISAKI: The most[n]  important... thing.
+u051f74_27	u051f74	27	鳩子	story	22	鳩子：エンジェルと一緒に[n]　　　強くなりたいっていう思いよ！	HATOKO: It is the wish[n]  to grow stronger[n]  with your Angel!
+u051f74_28	u051f74	28	みさき	story	22	みさき：ヒカルと、一緒に・・・	MISAKI: Together with[n]  Hikaru...
+u051f74_29	u051f74	29	一般人Ａ	story	22	一般人Ａ：小林鳩子だ！	BYSTANDER A: It is[n]  Hatoko Kobayashi!
+u051f74_30	u051f74	30	一般人Ｂ	story	22	一般人Ｂ：鈴鹿のデウスの鳩子ちゃんだ！	BYSTANDER B: It is[n]  Hatoko, the Deus of[n]  Suzuka!
+u051f74_31	u051f74	31	鳩子	story	22	[g57,rrrd][g66,llll][wm][wt20][af6,2,16]鳩子：こんにちは	[g57,rrrd][g66,llll][wm][wt20][af6,2,16]HATOKO: Hello!
+u051f74_32	u051f74	32	鳩子	story	22	[a6,0,16]鳩子：がんばってね、みさき！	[a6,0,16]HATOKO: Do your best,[n]  Misaki!
+u051f74_33	u051f74	33	鳩子	story	22	鳩子：いつか対戦をするときがきたら[n]　　　いいファイトをしましょう！！	HATOKO: When the day[n]  comes, let us have a[n]  good fight!!
+u051f74_34	u051f74	34	一般人Ａ	story	22	[wt20][af6,2,16][br-][bl-]一般人Ａ：すいませんサイン下さい	[wt20][af6,2,16][br-][bl-]BYSTANDER A: Excuse[n]  me, please sign it!
+u051f74_35	u051f74	35	一般人Ｂ	story	22	一般人Ｂ：試合がんばって下さい[n]　　　　　おうえんしてます	BYSTANDER B: Do your[n]  best in the match![n]  We are all cheering!
+u051f74_36	u051f74	36	虎太郎	story	22	[wt30]虎太郎：こりゃぁ　しばらくかいほう[n]　　　　されないなぁ・・・	[wt30]KOTARO: Looks like she[n]  will not be free for[n]  a while, I bet...
+u051f74_37	u051f74	37	みさき	story	22	みさき：わたし　がんばるよ！鳩子ちゃんと[n]　　　　対戦できるようにっ！！	MISAKI: I will do my[n]  best! So I can fight[n]  Hatoko someday!!
 u051f74_38	u051f74	38		story	22	[db>]	
 u052828_00	u052828	0		story	22	[x,27,13,$22,$11]	
 u05283c_00	u05283c	0		story	22	[x,15,14,$1d,$0f][x,16,14,$1d,$0e][x,17,14,$1d,$10][x,18,14,$1d,$11]	
 u052880_00	u052880	0		story	22	[a15,0,16][a16,0,16][a17,0,16][a18,0,16][D0]	
 u0528a8_00	u0528a8	0		story	22	[wt10][db<]	
 u0528b4_00	u0528b4	0		story	22	[wt10][dw<]	
-u0528c0_00	u0528c0	0	？？？	story	22	[f7][bl14]？？？：ハイパワーがウリのバスケスか	
-u0528c0_01	u0528c0	1	？？？	story	22	[br13]？？？：相手にならないわね[n]　　　　あの小さいの・・・	
-u0528c0_02	u0528c0	2	？？？	story	22	[br-][bl-]？？？：そうでしょうか・・・	
-u0528c0_03	u0528c0	3	？？？	story	22	[af15,0,16][af16,0,16][wt50][af17,0,16][bl15]？？？：ね！	
-u0528c0_04	u0528c0	4	？？？	story	22	[br16]？？？：・・・・・・・・・・・・	
+u0528c0_00	u0528c0	0	？？？	story	22	[f7][bl14]？？？：ハイパワーがウリのバスケスか	[f7][bl14]???: So Vasquez is the[n]  one who boasts high[n]  power...
+u0528c0_01	u0528c0	1	？？？	story	22	[br13]？？？：相手にならないわね[n]　　　　あの小さいの・・・	[br13]???: She is no match.[n]  That small one is...
+u0528c0_02	u0528c0	2	？？？	story	22	[br-][bl-]？？？：そうでしょうか・・・	[br-][bl-]???: Is that so...
+u0528c0_03	u0528c0	3	？？？	story	22	[af15,0,16][af16,0,16][wt50][af17,0,16][bl15]？？？：ね！	[af15,0,16][af16,0,16][wt50][af17,0,16][bl15]???: Right!
+u0528c0_04	u0528c0	4	？？？	story	22	[br16]？？？：・・・・・・・・・・・・	[br16]???: ............
 u0528c0_05	u0528c0	5		story	22	[db>][br-][bl-]	
 u0529bc_00	u0529bc	0		story	22	[x,5,15,$16,$16][x,7,15,$15,$16]	
 u0529dc_00	u0529dc	0		story	22	[af5,6,16][af7,5,16]	
 u0529f0_00	u0529f0	0		story	22	[D0][af5,6,16][af7,5,16]	
-u052a08_00	u052a08	0	珠代	story	22	[bc5][f7]珠代：みさきちぃぃぃ！　やっちゃえぇぇぇ！	
+u052a08_00	u052a08	0	珠代	story	22	[bc5][f7]珠代：みさきちぃぃぃ！　やっちゃえぇぇぇ！	[bc5][f7]TAMAYO: Misakichiii![n]  Go for ittt!
 u052a08_01	u052a08	1		story	22	[bc-][db>]	
 u052a44_00	u052a44	0		story	22	[x,28,16,$15,$12]	
 u052a58_00	u052a58	0		story	22	[af28,2,16]	
-u052a64_00	u052a64	0	みさき	story	22	[f5]みさき：これが・・・つぎの相手[n]　　　　こんなんに勝てるんやろか・・・	
-u052a64_01	u052a64	1	鳩子	story	22	[f7][c4]鳩子：みさきは、エンジェリックレイヤーに[n]　　　とって一番大切なものを[n]　　　もってる・・・・	
-u052a64_02	u052a64	2	鳩子	story	22	鳩子：エンジェルと一緒に[n]　　　強くなりたいっていう思いよ！[c0]	
-u052a64_03	u052a64	3	みさき	story	22	[f4]みさき：勝とうねヒカル　勝ちつづければ[n]　　　　鳩子ちゃんと対戦できるよ！	
-u052a64_04	u052a64	4	スタッフ	story	22	[x,28,16,$14,$0f][af28,0,16][g28,dddr][wm][af28,2,16][f7]スタッフ：Ｅの８番　鈴原みさきさん[n]　　　　　レイヤーに向かって下さい	
-u052a64_05	u052a64	5	みさき	story	22	[a0,0,16][f1]みさき：はい	
-u052a64_06	u052a64	6		story	22	[f7][c4]試合の準備をしてレイヤーに向かいましょう	
+u052a64_00	u052a64	0	みさき	story	22	[f5]みさき：これが・・・つぎの相手[n]　　　　こんなんに勝てるんやろか・・・	[f5]MISAKI: So this is...[n]  the next opponent...[n]  Can I beat that...?
+u052a64_01	u052a64	1	鳩子	story	22	[f7][c4]鳩子：みさきは、エンジェリックレイヤーに[n]　　　とって一番大切なものを[n]　　　もってる・・・・	[f7][c4]HATOKO: You have the[n]  most important thing[n]  for Angelic Layer...
+u052a64_02	u052a64	2	鳩子	story	22	鳩子：エンジェルと一緒に[n]　　　強くなりたいっていう思いよ！[c0]	HATOKO: It is the wish[n]  to grow stronger[n]  with your Angel![c0]
+u052a64_03	u052a64	3	みさき	story	22	[f4]みさき：勝とうねヒカル　勝ちつづければ[n]　　　　鳩子ちゃんと対戦できるよ！	[f4]MISAKI: Let us win,[n]  Hikaru! Keep winning[n]  to fight Hatoko!
+u052a64_04	u052a64	4	スタッフ	story	22	[x,28,16,$14,$0f][af28,0,16][g28,dddr][wm][af28,2,16][f7]スタッフ：Ｅの８番　鈴原みさきさん[n]　　　　　レイヤーに向かって下さい	[x,28,16,$14,$0f][af28,0,16][g28,dddr][wm][af28,2,16][f7]STAFF: E-8, Misaki[n]  Suzuhara! Please go[n]  to the Layer.
+u052a64_05	u052a64	5	みさき	story	22	[a0,0,16][f1]みさき：はい	[a0,0,16][f1]MISAKI: Yes!
+u052a64_06	u052a64	6		story	22	[f7][c4]試合の準備をしてレイヤーに向かいましょう	[f7][c4]Get ready for your[n]  match and head to[n]  the Layer.
 u052a64_07	u052a64	7		story	22	[c0]	
-u052c70_00	u052c70	0		story	22	[f7][c4]試合の準備をしてレイヤーに向かいましょう	
+u052c70_00	u052c70	0		story	22	[f7][c4]試合の準備をしてレイヤーに向かいましょう	[f7][c4]Get ready for your[n]  match and head to[n]  the Layer.
 u052c70_01	u052c70	1		story	22	[c0]	
 u052ca4_00	u052ca4	0		story	22	[x,8,17,$28,$05][x,10,17,$18,$11][x,13,17,$28,$06][Z10]	
 u052cd8_00	u052cd8	0		story	22	[a10,4,16][D0]	
-u052ce8_00	u052ce8	0	いっちゃん	story	22	[x,8,17,$21,$11][Z8][wt60][g8,s3l][wm][x,13,17,$21,$11][g8,s3dlllllll][g13,s3ldllllll][wm][a8,2,16][a13,2,16][f7][br6]いっちゃん：尾形[c4]（おがた）[c0]、さっきのヒカルと[n]　　　　　　カタリナの試合、ちゃんと[n]　　　　　　ろくが　できたんやろうな？	
-u052ce8_01	u052ce8	1	尾形	story	22	[x,10,17,$18,$12][af10,2,16][a8,0,16][a13,0,16][bl8]尾形：バッチリですよチーフ！　でもヒカル[n]　　　だけで　いいんですか？	
-u052ce8_02	u052ce8	2	尾形	story	22	尾形：ほかにも強いエンジェルは[n]　　　たくさんいるのに	
-u052ce8_03	u052ce8	3	いっちゃん	story	22	いっちゃん：ええんや、ヒカルだけでエエ	
-u052ce8_04	u052ce8	4	尾形	story	22	尾形：この子　このあいだ　いそぎで[n]　　　エンジェルカードつくった子[n]　　　ですよねェ？？	
-u052ce8_05	u052ce8	5	尾形	story	22	尾形：だれなんです？　いったい？	
-u052ce8_06	u052ce8	6	いっちゃん	story	22	いっちゃん：あててみぃ～	
-u052ce8_07	u052ce8	7	藤森	story	22	[bl-][bl11]藤森：あ、そういえば[n]　　　わたしも思い出しました！	
-u052ce8_08	u052ce8	8	藤森	story	22	藤森：ピッフルプリンセスで三原チーフが[n]　　　つきっきりになって[n]　　　エンジェリックレイヤーを	
-u052ce8_09	u052ce8	9	藤森	story	22	藤森：おしえていた子、あの子ですよ[n]　　　お知り合いのかたですか？	
-u052ce8_10	u052ce8	10	尾形	story	22	[bl-][bl8]尾形：うーん・・・もしかしてチーフの[n]　　　かくし子とか？！	
-u052ce8_11	u052ce8	11	いっちゃん	story	22	[s$52]いっちゃん：ドアホ！[n]　　　　　　そないなワイドショーずきの[n]　　　　　　うっかりさんには・・・	
-u052ce8_12	u052ce8	12	いっちゃん	story	22	[s$4e]いっちゃん：罰ゲームや！	
-u052ce8_13	u052ce8	13	いっちゃん	story	22	いっちゃん：[c8]ミックスジュース買ってこい！[c0]	
-u052ce8_14	u052ce8	14	いっちゃん	story	22	[br-][bl-][a8,4,16][af10,3,32]いっちゃん：こどものころに　ようのんでた、[n]　　　　　　大阪のデパートの　あのあじ・・・	
-u052ce8_15	u052ce8	15	いっちゃん	story	22	いっちゃん：そこでしかのめへん、[n]　　　　　　あのミックスジュースやないと[n]　　　　　　あかんでー！！	
-u052ce8_16	u052ce8	16	尾形	story	22	尾形：お、大阪・・・ですか？　いまから？	
-u052ce8_17	u052ce8	17	いっちゃん	story	22	いっちゃん：そや、しんかんせんやったら[n]　　　　　　じゅうぶん　いって[n]　　　　　　かえってこれるやろ？	
-u052ce8_18	u052ce8	18	尾形	story	22	尾形：・・・	
-u052ce8_19	u052ce8	19	藤森	story	22	藤森：・・・・・	
-u052ce8_20	u052ce8	20	いっちゃん	story	22	いっちゃん：・・・	
-u052ce8_21	u052ce8	21	尾形	story	22	尾形：い、いってきま～す！！	
-u052ce8_22	u052ce8	22	いっちゃん	story	22	[g10,s5lllluuuurrrrrrrrrrrrdddr][wm][af10,2,16][wt20][D10][g8,l][g13,l][wm][x,8,17,$18,$11][g13,l][a8,5,16][wm][a13,2,16][wt40][bc6]いっちゃん：がんばりや	
-u052ce8_23	u052ce8	23	いっちゃん	story	22	いっちゃん：公式大会は、れんしゅうじゃ[n]　　　　　　わからんこと　じぶんに[n]　　　　　　おしえてくれるはずや・・・・	
+u052ce8_00	u052ce8	0	いっちゃん	story	22	[x,8,17,$21,$11][Z8][wt60][g8,s3l][wm][x,13,17,$21,$11][g8,s3dlllllll][g13,s3ldllllll][wm][a8,2,16][a13,2,16][f7][br6]いっちゃん：尾形[c4]（おがた）[c0]、さっきのヒカルと[n]　　　　　　カタリナの試合、ちゃんと[n]　　　　　　ろくが　できたんやろうな？	[x,8,17,$21,$11][Z8][wt60][g8,s3l][wm][x,13,17,$21,$11][g8,s3dlllllll][g13,s3ldllllll][wm][a8,2,16][a13,2,16][f7][br6]ICCHAN: Ogata[c4][c0], did you[n]  record the Hikaru vs[n]  Katarina match okay?
+u052ce8_01	u052ce8	1	尾形	story	22	[x,10,17,$18,$12][af10,2,16][a8,0,16][a13,0,16][bl8]尾形：バッチリですよチーフ！　でもヒカル[n]　　　だけで　いいんですか？	[x,10,17,$18,$12][af10,2,16][a8,0,16][a13,0,16][bl8]OGATA: Perfect, Chief![n]  But is Hikaru alone[n]  really okay...?
+u052ce8_02	u052ce8	2	尾形	story	22	尾形：ほかにも強いエンジェルは[n]　　　たくさんいるのに	OGATA: There are many[n]  other strong Angels[n]  out there, though...
+u052ce8_03	u052ce8	3	いっちゃん	story	22	いっちゃん：ええんや、ヒカルだけでエエ	ICCHAN: No problem![n]  Just Hikaru is fine.
+u052ce8_04	u052ce8	4	尾形	story	22	尾形：この子　このあいだ　いそぎで[n]　　　エンジェルカードつくった子[n]　　　ですよねェ？？	OGATA: She is the one[n]  you rushed an Angel[n]  Card for, right??
+u052ce8_05	u052ce8	5	尾形	story	22	尾形：だれなんです？　いったい？	OGATA: Who is she,[n]  anyway?
+u052ce8_06	u052ce8	6	いっちゃん	story	22	いっちゃん：あててみぃ～	ICCHAN: Take a guess~
+u052ce8_07	u052ce8	7	藤森	story	22	[bl-][bl11]藤森：あ、そういえば[n]　　　わたしも思い出しました！	[bl-][bl11]FUJIMORI: Ah, now I[n]  remember too!
+u052ce8_08	u052ce8	8	藤森	story	22	藤森：ピッフルプリンセスで三原チーフが[n]　　　つきっきりになって[n]　　　エンジェリックレイヤーを	FUJIMORI: At Piffle[n]Princess, Chief Mihara[n] taught Angelic Layer.
+u052ce8_09	u052ce8	9	藤森	story	22	藤森：おしえていた子、あの子ですよ[n]　　　お知り合いのかたですか？	FUJIMORI: The girl he[n]  taught, that is her![n]  Do you know her?
+u052ce8_10	u052ce8	10	尾形	story	22	[bl-][bl8]尾形：うーん・・・もしかしてチーフの[n]　　　かくし子とか？！	[bl-][bl8]OGATA: Hmm... is she[n]  the secret child of[n]  the Chief?!
+u052ce8_11	u052ce8	11	いっちゃん	story	22	[s$52]いっちゃん：ドアホ！[n]　　　　　　そないなワイドショーずきの[n]　　　　　　うっかりさんには・・・	[s$52]ICCHAN: You idiot![n]  Careless gossip show[n]  fan like you gets...
+u052ce8_12	u052ce8	12	いっちゃん	story	22	[s$4e]いっちゃん：罰ゲームや！	[s$4e]ICCHAN: This is a[n]  punishment game!
+u052ce8_13	u052ce8	13	いっちゃん	story	22	いっちゃん：[c8]ミックスジュース買ってこい！[c0]	ICCHAN: [c8]Go buy a mixed[n]  juice![c0]
+u052ce8_14	u052ce8	14	いっちゃん	story	22	[br-][bl-][a8,4,16][af10,3,32]いっちゃん：こどものころに　ようのんでた、[n]　　　　　　大阪のデパートの　あのあじ・・・	[br-][bl-][a8,4,16][af10,3,32]ICCHAN: Taste I drank[n]as a kid at that Osaka[n]  department store...
+u052ce8_15	u052ce8	15	いっちゃん	story	22	いっちゃん：そこでしかのめへん、[n]　　　　　　あのミックスジュースやないと[n]　　　　　　あかんでー！！	ICCHAN: It has to be[n]  that mixed juice you[n]  can only get there!!
+u052ce8_16	u052ce8	16	尾形	story	22	尾形：お、大阪・・・ですか？　いまから？	OGATA: O-Osaka...?[n]  You mean now?
+u052ce8_17	u052ce8	17	いっちゃん	story	22	いっちゃん：そや、しんかんせんやったら[n]　　　　　　じゅうぶん　いって[n]　　　　　　かえってこれるやろ？	ICCHAN: The Shinkansen[n]  lets you go and come[n]  back easily, right?
+u052ce8_18	u052ce8	18	尾形	story	22	尾形：・・・	OGATA: ...
+u052ce8_19	u052ce8	19	藤森	story	22	藤森：・・・・・	FUJIMORI: ...
+u052ce8_20	u052ce8	20	いっちゃん	story	22	いっちゃん：・・・	ICCHAN: ...
+u052ce8_21	u052ce8	21	尾形	story	22	尾形：い、いってきま～す！！	OGATA: I-I am off!!
+u052ce8_22	u052ce8	22	いっちゃん	story	22	[g10,s5lllluuuurrrrrrrrrrrrdddr][wm][af10,2,16][wt20][D10][g8,l][g13,l][wm][x,8,17,$18,$11][g13,l][a8,5,16][wm][a13,2,16][wt40][bc6]いっちゃん：がんばりや	[g10,s5lllluuuurrrrrrrrrrrrdddr][wm][af10,2,16][wt20][D10][g8,l][g13,l][wm][x,8,17,$18,$11][g13,l][a8,5,16][wm][a13,2,16][wt40][bc6]ICCHAN: Do your best.
+u052ce8_23	u052ce8	23	いっちゃん	story	22	いっちゃん：公式大会は、れんしゅうじゃ[n]　　　　　　わからんこと　じぶんに[n]　　　　　　おしえてくれるはずや・・・・	ICCHAN: The official[n]  meet is practice; it[n]  shows your flaws...
 u052ce8_24	u052ce8	24		story	22	[bc-][db>][Z0]	
 u0533f4_00	u0533f4	0		story	22	[x,0,18,$13,$18][x,23,18,$13,$0e]	
 u053414_00	u053414	0		story	22	[j0,-192,1][a0,6,16][a23,4,16]	
 u053430_00	u053430	0		story	22	[j0,-32,1][a0,6,16][a23,4,16]	
-u05344c_00	u05344c	0	司会者	story	22	[&0,0][f25][s$2b]司会者：イーストコーナー　デウス[n]　　　　鈴原みさき！エンジェル　ヒカル！	
-u05344c_01	u05344c	1	司会者	story	22	[s$2c]司会者：ウエストコーナー　デウス[n]　　　　山田知子！[c4]（やまだ　ともこ）[c0][n]　　　　エンジェル　バスケス！	
-u05344c_02	u05344c	2	司会者	story	22	[s$28]司会者：エントリィーー！！　エンジェル！！	
-u05344c_03	u05344c	3	みさき	story	22	[l0][f8][s$5e]みさき：天使の翼よ、[n]　　　　わたしとヒカルをいざなって！[n][wt240][s$5f]　　　　エンジェル、降臨！！	
+u05344c_00	u05344c	0	司会者	story	22	[&0,0][f25][s$2b]司会者：イーストコーナー　デウス[n]　　　　鈴原みさき！エンジェル　ヒカル！	[&0,0][f25][s$2b]HOST: East corner,[n] Deus Misaki Suzuhara![n]  Angel Hikaru!
+u05344c_01	u05344c	1	司会者	story	22	[s$2c]司会者：ウエストコーナー　デウス[n]　　　　山田知子！[c4]（やまだ　ともこ）[c0][n]　　　　エンジェル　バスケス！	[s$2c]HOST: West corner,[n]  Deus Tomoko Yamada![c4][c0][n]  Angel Vasquez!
+u05344c_02	u05344c	2	司会者	story	22	[s$28]司会者：エントリィーー！！　エンジェル！！	[s$28]HOST: Entryy!! Angel!!
+u05344c_03	u05344c	3	みさき	story	22	[l0][f8][s$5e]みさき：天使の翼よ、[n]　　　　わたしとヒカルをいざなって！[n][wt240][s$5f]　　　　エンジェル、降臨！！	[l0][f8][s$5e]MISAKI: Angel wings,[n] beckon me and Hikaru![n][wt240][s$5f]  Angel, descend!!
 u05344c_04	u05344c	4		story	22		
-u0535bc_00	u0535bc	0	知子	story	22	[l4][fl12][s$88]知子：抵抗はむいみだ、[n]　　　じゅうりんせよバスケス！[n][wt190][s$89]　　　エンジェル、降臨！！	
+u0535bc_00	u0535bc	0	知子	story	22	[l4][fl12][s$88]知子：抵抗はむいみだ、[n]　　　じゅうりんせよバスケス！[n][wt190][s$89]　　　エンジェル、降臨！！	[l4][fl12][s$88]TOMOKO: It is futile![n]  Trample, Vasquez![n][wt190][s$89]  Angel, descend!!
 u0535bc_01	u0535bc	1		story	22		
 u05362c_00	u05362c	0		story	22	[Bf9][wt70][B$1][$4]	
-u053640_00	u053640	0	司会者	story	22	[&0,1][B$a][f25][s$df]司会者：勝者「鈴原みさき」！！	
-u053640_01	u053640	1		story	22	[f7][v$0][s$ce][c4]ヒカルはレベルが上がった[c0]	
+u053640_00	u053640	0	司会者	story	22	[&0,1][B$a][f25][s$df]司会者：勝者「鈴原みさき」！！	[&0,1][B$a][f25][s$df]HOST: The winner is[n]  "Misaki Suzuhara"!!
+u053640_01	u053640	1		story	22	[f7][v$0][s$ce][c4]ヒカルはレベルが上がった[c0]	[f7][v$0][s$ce][c4]Hikaru leveled up![c0]
 u053640_02	u053640	2		story	22	[v$d4][dw>]	
-u0536a8_00	u0536a8	0	司会者	story	22	[&0,1][B$a][f25][s$df]司会者：勝者「山田知子」！！	
+u0536a8_00	u0536a8	0	司会者	story	22	[&0,1][B$a][f25][s$df]司会者：勝者「山田知子」！！	[&0,1][B$a][f25][s$df]HOST: The winner is[n]  "Tomoko Yamada"!!
 u0536a8_01	u0536a8	1		story	22	[dw>]	
 u0536e0_00	u0536e0	0		story	22	[D0]	
 u0536e4_00	u0536e4	0		story	22	[db<][f7]	
 u0536ec_00	u0536ec	0		story	22	[wt40][db>]	
-u0536f8_00	u0536f8	0	スタッフ	story	22	[f1]スタッフ：試合がんばって下さい	
-u0536f8_01	u0536f8	1	みさき	story	22	みさき：はい！	
+u0536f8_00	u0536f8	0	スタッフ	story	22	[f1]スタッフ：試合がんばって下さい	[f1]STAFF: Do your best in[n]  the match!
+u0536f8_01	u0536f8	1	みさき	story	22	みさき：はい！	MISAKI: Yes!
 u0536f8_02	u0536f8	2		story	22		
-u05372c_00	u05372c	0	受付	story	22	[f1]受付：試合がんばってくださいね	
-u05372c_01	u05372c	1	みさき	story	22	みさき：はい！	
+u05372c_00	u05372c	0	受付	story	22	[f1]受付：試合がんばってくださいね	[f1]RECEPTION: Do your[n]  best in the match!
+u05372c_01	u05372c	1	みさき	story	22	みさき：はい！	MISAKI: Yes!
 u05372c_02	u05372c	2		story	22		
 u053760_00	u053760	0		story	22	[f1]	
 u053764_00	u053764	0		story	22	[db>]	
@@ -1330,22 +1330,22 @@ u053770_00	u053770	0		story	22	[x,0,1,$1e,$0e][B$6]
 u053784_00	u053784	0		story	22	[a0,0,16]	
 u053790_00	u053790	0		story	22	[db<]	
 u053798_00	u053798	0		story	22	[dw<]	
-u0537a0_00	u0537a0	0	みさき	story	22	[f1]みさき：きょうは試合、ごごからやから[n]　　　　じかんも　すこしあるし・・・	
-u0537a0_01	u0537a0	1	みさき	story	22	みさき：ピッフルプリンセスで　れんしゅう[n]　　　　したほうが　ええやろな	
+u0537a0_00	u0537a0	0	みさき	story	22	[f1]みさき：きょうは試合、ごごからやから[n]　　　　じかんも　すこしあるし・・・	[f1]MISAKI: The match is[n]  this afternoon, so I[n]  have some time...
+u0537a0_01	u0537a0	1	みさき	story	22	みさき：ピッフルプリンセスで　れんしゅう[n]　　　　したほうが　ええやろな	MISAKI: Maybe I should[n]  practice at Piffle[n]  Princess.
 u0537a0_02	u0537a0	2		story	22		
-u05383c_00	u05383c	0		story	22	[f7][c4]準備が出来たら　大会会場へ[n]エントリーをおこないに[n]向かいましょう[c0]	
+u05383c_00	u05383c	0		story	22	[f7][c4]準備が出来たら　大会会場へ[n]エントリーをおこないに[n]向かいましょう[c0]	[f7][c4]When you are ready,[n]go to the tournament[n]hall and sign up.[c0]
 u05383c_01	u05383c	1		story	22		
 u05388c_00	u05388c	0		story	22	[o1]	
 u053898_00	u053898	0		story	22	[B$6][af0,3,16]	
-u0538ac_00	u0538ac	0		story	22	　ピッフルプリンセス	
-u0538c4_00	u0538c4	0		story	22	　エリオル学園	
-u0538d4_00	u0538d4	0		story	22	　大会会場	
+u0538ac_00	u0538ac	0		story	22	　ピッフルプリンセス	 Piffle Princess
+u0538c4_00	u0538c4	0		story	22	　エリオル学園	 Eriol Academy
+u0538d4_00	u0538d4	0		story	22	　大会会場	 Tournament Hall
 u0538f0_00	u0538f0	0		story	22	[db>][Bf9][wt70][B$6]	
 u053904_00	u053904	0		story	22	[db>][Bf9][wt70][B$c]	
 u053918_00	u053918	0		story	22	[db>][Bf9][wt70][B$11]	
 u05392c_00	u05392c	0		story	22	[db>][Bf9][wt70][B$a]	
 u053940_00	u053940	0		story	22	[g0,u]	
-u053948_00	u053948	0		story	22	　じたく	
+u053948_00	u053948	0		story	22	　じたく	 Home
 u053964_00	u053964	0		story	22	[g0,r]	
 u05396c_00	u05396c	0		story	22	[x,27,6,$20,$0f]	
 u05397c_00	u05397c	0		story	22	[a27,0,16]	
@@ -1353,60 +1353,60 @@ u053988_00	u053988	0		story	22	[x,27,7,$24,$14]
 u053998_00	u053998	0		story	22	[x,19,7,$1c,$12][x,20,7,$17,$12][x,22,7,$12,$12]	
 u0539c8_00	u0539c8	0		story	22	[af19,0,16][af20,0,16][af22,0,16]	
 u0539e8_00	u0539e8	0		story	22	[B$c][x,19,7,$1c,$12][x,20,7,$17,$12][x,22,7,$12,$12][af19,0,16][af20,0,16][af22,0,16][g0,l]	
-u053a40_00	u053a40	0		story	22	[f7][v$d4][s$ce]エンジェルポイント[c8]１０[c0]かくとく！！	
+u053a40_00	u053a40	0		story	22	[f7][v$d4][s$ce]エンジェルポイント[c8]１０[c0]かくとく！！	[f7][v$d4][s$ce]You got[c8] 10[c0] Angel[n]Points!!
 u053a40_01	u053a40	1		story	22	[v$d4]	
-u053a90_00	u053a90	0	岬	story	22	[x,78,8,$28,$16][f1]岬：おい、　鈴原[g78,s4llllllllllllu]	
-u053a90_01	u053a90	1	岬	story	22	[wm][bc25]岬：お前・・・エンジェリックレイヤー[n]　　やってるのか？	
-u053a90_02	u053a90	2	みさき	story	22	みさき：な・・・う、うんやっとるよ	
-u053a90_03	u053a90	3	岬	story	22	岬：ちぇ、オレのまねばっかじゃんか、[n]　　まねすんな！	
-u053a90_04	u053a90	4	みさき	story	22	[f2][s$68]みさき：なー	
+u053a90_00	u053a90	0	岬	story	22	[x,78,8,$28,$16][f1]岬：おい、　鈴原[g78,s4llllllllllllu]	[x,78,8,$28,$16][f1]RYO: Hey, Suzuhara![g78,s4llllllllllllu]
+u053a90_01	u053a90	1	岬	story	22	[wm][bc25]岬：お前・・・エンジェリックレイヤー[n]　　やってるのか？	[wm][bc25]RYO: Hey... are you[n]  into Angelic Layer?
+u053a90_02	u053a90	2	みさき	story	22	みさき：な・・・う、うんやっとるよ	MISAKI: Huh...? Y-yes,[n]  I am playing it.
+u053a90_03	u053a90	3	岬	story	22	岬：ちぇ、オレのまねばっかじゃんか、[n]　　まねすんな！	RYO: Tch, you are just[n]  copying me! Stop[n]  copying me!
+u053a90_04	u053a90	4	みさき	story	22	[f2][s$68]みさき：なー	[f2][s$68]MISAKI: Whaa!?
 u053a90_05	u053a90	5		story	22	[bc-][g78,s4dllllllllll][wm][D78]	
-u053b9c_00	u053b9c	0	岬	story	22	[x,78,8,$1a,$16][f1]岬：おい、　鈴原[g78,s4rrrrrrrrrrrru]	
-u053b9c_01	u053b9c	1	岬	story	22	[wm][bc25]岬：お前・・・エンジェリックレイヤー[n]　　やってるのか？	
-u053b9c_02	u053b9c	2	みさき	story	22	みさき：な・・・う、うんやっとるよ	
-u053b9c_03	u053b9c	3	岬	story	22	岬：ちぇ、オレのまねばっかじゃんか、[n]　　まねすんな！	
-u053b9c_04	u053b9c	4	みさき	story	22	[f2][s$68]みさき：なー	
+u053b9c_00	u053b9c	0	岬	story	22	[x,78,8,$1a,$16][f1]岬：おい、　鈴原[g78,s4rrrrrrrrrrrru]	[x,78,8,$1a,$16][f1]RYO: Hey, Suzuhara![g78,s4rrrrrrrrrrrru]
+u053b9c_01	u053b9c	1	岬	story	22	[wm][bc25]岬：お前・・・エンジェリックレイヤー[n]　　やってるのか？	[wm][bc25]RYO: Hey... are you[n]  into Angelic Layer?
+u053b9c_02	u053b9c	2	みさき	story	22	みさき：な・・・う、うんやっとるよ	MISAKI: Huh...? Y-yes,[n]  I am playing it.
+u053b9c_03	u053b9c	3	岬	story	22	岬：ちぇ、オレのまねばっかじゃんか、[n]　　まねすんな！	RYO: Tch, you are just[n]  copying me! Stop[n]  copying me!
+u053b9c_04	u053b9c	4	みさき	story	22	[f2][s$68]みさき：なー	[f2][s$68]MISAKI: Whaa!?
 u053b9c_05	u053b9c	5		story	22	[bc-][g78,s4dllllllllll][wm][D78]	
 u053ca8_00	u053ca8	0		story	22	[x,5,9,$28,$05][x,7,9,$28,$06][x,29,9,$15,$0f][x,30,9,$1a,$16][x,33,9,$1e,$0f][x,34,9,$1e,$10]	
 u053d04_00	u053d04	0		story	22	[x,29,9,$15,$0f][x,30,9,$1a,$16]	
 u053d24_00	u053d24	0		story	22	[B$11][j16,-32,1][a0,7,16][af29,2,16][a30,2,16][a33,0,16][a34,0,16]	
 u053d64_00	u053d64	0		story	22	[af29,2,16][a30,2,16]	
-u053d78_00	u053d78	0	みさき	story	22	[f5]みさき：鳩子ちゃんの　あの　ことば・・・[n]　　　　どういう　いみなんやろ	
-u053d78_01	u053d78	1	珠代	story	22	[t][x,7,9,$15,$17][g7,u][wm][x,5,9,$15,$17][g7,uuuuuurrrr][g5,uuuuuuurrr][wm][af5,0,16][af7,0,16][wt40][bl5]珠代：も～う　みさきちったら[n]　　　強い、強い、向かうところ[n]　　　テキなしって　かんじだね	
-u053d78_02	u053d78	2	みさき	story	22	[f2]みさき：なー　そんな	
-u053d78_03	u053d78	3	虎太郎	story	22	[br3]虎太郎：でも、ホントすごいよ鈴原[n]　　　　まだエンジェリックレイヤー始めて[n]　　　　すこししか　たってないのに	
-u053d78_04	u053d78	4	みさき	story	22	[f1]みさき：うん、わたしもこんなに[n]　　　　勝てるなんて思ってなかった	
-u053d78_05	u053d78	5	女子Ａ	story	22	[br-][bl-][g33,s3dd][g34,s3dd][wm][a33,0,16][a34,0,16]女子Ａ：まぐれでしょう？[n]　　　　たまたま勝っただけじゃないの？	
-u053d78_06	u053d78	6	女子Ｂ	story	22	女子Ｂ：あんまりいいきに　なんないでよね！	
-u053d78_07	u053d78	7	珠代	story	22	[af5,2,16][af7,2,16][wt20][g7,s3rrrrr][wm][af7,0,16][a33,2,16][a34,2,16][bc5]珠代：あんたたち！[n]　　　そういう　いいかたはないでしょうが！	
-u053d78_08	u053d78	8	珠代	story	22	珠代：みさきにあやまりなよ	
-u053d78_09	u053d78	9	みさき	story	22	[f2]みさき：た、珠代ちゃん・・	
-u053d78_10	u053d78	10	珠代	story	22	珠代：さっさと　あやまりな！！	
-u053d78_11	u053d78	11	女子Ｂ	story	22	[bc-][a33,0,16][a34,0,16]女子Ｂ：うん・・	
-u053d78_12	u053d78	12	女子Ａ	story	22	女子Ａ：ごめん・・	
-u053d78_13	u053d78	13	みさき	story	22	[g0,d][wm][af0,2,16][f3]みさき：なーー！　ぜんぜんへいき	
-u053d78_14	u053d78	14	珠代	story	22	[a7,1,16]珠代：な　ちょっと、みさきち～！	
-u053d78_15	u053d78	15	みさき	story	22	[f1]みさき：そんな　きに　せんといて	
-u053d78_16	u053d78	16	女子Ｂ	story	22	女子Ｂ：・・・・・・・	
-u053d78_17	u053d78	17	女子Ａ	story	22	女子Ａ：・・・・・・・	
-u053d78_18	u053d78	18	虎太郎	story	22	[g33,s4ddddrrd][g34,s4dddddrr][wm][D33][g34,d][wm][D34][af5,0,16][wt15]虎太郎：鈴原、	
-u053d78_19	u053d78	19	虎太郎	story	22	[a0,2,16][wt10][bc3]虎太郎：オレはこのあと　ちょっと[n]　　　　ようじがあるから　先にいくな	
-u053d78_20	u053d78	20	珠代	story	22	[bc-][a5,0,16][g5,lllddddddd][wm][D5][wt20][af7,0,16][g7,s4dddlllll][wm][af0,2,16][wm10][bc5]珠代：なんでかな～　みさきちは　あんな[n]　　　いいかたされて　くやしくないわけ？	
-u053d78_21	u053d78	21	みさき	story	22	みさき：え、うん	
-u053d78_22	u053d78	22	珠代	story	22	珠代：あっそ・・	
-u053d78_23	u053d78	23	みさき	story	22	みさき：わたし　あんまり　くやしいって[n]　　　　いう　きもちになったことなくて・・	
-u053d78_24	u053d78	24	みさき	story	22	[f5]みさき：人とあらそったりするの[n]　　　　すきじゃないし・・	
-u053d78_25	u053d78	25	みさき	story	22	[f1]みさき：いままでホンキで　ああしたいとか、[n]　　　　こうなりたいとか、思ったこと[n]　　　　ないからな・・	
-u053d78_26	u053d78	26	珠代	story	22	珠代：ってことは、エンジェリックレイヤーと[n]　　　おなじように人生負けしらずかい	
-u053d78_27	u053d78	27	珠代	story	22	珠代：ああ！　もうこんなじかん！[n]　　　きょうはちょっと　ようじがあるから[n]　　　これで、ごめんね　みさきち	
-u053d78_28	u053d78	28	みさき	story	22	[f6]みさき：かまへんよ、珠代ちゃん　じかんが[n]　　　　できたら試合見に来てね	
-u053d78_29	u053d78	29	珠代	story	22	珠代：うん、ぜったい　おうえんにいくよ[n]　　　じゃあね～	
+u053d78_00	u053d78	0	みさき	story	22	[f5]みさき：鳩子ちゃんの　あの　ことば・・・[n]　　　　どういう　いみなんやろ	[f5]MISAKI: What did[n]  Hatoko mean by those[n]  words...?
+u053d78_01	u053d78	1	珠代	story	22	[t][x,7,9,$15,$17][g7,u][wm][x,5,9,$15,$17][g7,uuuuuurrrr][g5,uuuuuuurrr][wm][af5,0,16][af7,0,16][wt40][bl5]珠代：も～う　みさきちったら[n]　　　強い、強い、向かうところ[n]　　　テキなしって　かんじだね	[t][x,7,9,$15,$17][g7,u][wm][x,5,9,$15,$17][g7,uuuuuurrrr][g5,uuuuuuurrr][wm][af5,0,16][af7,0,16][wt40][bl5]TAMAYO: Oh, Misakichi![n]  Strong, strong! You[n]  are unbeatable, huh!
+u053d78_02	u053d78	2	みさき	story	22	[f2]みさき：なー　そんな	[f2]MISAKI: Huh? No way...
+u053d78_03	u053d78	3	虎太郎	story	22	[br3]虎太郎：でも、ホントすごいよ鈴原[n]　　　　まだエンジェリックレイヤー始めて[n]　　　　すこししか　たってないのに	[br3]KOTARO: You are great,[n]  Suzuhara! You just[n]  began Angelic Layer!
+u053d78_04	u053d78	4	みさき	story	22	[f1]みさき：うん、わたしもこんなに[n]　　　　勝てるなんて思ってなかった	[f1]MISAKI: Yes. I never[n]  thought I could win[n]  this much!
+u053d78_05	u053d78	5	女子Ａ	story	22	[br-][bl-][g33,s3dd][g34,s3dd][wm][a33,0,16][a34,0,16]女子Ａ：まぐれでしょう？[n]　　　　たまたま勝っただけじゃないの？	[br-][bl-][g33,s3dd][g34,s3dd][wm][a33,0,16][a34,0,16]GIRL A: That was luck,[n]  right? You only won[n]  by pure chance?
+u053d78_06	u053d78	6	女子Ｂ	story	22	女子Ｂ：あんまりいいきに　なんないでよね！	GIRL B: Do not get too[n]  full of yourself!
+u053d78_07	u053d78	7	珠代	story	22	[af5,2,16][af7,2,16][wt20][g7,s3rrrrr][wm][af7,0,16][a33,2,16][a34,2,16][bc5]珠代：あんたたち！[n]　　　そういう　いいかたはないでしょうが！	[af5,2,16][af7,2,16][wt20][g7,s3rrrrr][wm][af7,0,16][a33,2,16][a34,2,16][bc5]TAMAYO: Hey, you two![n]  How can you talk to[n]  her like that?!
+u053d78_08	u053d78	8	珠代	story	22	珠代：みさきにあやまりなよ	TAMAYO: Apologize to[n]  Misaki!
+u053d78_09	u053d78	9	みさき	story	22	[f2]みさき：た、珠代ちゃん・・	[f2]MISAKI: Ta, Tamayo...
+u053d78_10	u053d78	10	珠代	story	22	珠代：さっさと　あやまりな！！	TAMAYO: Apologize[n]  right now!!
+u053d78_11	u053d78	11	女子Ｂ	story	22	[bc-][a33,0,16][a34,0,16]女子Ｂ：うん・・	[bc-][a33,0,16][a34,0,16]GIRL B: Okay...
+u053d78_12	u053d78	12	女子Ａ	story	22	女子Ａ：ごめん・・	GIRL A: Sorry...
+u053d78_13	u053d78	13	みさき	story	22	[g0,d][wm][af0,2,16][f3]みさき：なーー！　ぜんぜんへいき	[g0,d][wm][af0,2,16][f3]MISAKI: No, no! It is[n]  totally okay!
+u053d78_14	u053d78	14	珠代	story	22	[a7,1,16]珠代：な　ちょっと、みさきち～！	[a7,1,16]TAMAYO: Hey, wait a[n]  second, Misakichi~!
+u053d78_15	u053d78	15	みさき	story	22	[f1]みさき：そんな　きに　せんといて	[f1]MISAKI: Do not worry[n]  about it!
+u053d78_16	u053d78	16	女子Ｂ	story	22	女子Ｂ：・・・・・・・	GIRL B: ...
+u053d78_17	u053d78	17	女子Ａ	story	22	女子Ａ：・・・・・・・	GIRL A: ...
+u053d78_18	u053d78	18	虎太郎	story	22	[g33,s4ddddrrd][g34,s4dddddrr][wm][D33][g34,d][wm][D34][af5,0,16][wt15]虎太郎：鈴原、	[g33,s4ddddrrd][g34,s4dddddrr][wm][D33][g34,d][wm][D34][af5,0,16][wt15]KOTARO: Suzuhara,
+u053d78_19	u053d78	19	虎太郎	story	22	[a0,2,16][wt10][bc3]虎太郎：オレはこのあと　ちょっと[n]　　　　ようじがあるから　先にいくな	[a0,2,16][wt10][bc3]KOTARO: I have some[n]  errands to run, so I[n]  am going on ahead.
+u053d78_20	u053d78	20	珠代	story	22	[bc-][a5,0,16][g5,lllddddddd][wm][D5][wt20][af7,0,16][g7,s4dddlllll][wm][af0,2,16][wm10][bc5]珠代：なんでかな～　みさきちは　あんな[n]　　　いいかたされて　くやしくないわけ？	[bc-][a5,0,16][g5,lllddddddd][wm][D5][wt20][af7,0,16][g7,s4dddlllll][wm][af0,2,16][wm10][bc5]TAMAYO: Why? Are you[n]  not upset when they[n]  say that, Misakichi?
+u053d78_21	u053d78	21	みさき	story	22	みさき：え、うん	MISAKI: Uh, yes.
+u053d78_22	u053d78	22	珠代	story	22	珠代：あっそ・・	TAMAYO: Oh, I see...
+u053d78_23	u053d78	23	みさき	story	22	みさき：わたし　あんまり　くやしいって[n]　　　　いう　きもちになったことなくて・・	MISAKI: I have never[n]  really felt upset[n]  before, so...
+u053d78_24	u053d78	24	みさき	story	22	[f5]みさき：人とあらそったりするの[n]　　　　すきじゃないし・・	[f5]MISAKI: I do not like[n]  fighting with people[n]  either...
+u053d78_25	u053d78	25	みさき	story	22	[f1]みさき：いままでホンキで　ああしたいとか、[n]　　　　こうなりたいとか、思ったこと[n]　　　　ないからな・・	[f1]MISAKI: I have never[n]  seriously wanted to[n]  do this or that...
+u053d78_26	u053d78	26	珠代	story	22	珠代：ってことは、エンジェリックレイヤーと[n]　　　おなじように人生負けしらずかい	TAMAYO: So you are[n]  undefeated in life,[n]  like Angelic Layer?
+u053d78_27	u053d78	27	珠代	story	22	珠代：ああ！　もうこんなじかん！[n]　　　きょうはちょっと　ようじがあるから[n]　　　これで、ごめんね　みさきち	TAMAYO: Ah! So late![n]  I have plans today,[n]  so sorry, Misakichi!
+u053d78_28	u053d78	28	みさき	story	22	[f6]みさき：かまへんよ、珠代ちゃん　じかんが[n]　　　　できたら試合見に来てね	[f6]MISAKI: It is fine,[n]  Tamayo. If you have[n]  time, come watch it!
+u053d78_29	u053d78	29	珠代	story	22	珠代：うん、ぜったい　おうえんにいくよ[n]　　　じゃあね～	TAMAYO: Yes, I will go[n]  and cheer you on![n]  See you~
 u053d78_30	u053d78	30		story	22	[bc-][g7,rrrrrdddrrd][wm][D7]	
-u054594_00	u054594	0		story	22	[f7][c4]じゅぎょうも終わったので、[n]じたくにもどりましょう[c0]	
+u054594_00	u054594	0		story	22	[f7][c4]じゅぎょうも終わったので、[n]じたくにもどりましょう[c0]	[f7][c4]Class is over, so let[n]us go back home.[c0]
 u054594_01	u054594	1		story	22		
-u0545e4_00	u0545e4	0	みさき	story	22	[f2][s$68]みさき：なーっ[n]　　　　もうすぐ試合やから[n]　　　　会場からでたらあかんな	
+u0545e4_00	u0545e4	0	みさき	story	22	[f2][s$68]みさき：なーっ[n]　　　　もうすぐ試合やから[n]　　　　会場からでたらあかんな	[f2][s$68]MISAKI: Oh no![n]  My match is soon, so[n]  I cannot leave here!
 u0545e4_01	u0545e4	1		story	22	[g0,r]	
-u054640_00	u054640	0	f2みさき	story	22	f2みさき：そや！[n]　　　　先に受付でエントリーの[n]　　　　とうろくすまさな	
+u054640_00	u054640	0	f2みさき	story	22	f2みさき：そや！[n]　　　　先に受付でエントリーの[n]　　　　とうろくすまさな	MISAKI: Right! I have[n]  to register my entry[n]  at the desk first!
 u054640_01	u054640	1		story	22	[g0,l]	
 u054694_00	u054694	0		story	22	[x,27,10,$1d,$0f]	
 u0546a8_00	u0546a8	0		story	22	[a27,4,16]	
@@ -1414,29 +1414,29 @@ u0546b4_00	u0546b4	0		story	22	[x,8,11,$1b,$0e][x,0,11,$1b,$16]
 u0546d4_00	u0546d4	0		story	22	[x,5,11,$23,$03][x,7,11,$24,$03][x,8,11,$1b,$16]	
 u054704_00	u054704	0		story	22	[a8,2,16][Z8][wt20]	
 u054718_00	u054718	0		story	22	[j-8,0,1][a0,2,16][a8,4,16]	
-u054734_00	u054734	0	みさき	story	22	[g0,uuuuuuu][wm][a0,2,16][f3]みさき：いっちゃんさん！	
-u054734_01	u054734	1	いっちゃん	story	22	[wt10][af8,0,16][wt10][bc6]いっちゃん：おう！見とったで、[n]　　　　　　大勝利やな！！	
-u054734_02	u054734	2	いっちゃん	story	22	いっちゃん：どや、たのしいか、[n]　　　　　　エンジェリックレイヤー	
-u054734_03	u054734	3	みさき	story	22	[f6]みさき：はい！すごくたのしいです！！	
-u054734_04	u054734	4	みさき	story	22	[f3]みさき：わたし、もっと鳩子ちゃんのような[n]　　　　強い人と戦ってみたい！	
-u054734_05	u054734	5	いっちゃん	story	22	いっちゃん：じぶんが　しんぱいせんでも[n]　　　　　　これから　ウヨウヨきょうてきと[n]　　　　　　戦えるで	
-u054734_06	u054734	6	みさき	story	22	[bc-][f6]みさき：じゃあ、いっちゃんさん[n]　　　　わたし、これで	
-u054734_07	u054734	7	いっちゃん	story	22	いっちゃん：おう、おつかれさん	
-u054734_08	u054734	8	いっちゃん	story	22	[g0,luuuuuu][wm][D0][a8,2,16][f7]いっちゃん：こら・・[n]　　　　　　えらいことになってきたで・・・	
+u054734_00	u054734	0	みさき	story	22	[g0,uuuuuuu][wm][a0,2,16][f3]みさき：いっちゃんさん！	[g0,uuuuuuu][wm][a0,2,16][f3]MISAKI: Icchan!
+u054734_01	u054734	1	いっちゃん	story	22	[wt10][af8,0,16][wt10][bc6]いっちゃん：おう！見とったで、[n]　　　　　　大勝利やな！！	[wt10][af8,0,16][wt10][bc6]ICCHAN: Oh! I was[n]  watching. What a big[n]  victory!!
+u054734_02	u054734	2	いっちゃん	story	22	いっちゃん：どや、たのしいか、[n]　　　　　　エンジェリックレイヤー	ICCHAN: Well, are you[n]  having fun with[n]  Angelic Layer?
+u054734_03	u054734	3	みさき	story	22	[f6]みさき：はい！すごくたのしいです！！	[f6]MISAKI: Yes! It is so[n]  much fun!!
+u054734_04	u054734	4	みさき	story	22	[f3]みさき：わたし、もっと鳩子ちゃんのような[n]　　　　強い人と戦ってみたい！	[f3]MISAKI: I want to take[n]  on stronger people[n]  like Hatoko!
+u054734_05	u054734	5	いっちゃん	story	22	いっちゃん：じぶんが　しんぱいせんでも[n]　　　　　　これから　ウヨウヨきょうてきと[n]　　　　　　戦えるで	ICCHAN: No worries.[n]  Soon you will fight[n]  many strong foes.
+u054734_06	u054734	6	みさき	story	22	[bc-][f6]みさき：じゃあ、いっちゃんさん[n]　　　　わたし、これで	[bc-][f6]MISAKI: Well, Icchan,[n]  I will be going now!
+u054734_07	u054734	7	いっちゃん	story	22	いっちゃん：おう、おつかれさん	ICCHAN: Good job!
+u054734_08	u054734	8	いっちゃん	story	22	[g0,luuuuuu][wm][D0][a8,2,16][f7]いっちゃん：こら・・[n]　　　　　　えらいことになってきたで・・・	[g0,luuuuuu][wm][D0][a8,2,16][f7]ICCHAN: Hey... this is[n]  getting serious...
 u054734_09	u054734	9		story	22	[wt20][i6][wk][db>][Z0][Bf9][wt30]	
-u0549b8_00	u0549b8	0	みさき	story	22	[f5]みさき：・・・・・	
-u0549b8_01	u0549b8	1	いっちゃん	story	22	[t][g8,s2U][wm][wt80][g8,s2D][wm][g8,s3uuuuuuu][wm][a8,4,32][s$4b]いっちゃん：いっちゃんにょろよ～	
-u0549b8_02	u0549b8	2	みさき	story	22	[a0,3,32][s$66][f2]みさき：なーーー！[n][af0,1,32]　　　　なっ！、なっ？[n]　　　　なーーーーー！？	
-u0549b8_03	u0549b8	3	いっちゃん	story	22	[a8,0,16]いっちゃん：いや、いや、いや、いや、いや	
-u0549b8_04	u0549b8	4	みさき	story	22	[wt50][a0,0,16][a8,0,16][wt30][f5]みさき：見てたんですか？	
-u0549b8_05	u0549b8	5	いっちゃん	story	22	[br6]いっちゃん：見とった！	
-u0549b8_06	u0549b8	6	みさき	story	22	みさき：すみません[n]　　　　せっかく　いっちゃんさんに[n]　　　　いろいろ　おしえてもろたのに	
-u0549b8_07	u0549b8	7	いっちゃん	story	22	いっちゃん：オレのことはおいといて[n]　　　　　　じぶんはどうなんや？	
-u0549b8_08	u0549b8	8	みさき	story	22	[f2][s$68]みさき：な！？	
-u0549b8_09	u0549b8	9	いっちゃん	story	22	いっちゃん：いま　どんなきもちや？	
-u0549b8_10	u0549b8	10	みさき	story	22	[f6]みさき：・・・・・・・・・・・・・・・・・[n]　　　　鳩子ちゃん　すっごく強いし！[n]　　　　優勝とかもしてるし！	
-u0549b8_11	u0549b8	11	みさき	story	22	みさき：わたしなんか負けて・・	
-u0549b8_12	u0549b8	12	いっちゃん	story	22	いっちゃん：あたりまえか？	
+u0549b8_00	u0549b8	0	みさき	story	22	[f5]みさき：・・・・・	[f5]MISAKI: ...
+u0549b8_01	u0549b8	1	いっちゃん	story	22	[t][g8,s2U][wm][wt80][g8,s2D][wm][g8,s3uuuuuuu][wm][a8,4,32][s$4b]いっちゃん：いっちゃんにょろよ～	[t][g8,s2U][wm][wt80][g8,s2D][wm][g8,s3uuuuuuu][wm][a8,4,32][s$4b]ICCHAN: It is Icchan~!
+u0549b8_02	u0549b8	2	みさき	story	22	[a0,3,32][s$66][f2]みさき：なーーー！[n][af0,1,32]　　　　なっ！、なっ？[n]　　　　なーーーーー！？	[a0,3,32][s$66][f2]MISAKI: Whaaa![n][af0,1,32]  Wha! Wha!?[n]  Whaaaaa!?
+u0549b8_03	u0549b8	3	いっちゃん	story	22	[a8,0,16]いっちゃん：いや、いや、いや、いや、いや	[a8,0,16]ICCHAN: No, no, no,[n]  no, no.
+u0549b8_04	u0549b8	4	みさき	story	22	[wt50][a0,0,16][a8,0,16][wt30][f5]みさき：見てたんですか？	[wt50][a0,0,16][a8,0,16][wt30][f5]MISAKI: Were you[n]  watching?
+u0549b8_05	u0549b8	5	いっちゃん	story	22	[br6]いっちゃん：見とった！	[br6]ICCHAN: I saw it all!
+u0549b8_06	u0549b8	6	みさき	story	22	みさき：すみません[n]　　　　せっかく　いっちゃんさんに[n]　　　　いろいろ　おしえてもろたのに	MISAKI: Sorry... Even[n]  though you taught me[n]  so much, Icchan...
+u0549b8_07	u0549b8	7	いっちゃん	story	22	いっちゃん：オレのことはおいといて[n]　　　　　　じぶんはどうなんや？	ICCHAN: Never mind me.[n]  How are you doing?
+u0549b8_08	u0549b8	8	みさき	story	22	[f2][s$68]みさき：な！？	[f2][s$68]MISAKI: Huh!?
+u0549b8_09	u0549b8	9	いっちゃん	story	22	いっちゃん：いま　どんなきもちや？	ICCHAN: How are you[n]  feeling right now?
+u0549b8_10	u0549b8	10	みさき	story	22	[f6]みさき：・・・・・・・・・・・・・・・・・[n]　　　　鳩子ちゃん　すっごく強いし！[n]　　　　優勝とかもしてるし！	[f6]MISAKI: .............[n]  Hatoko is so strong![n]  She has won titles!
+u0549b8_11	u0549b8	11	みさき	story	22	みさき：わたしなんか負けて・・	MISAKI: Someone like[n]  me went and lost...
+u0549b8_12	u0549b8	12	いっちゃん	story	22	いっちゃん：あたりまえか？	ICCHAN: Only natural?
 u0549b8_13	u0549b8	13	みさき	story	22	[br-][i32][f5]みさき：・・・・	
 u0549b8_14	u0549b8	14	みさき	story	22	[f4]みさき：くやしいです！	
 u0549b8_15	u0549b8	15	みさき	story	22	[f5]みさき：ヒカルにケガさせてしもて、[n]　　　　負けてしもて！[n]　　　　くやしいですーー！	

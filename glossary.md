@@ -92,8 +92,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | マイエンジェルモード | My Angel Mode | | game mode | |
 | 氷川優子 | Yuko Hikawa | | character | |
 | 高速の鈴鹿 | Flash Suzuka | | Suzuka move/epithet | |
-| 岬了 | Ryo Misaki / RYO | | character, speaker tag RYO | |
+| 岬 / 岬了 | Ryo Misaki / Ryo / Misaki / RYO | | character, surname Misaki (not Misaki Suzuhara), speaker tag RYO | |
 | にょろ | Nyoro | | Icchan's chant/sound | |
+| ピッフルプリンセス | Piffle Princess | | store/venue | |
+| 藤森 | Fujimori | | character | |
+| 山田知子 | Tomoko Yamada | | character | |
+| 一般人Ａ / 一般人Ｂ | Bystander A / Bystander B | | crowd | |
+| 女子Ａ / 女子Ｂ | Girl A / Girl B | | crowd | |
 | コンセントレーション | Concentration | | battle resource | |
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |
