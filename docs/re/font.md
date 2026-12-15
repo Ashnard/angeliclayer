@@ -31,10 +31,11 @@ Exclude this bank from graphics redraws.
 
 ## Metrics (verified from screenshots)
 
-- Cells are **8 px** wide and monospaced for Latin in the dialogue box; kana/kanji also 8 px.
-- Dialogue box usable width: about **29 cells** (240 px wide, 8 px per cell) with 2-3 visible lines.
-- No VWF needed for a first pass. If a line will not fit, prefer relocating the block or using the second/third line
-  (`%n`) over abbreviating (decision D4).
+- The runtime dialogue font is proportional (~9 px tall), average glyph pitch about 7-8 px; the dialogue box usable
+  width is ~178 px. 22 full-width Japanese cells (the widest JP line) is the safe budget used for `max=22` until
+  `boxes.py` measures per-group limits in phase 5. (Earlier note claiming 29 monospaced 8 px cells was wrong.)
+- No VWF is implemented yet; the proof build uses the native full-width Latin glyphs. If a line will not fit, prefer
+  relocating the block or using extra `%n` lines over abbreviating (decision D4).
 
 ## VRAM layout note
 
