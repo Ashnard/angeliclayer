@@ -1,0 +1,3 @@
+# scenes.tsv: scene<TAB>flag_addr=flag_value[<TAB>frames]
+# story_open: from a cold boot the scripted title/menu input opens the first story text page (unit 0x080452a8).
+story_open	0x03000D3C=0x080452A8	1800

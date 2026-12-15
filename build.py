@@ -13,6 +13,7 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 import struct
 import sys
 from pathlib import Path
@@ -56,6 +57,7 @@ def load_pages() -> dict[str, list[dict]]:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--identity", action="store_true", help="repack with no edits for the byte-identical test")
+    ap.add_argument("--markers", action="store_true", help="marker build: every Japanese page becomes 'ID <unit> <page>'")
     ap.add_argument("--out", type=Path, help="output ROM path")
     a = ap.parse_args(argv)
 
@@ -64,7 +66,15 @@ def main(argv=None) -> int:
     d = bytearray(orig)
     units_script = load_pages()
     BUILD.mkdir(exist_ok=True)
-    out_path = a.out or (BUILD / "identity.gba" if a.identity else OUT)
+    if a.out:
+        out_path = a.out
+    elif a.identity:
+        out_path = BUILD / "identity.gba"
+    elif a.markers:
+        out_path = BUILD / "angeliclayer_markers.gba"
+    else:
+        out_path = OUT
+    JP_DISPLAY = re.compile(r"[\u3001-\u30ff\u3400-\u9fff\uff01-\uff60]")
 
     # discover units from the original ROM
     sys.path.insert(0, str(ROOT / "tools"))
@@ -90,17 +100,23 @@ def main(argv=None) -> int:
         if a.identity:
             translated = False
             rebuilt = b"%p".join(tc.encode_jp(p) for p in orig_pages) + b"\x00"
-        elif translated:
+        elif translated or a.markers:
             parts = []
             for r in rows:
-                if r.get("en"):
-                    prob = tc.page_problem(r["en"])
+                en = r.get("en")
+                if a.markers and JP_DISPLAY.search(tc.SCRIPT_TOKEN.sub("", r["jp"])):
+                    en = f"ID {uid[1:]} {int(r['page']):02d}"
+                if not en and a.markers:
+                    en = ""
+                if en:
+                    prob = tc.page_problem(en)
                     if prob:
                         sys.exit(f"{r['id']}: {prob}")
-                    parts.append(tc.encode_en(r["en"]))
+                    parts.append(tc.encode_en(en))
                 else:
-                    missing_en += 1
                     parts.append(tc.encode_jp(r["jp"]))
+            if a.markers:
+                translated = b"%p".join(parts) != b"%p".join(tc.encode_jp(r["jp"]) for r in rows)
             rebuilt = b"%p".join(parts) + b"\x00"
         else:
             rebuilt = raw + b"\x00"
