@@ -80,6 +80,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | みさきち | Misakichi | | Tamayo's nickname for Misaki | |
 | チーフ | Chief | | Icchan's title | |
 | しんかんせん | Shinkansen | | bullet train | |
+| 真理子 | Mariko | | character | |
+| 葵 | Aoi | | character | |
+| みつお | Mitsuo | | character | |
+| 笠井ゆうき / ゆうき | Yuki Kasai / Yuki | | character | |
+| エンジェルカード | Angel Card | | | |
+| でんきムチ | Electric Whip | | move | |
+| ラリアット | Lariat | | move | |
+| ピッフル | Piffle | | | |
+| 大会会場 | Tournament Hall | | place | |
+| マイエンジェルモード | My Angel Mode | | game mode | |
 | コンセントレーション | Concentration | | battle resource | |
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |
