@@ -19,7 +19,7 @@ u03ecfc_00	u03ecfc	0	林子	story	22	[fl16][s$7e]林子：めげずに最後ま�
 u03ed48_00	u03ed48	0	円香	story	22	[fl17][s$5c]円香：だめね・・・[n]　　　あなた　もっとたんれんすることね	[fl17][s$5c]MADOKA: No good...[n]  You must train more.
 u03ed90_00	u03ed90	0	楓	story	22	[fl18][s$3f]楓：長じかんのプレーは　おからだに[n]　　さわりますよ[n]　　きをつけてくださいね	[fl18][s$3f]KAEDE: Long hours of[n]  play can harm your[n]  health. Take care!
 u03edec_00	u03edec	0	最	story	22	[fl19][s$a4]最：ゲームだとおもってあまく見るな[n]　　おまえのちから　そんなものなのか？	[fl19][s$a4]SAI: Do not think[n]  this is just a game.[n]  Is that your power?
-u03ee44_00	u03ee44	0	萩子	story	22	[fl24][s$87]萩子：またゲームオーバーね　ふふふ[n]　　　はやく　みさきと戦わせてね∞	[fl24][s$87]HAGIKO: Game over[n]  again, hee hee![n]Misaki, fight me soon!
+u03ee44_00	u03ee44	0	萩子	story	22	[fl24][s$87]萩子：またゲームオーバーね　ふふふ[n]　　　はやく　みさきと戦わせてね∞	[fl24][s$87]SHUKO: Game over[n]  again, hee hee![n]Misaki, fight me soon!
 u03ee98_00	u03ee98	0	京子	story	22	[fl10][s$47]京子：・・・負けたなんて　おもわないでよね！	[fl10][s$47]KYOKO: ...Do not think[n]  that I lost!
 u03eed0_00	u03eed0	0	いっちゃん	story	22	[fl27][s$53]いっちゃん：なんや　またゲームオーバーか・・[n]　　　　　　あんまり負けてばかりやと[n]　　　　　　罰ゲームやで！	[fl27][s$53]ICCHAN: Game over[n]  again? Lose too much[n]  and punishment game!
 u03ef4c_00	u03ef4c	0	王二郎	story	22	[fl23][s$76]王二郎：フフフ　くせんしてるみたいだね[n]　　　　ベストをつくして　がんばって！	[fl23][s$76]OJIRO: Heh heh heh,[n]  you are struggling![n]  Do your best, okay!
@@ -474,150 +474,150 @@ u0489f4_09	u0489f4	9	珠代	story	22	珠代：・・・そうだ、よし決め�
 u0489f4_10	u0489f4	10	虎太郎	story	22	[bl3]虎太郎：おいおい勝手に決めるなよ！[n]　　　　ちゃんとヤだっていったほうがいいぞ[n]　　　　こいつ　ちょうしにのるから！	
 u0489f4_11	u0489f4	11	みさき	story	22	[f6]みさき：ううん　前の学校では、[n]　　　　あだ名ってなかったから[n]　　　　・・・うれしい！	
 u0489f4_12	u0489f4	12	虎太郎	story	22	虎太郎：そっか・・・じゃあ、[n]　　　　オレたちは鳩子をむかえにいくから	
-u0489f4_13	u0489f4	13	珠代	story	22	[bl-]珠代：みさきちっ！[n]　　　あした　また学校でなー！	
-u0489f4_14	u0489f4	14	？？？	story	22	[br-][t][g5,s4dddddd][g7,s4dddddd][wm][D5][D7][wt50][f7][s$4a]？？？：フ、フ、フ、フ、フ・・・・	
-u0489f4_15	u0489f4	15	みさき	story	22	[f1][s$67]みさき：なっ？	
-u0489f4_16	u0489f4	16	？？？	story	22	？？？：フフ、フフフ、[n][af0,0,16][wt20][a0,0,16][wt20][af0,0,16][wt20][a0,0,16][wt20]　　　　ハーッハッハッハ[n][af0,2,16][wt20][a0,2,16][wt20][af0,2,16][wt20][a0,2,16][wt20][af0,2,16]	
-u0489f4_17	u0489f4	17	みさき	story	22	[x,8,22,$1c,$0d][af8,1,16][z8][wt50][f2]みさき：！！	
-u0489f4_18	u0489f4	18	いっちゃん	story	22	いっちゃん：とう！！	
-u0489f4_19	u0489f4	19	いっちゃん	story	22	[t][Z0][wt20][x,8,22,$1d,$0d][wt3][x,8,22,$1d,$0e][wt3][x,8,22,$1c,$0f][wt3][x,8,22,$1b,$11][wt3][x,8,22,$1a,$12][g8,dlll][wm][a8,4,16][s$4b]いっちゃん：いっちゃん　にょろよ～！！	
-u0489f4_20	u0489f4	20	みさき	story	22	[af0,3,32][f2][s$66]みさき：なーっ！？	
-u0489f4_21	u0489f4	21	みさき	story	22	みさき：いっちゃんさん！？・・・[n]　　　　こ、コンニチハ・・・	
-u0489f4_22	u0489f4	22	みさき	story	22	[af0,2,16]みさき：きのうは　いろいろおしえてもろて、[n]　　　　ありがとうございました！	
-u0489f4_23	u0489f4	23	みさき	story	22	みさき：あれから　いっちゃんさん、[n]　　　　とつぜんいなくなってびっくりしました	
-u0489f4_24	u0489f4	24	いっちゃん	story	22	[a8,0,16][bc6]いっちゃん：まぁ、オレもきえるつもりは[n]　　　　　　なかったんやけどな[n]　　　　　　で、　できたんかエンジェル？	
-u0489f4_25	u0489f4	25	みさき	story	22	[f3]みさき：はいっ！	
-u0489f4_26	u0489f4	26	いっちゃん	story	22	いっちゃん：よっしゃ！　じゃあむこうで[n]　　　　　　エンジェル見せてもらえるか？	
-u0489f4_27	u0489f4	27	みさき	story	22	[f6]みさき：はい！！	
-u0489f4_28	u0489f4	28	いっちゃん	story	22	[bc-][t][g8,s4rrrrrrrrddddddllll][g0,s4rrrrrrrrrddddddlll][wm][a0,0,16][af8,2,16][bc6][f1]いっちゃん：ほーう・・・[n]　　　　　　こいつはスピードじゅうし　の[n]　　　　　　けいりょう型やな	
-u0489f4_29	u0489f4	29	いっちゃん	story	22	いっちゃん：初めてにしてはええカンジや[n]　　　　　　ないか	
-u0489f4_30	u0489f4	30	みさき	story	22	[f2]みさき：見ただけでわかるんですか？	
-u0489f4_31	u0489f4	31	いっちゃん	story	22	いっちゃん：ま、オレくらいのツウになればな	
-u0489f4_32	u0489f4	32	みさき	story	22	[f1]みさき：ツウ・・・？（それやったら、[n]　　　　鳩子ちゃんもエンジェルのこと、[n]　　　　くわしいんやろな）	
-u0489f4_33	u0489f4	33	いっちゃん	story	22	いっちゃん：お、見かけによらず　いろいろ[n]　　　　　　やっとるやないか	
-u0489f4_34	u0489f4	34	いっちゃん	story	22	いっちゃん：お、あし　のとこ　こうしたんか、[n]　　　　　　ほんで、こし　はこうと・・・	
-u0489f4_35	u0489f4	35	いっちゃん	story	22	[f2]いっちゃん：・・・おお！とすると、ここの[n]　　　　　　ぶぶん、ほー　こないなふうに[n]　　　　　　したんか・・・	
-u0489f4_36	u0489f4	36	いっちゃん	story	22	[f4]いっちゃん：それやったら、こっちのほう・・・[n]　　　　　　うんうん・・・	
-u0489f4_37	u0489f4	37	いっちゃん	story	22	[f5]いっちゃん：・・・・・・・・・・・・・・・・[n]　　　　　　・・・って、なーーーーー！！	
-u0489f4_38	u0489f4	38	いっちゃん	story	22	[bc-][s$49]いっちゃん：[af8,0,16]ちゃう[wt10][af8,2,16][wt5][a8,2,16]ちゃう、[wt10][af8,1,32]オレは、オレは[n][wt20]　　　　　　じゅんすいな　きもちでチェック[n]　　　　　　してるだけやーっ！	
-u0489f4_39	u0489f4	39	みさき	story	22	[f2]みさき：？？？[a8,1,32][wt15][af8,1,32][wt15][a8,1,32][wt15][af8,1,32][wt15]	
-u0489f4_40	u0489f4	40	いっちゃん	story	22	[af8,2,16]いっちゃん：ま、それはともかく・・・	
-u0489f4_41	u0489f4	41	いっちゃん	story	22	いっちゃん：エンジェルがきる　ふくは、[n]　　　　　　ふつうの　きじ　やったら[n]　　　　　　アカンって知ってるか？	
-u0489f4_42	u0489f4	42	みさき	story	22	[f1]みさき：し、知らないです・・・	
-u0489f4_43	u0489f4	43	いっちゃん	story	22	いっちゃん：どうせ、そんなことやと思ったわ[n]　　　　　　というわけで・・・[n]　　　　　　いっちゃんからプレゼントやー！	
-u0489f4_44	u0489f4	44		story	22	[v$0][s$ce][c4]いっちゃんからエンジェルよう　の[n]ふく　の　そざいをもらった！	
-u0489f4_45	u0489f4	45	いっちゃん	story	22	[c0][v$d4]いっちゃん：これでかっこいいふく、[n]　　　　　　つくったれー！	
-u0489f4_46	u0489f4	46	みさき	story	22	[f3]みさき：ありがとうございますーーー！！！	
-u0489f4_47	u0489f4	47		story	22	[f7][c4]・・・・・・・チク・・チクチク・・・・・・・[n]チクチクチク・・・・・・・・・・・・チクチク	
-u0489f4_48	u0489f4	48	みさき	story	22	[c0][f6]みさき：できたー！！	
-u0489f4_49	u0489f4	49	いっちゃん	story	22	[bc6]いっちゃん：ん、んん？お、じかんは[n]　　　　　　かかったけど　エエできやないか	
-u0489f4_50	u0489f4	50	いっちゃん	story	22	いっちゃん：ふんふんふん、これやったら[n]　　　　　　・・・すぐにでもやれるわ！	
-u0489f4_51	u0489f4	51	みさき	story	22	[f1]みさき：やるってなにをですか？	
-u0489f4_52	u0489f4	52	いっちゃん	story	22	いっちゃん：決まっとるやろ	
-u0489f4_53	u0489f4	53	みさき	story	22	みさき：な？	
-u0489f4_54	u0489f4	54	いっちゃん	story	22	いっちゃん：エンジェリックレイヤーや！	
-u0489f4_55	u0489f4	55	みさき	story	22	[s$66][f2]みさき：ななな、なーーーーーーーーーー！！！	
+u0489f4_13	u0489f4	13	珠代	story	22	[bl-]珠代：みさきちっ！[n]　　　あした　また学校でなー！	[bl-]TAMAYO: Misaki![n]  See you at school[n]  tomorrow!
+u0489f4_14	u0489f4	14	？？？	story	22	[br-][t][g5,s4dddddd][g7,s4dddddd][wm][D5][D7][wt50][f7][s$4a]？？？：フ、フ、フ、フ、フ・・・・	[br-][t][g5,s4dddddd][g7,s4dddddd][wm][D5][D7][wt50][f7][s$4a]???: Heh, heh, heh...
+u0489f4_15	u0489f4	15	みさき	story	22	[f1][s$67]みさき：なっ？	[f1][s$67]MISAKI: Huh?
+u0489f4_16	u0489f4	16	？？？	story	22	？？？：フフ、フフフ、[n][af0,0,16][wt20][a0,0,16][wt20][af0,0,16][wt20][a0,0,16][wt20]　　　　ハーッハッハッハ[n][af0,2,16][wt20][a0,2,16][wt20][af0,2,16][wt20][a0,2,16][wt20][af0,2,16]	???: Heh heh, heh heh,[n][af0,0,16][wt20][a0,0,16][wt20][af0,0,16][wt20][a0,0,16][wt20]  HA, HA, HA, HA![n][af0,2,16][wt20][a0,2,16][wt20][af0,2,16][wt20][a0,2,16][wt20][af0,2,16]
+u0489f4_17	u0489f4	17	みさき	story	22	[x,8,22,$1c,$0d][af8,1,16][z8][wt50][f2]みさき：！！	[x,8,22,$1c,$0d][af8,1,16][z8][wt50][f2]MISAKI: !!
+u0489f4_18	u0489f4	18	いっちゃん	story	22	いっちゃん：とう！！	ICCHAN: Toh!!
+u0489f4_19	u0489f4	19	いっちゃん	story	22	[t][Z0][wt20][x,8,22,$1d,$0d][wt3][x,8,22,$1d,$0e][wt3][x,8,22,$1c,$0f][wt3][x,8,22,$1b,$11][wt3][x,8,22,$1a,$12][g8,dlll][wm][a8,4,16][s$4b]いっちゃん：いっちゃん　にょろよ～！！	[t][Z0][wt20][x,8,22,$1d,$0d][wt3][x,8,22,$1d,$0e][wt3][x,8,22,$1c,$0f][wt3][x,8,22,$1b,$11][wt3][x,8,22,$1a,$12][g8,dlll][wm][a8,4,16][s$4b]ICCHAN: It is Icchan!!
+u0489f4_20	u0489f4	20	みさき	story	22	[af0,3,32][f2][s$66]みさき：なーっ！？	[af0,3,32][f2][s$66]MISAKI: Whaa!?
+u0489f4_21	u0489f4	21	みさき	story	22	みさき：いっちゃんさん！？・・・[n]　　　　こ、コンニチハ・・・	MISAKI: Icchan!?...[n]  H-hello...
+u0489f4_22	u0489f4	22	みさき	story	22	[af0,2,16]みさき：きのうは　いろいろおしえてもろて、[n]　　　　ありがとうございました！	[af0,2,16]MISAKI: Thank you for[n]  all your help[n]  yesterday!
+u0489f4_23	u0489f4	23	みさき	story	22	みさき：あれから　いっちゃんさん、[n]　　　　とつぜんいなくなってびっくりしました	MISAKI: After that you[n]  suddenly vanished![n]  I was so surprised!
+u0489f4_24	u0489f4	24	いっちゃん	story	22	[a8,0,16][bc6]いっちゃん：まぁ、オレもきえるつもりは[n]　　　　　　なかったんやけどな[n]　　　　　　で、　できたんかエンジェル？	[a8,0,16][bc6]ICCHAN: I did not mean[n]  to vanish, you know.[n]  Is the Angel done?
+u0489f4_25	u0489f4	25	みさき	story	22	[f3]みさき：はいっ！	[f3]MISAKI: Yes!
+u0489f4_26	u0489f4	26	いっちゃん	story	22	いっちゃん：よっしゃ！　じゃあむこうで[n]　　　　　　エンジェル見せてもらえるか？	ICCHAN: All right![n]  Then will you show[n]  me your Angel?
+u0489f4_27	u0489f4	27	みさき	story	22	[f6]みさき：はい！！	[f6]MISAKI: Yes!!
+u0489f4_28	u0489f4	28	いっちゃん	story	22	[bc-][t][g8,s4rrrrrrrrddddddllll][g0,s4rrrrrrrrrddddddlll][wm][a0,0,16][af8,2,16][bc6][f1]いっちゃん：ほーう・・・[n]　　　　　　こいつはスピードじゅうし　の[n]　　　　　　けいりょう型やな	[bc-][t][g8,s4rrrrrrrrddddddllll][g0,s4rrrrrrrrrddddddlll][wm][a0,0,16][af8,2,16][bc6][f1]ICCHAN: Ooh! This is a[n]  lightweight type,[n]  built for speed.
+u0489f4_29	u0489f4	29	いっちゃん	story	22	いっちゃん：初めてにしてはええカンジや[n]　　　　　　ないか	ICCHAN: Not bad for a[n]  first attempt, eh?
+u0489f4_30	u0489f4	30	みさき	story	22	[f2]みさき：見ただけでわかるんですか？	[f2]MISAKI: Can you tell[n]  just by looking?
+u0489f4_31	u0489f4	31	いっちゃん	story	22	いっちゃん：ま、オレくらいのツウになればな	ICCHAN: A pro like me[n]  can tell, you know.
+u0489f4_32	u0489f4	32	みさき	story	22	[f1]みさき：ツウ・・・？（それやったら、[n]　　　　鳩子ちゃんもエンジェルのこと、[n]　　　　くわしいんやろな）	[f1]MISAKI: A pro...? (So[n]  Hatoko must know all[n]  about Angels too.)
+u0489f4_33	u0489f4	33	いっちゃん	story	22	いっちゃん：お、見かけによらず　いろいろ[n]　　　　　　やっとるやないか	ICCHAN: Oh, you have[n]  done quite a lot[n]  here already!
+u0489f4_34	u0489f4	34	いっちゃん	story	22	いっちゃん：お、あし　のとこ　こうしたんか、[n]　　　　　　ほんで、こし　はこうと・・・	ICCHAN: Oh, you did[n]  the legs like this,[n]  the waist like so...
+u0489f4_35	u0489f4	35	いっちゃん	story	22	[f2]いっちゃん：・・・おお！とすると、ここの[n]　　　　　　ぶぶん、ほー　こないなふうに[n]　　　　　　したんか・・・	[f2]ICCHAN: ...Oh! So this[n]  part, you shaped it[n]  like this, huh...
+u0489f4_36	u0489f4	36	いっちゃん	story	22	[f4]いっちゃん：それやったら、こっちのほう・・・[n]　　　　　　うんうん・・・	[f4]ICCHAN: Then here...[n]  Uh-huh, uh-huh...
+u0489f4_37	u0489f4	37	いっちゃん	story	22	[f5]いっちゃん：・・・・・・・・・・・・・・・・[n]　　　　　　・・・って、なーーーーー！！	[f5]ICCHAN: ............[n]  ...WAIT A MINUTE!!
+u0489f4_38	u0489f4	38	いっちゃん	story	22	[bc-][s$49]いっちゃん：[af8,0,16]ちゃう[wt10][af8,2,16][wt5][a8,2,16]ちゃう、[wt10][af8,1,32]オレは、オレは[n][wt20]　　　　　　じゅんすいな　きもちでチェック[n]　　　　　　してるだけやーっ！	[bc-][s$49]ICCHAN: [af8,0,16]No,[wt10][af8,2,16][wt5][a8,2,16] no![wt10][af8,1,32] I am[n][wt20]  only checking her[n]  with pure motives!
+u0489f4_39	u0489f4	39	みさき	story	22	[f2]みさき：？？？[a8,1,32][wt15][af8,1,32][wt15][a8,1,32][wt15][af8,1,32][wt15]	[f2]MISAKI: ???[a8,1,32][wt15][af8,1,32][wt15][a8,1,32][wt15][af8,1,32][wt15]
+u0489f4_40	u0489f4	40	いっちゃん	story	22	[af8,2,16]いっちゃん：ま、それはともかく・・・	[af8,2,16]ICCHAN: So, anyway...
+u0489f4_41	u0489f4	41	いっちゃん	story	22	いっちゃん：エンジェルがきる　ふくは、[n]　　　　　　ふつうの　きじ　やったら[n]　　　　　　アカンって知ってるか？	ICCHAN: Do you know[n]  that Angels cannot[n]  wear ordinary cloth?
+u0489f4_42	u0489f4	42	みさき	story	22	[f1]みさき：し、知らないです・・・	[f1]MISAKI: I... I did not[n]  know...
+u0489f4_43	u0489f4	43	いっちゃん	story	22	いっちゃん：どうせ、そんなことやと思ったわ[n]　　　　　　というわけで・・・[n]　　　　　　いっちゃんからプレゼントやー！	ICCHAN: I thought so.[n]  So here you are...[n]  A gift from Icchan!
+u0489f4_44	u0489f4	44		story	22	[v$0][s$ce][c4]いっちゃんからエンジェルよう　の[n]ふく　の　そざいをもらった！	[v$0][s$ce][c4]I got some material[n]for Angel clothes[n]from Icchan!
+u0489f4_45	u0489f4	45	いっちゃん	story	22	[c0][v$d4]いっちゃん：これでかっこいいふく、[n]　　　　　　つくったれー！	[c0][v$d4]ICCHAN: Now make her[n]  some cool clothes!
+u0489f4_46	u0489f4	46	みさき	story	22	[f3]みさき：ありがとうございますーーー！！！	[f3]MISAKI: Thank you so[n]  much!!!
+u0489f4_47	u0489f4	47		story	22	[f7][c4]・・・・・・・チク・・チクチク・・・・・・・[n]チクチクチク・・・・・・・・・・・・チクチク	[f7][c4].. stitch.. stitch..[n]stitch stitch stitch..[n]... stitch.. stitch..
+u0489f4_48	u0489f4	48	みさき	story	22	[c0][f6]みさき：できたー！！	[c0][f6]MISAKI: Done!!
+u0489f4_49	u0489f4	49	いっちゃん	story	22	[bc6]いっちゃん：ん、んん？お、じかんは[n]　　　　　　かかったけど　エエできやないか	[bc6]ICCHAN: Hm? It took a[n]  while, but that is a[n]  fine job, eh?
+u0489f4_50	u0489f4	50	いっちゃん	story	22	いっちゃん：ふんふんふん、これやったら[n]　　　　　　・・・すぐにでもやれるわ！	ICCHAN: Mm-hm, mm-hm![n]  With this... we can[n]  do it right now!
+u0489f4_51	u0489f4	51	みさき	story	22	[f1]みさき：やるってなにをですか？	[f1]MISAKI: Do what now?
+u0489f4_52	u0489f4	52	いっちゃん	story	22	いっちゃん：決まっとるやろ	ICCHAN: Obviously!
+u0489f4_53	u0489f4	53	みさき	story	22	みさき：な？	MISAKI: Huh?
+u0489f4_54	u0489f4	54	いっちゃん	story	22	いっちゃん：エンジェリックレイヤーや！	ICCHAN: Angelic Layer!
+u0489f4_55	u0489f4	55	みさき	story	22	[s$66][f2]みさき：ななな、なーーーーーーーーーー！！！	[s$66][f2]MISAKI: Wha, wha,[n]  WHAAAAT!!!
 u0489f4_56	u0489f4	56		story	22	[bc-][db>][Bf9][wt30]	
-u049b24_00	u049b24	0	みさき	story	22	[g0,s3ddddddd][f6]みさき：（ヒカル！　きょうから[n]　　　　わたしも中学生！！）	
-u049b24_01	u049b24	1	みさき	story	22	みさき：（新しい学校に[n]　　　　いくのはチョットふあんやけど・・・[n]　　　　一緒にがんばろな！）	
-u049b24_02	u049b24	2	みさき	story	22	[t][wm][x,6,22,$16,$1b][g6,s3uuuuuuu][af0,2,16][wt20][af0,0,16][wt20][af0,2,16][wt20][f1]みさき：・・・？	
-u049b24_03	u049b24	3	みさき	story	22	みさき：えーと・・・左でええんやったっけ？[n]　　　　どうしよう、また　みち　まちがえて[n]　　　　しもたんかな・・・	
-u049b24_04	u049b24	4	？？？	story	22	[wm][a6,2,16]？？？：それ・・・エンジェルでしょ？	
-u049b24_05	u049b24	5	みさき	story	22	[wt10][af0,0,16][s$67][f1]みさき：な？	
-u049b24_06	u049b24	6	？？？	story	22	[bc4]？？？：見せてもらってもいい？	
-u049b24_07	u049b24	7	みさき	story	22	[v$d4]みさき：・・・あ、うん　ええよ	
-u049b24_08	u049b24	8	？？？	story	22	？？？：ふーん、けいりょう型ね[n]　　　　小さいけどバネがきいてて・・・[n]　　　　スピードがありそう	
-u049b24_09	u049b24	9	みさき	story	22	[f2]みさき：え、なんでそんなことがわかるん？	
-u049b24_10	u049b24	10	？？？	story	22	？？？：だってほら、このかんせつが・・・[n]　　　　・・・あれ？	
-u049b24_11	u049b24	11	みさき	story	22	[f1]みさき：？？？	
-u049b24_12	u049b24	12	？？？	story	22	？？？：・・・この子、どうしてはだかなの？	
-u049b24_13	u049b24	13	みさき	story	22	[f2]みさき：あ！ま、まだきのう買ったばかりで、[n]　　　　ふくはできてないんよ！	
-u049b24_14	u049b24	14	？？？	story	22	？？？：でも、はだかはかわいそうよ[n]　　　　・・・・・・・・・・・・・・・・・・[n]　　　　・・・・・・・・・はい、できた	
-u049b24_15	u049b24	15	みさき	story	22	[bc-][i9][f3][v$d4]みさき：あ・・・ありがと！	
-u049b24_16	u049b24	16	？？？	story	22	[wt20][i-][bc4]？？？：あなた、名前は？	
-u049b24_17	u049b24	17	みさき	story	22	みさき：え？・・・わたしは鈴原みさき、[n]　　　　この子はヒカルっていうの！	
-u049b24_18	u049b24	18	？？？	story	22	？？？：いい名前ね、わたしは・・・	
-u049b24_19	u049b24	19	？？？	story	22	[bc-][x,5,22,$15,$1a]？？？：鳩子ーっ！！	
-u049b24_20	u049b24	20	？？？	story	22	[x,5,22,$15,$1a][g5,s5uuuuuu][wm][af5,2,16][br3][f1]？？？：お前、勝手にきえるなよ！[n]　　　　いつもいつもー！！	
-u049b24_21	u049b24	21	？？？	story	22	[bl4]？？？：もう、すぐ子どもあつかいするんだから[n]　　　　ようちえんくらい、一人でいけるわ	
-u049b24_22	u049b24	22	？？？	story	22	？？？：あのなー[n]　　　　お前はまだ、ようちえんじ　だろ！	
-u049b24_23	u049b24	23	？？？	story	22	？？？：・・・この子、知り合いなのか？	
-u049b24_24	u049b24	24	？？？	story	22	？？？：いま知り合ったの	
-u049b24_25	u049b24	25	？？？	story	22	？？？：わたし、小林鳩子[c4]（こばやし　はとこ）[c0][n]　　　　エリオル学園ようとうぶ　の[n]　　　　ラビットぐみ	
-u049b24_26	u049b24	26	鳩子	story	22	鳩子：こっちは、いちおう、わたしの兄[n]　　　小林虎太郎[c4]（こばやし　こたろう）[c0][n]　　　エリオル学園ちゅうとうぶの１年生	
-u049b24_27	u049b24	27	虎太郎	story	22	虎太郎：ん？いちおうってなんだよ！	
-u049b24_28	u049b24	28	みさき	story	22	[f3]みさき：ちゅうとうぶ１年・・・[n]　　　　わたしとおなじだ！	
-u049b24_29	u049b24	29	虎太郎	story	22	虎太郎：じゃあ・・・新入生なのか！？	
-u049b24_30	u049b24	30	みさき	story	22	[f1]みさき：うん	
-u049b24_31	u049b24	31	虎太郎	story	22	虎太郎：・・・・・・・・・・・・	
-u049b24_32	u049b24	32	みさき	story	22	みさき：・・・・・・・・・・・・	
-u049b24_33	u049b24	33	鳩子	story	22	鳩子：・・・で、お二人さん　ちゅうとうぶは[n]　　　入学式のじかんじゃない？	
-u049b24_34	u049b24	34	虎太郎	story	22	虎太郎：あ・・・！	
-u049b24_35	u049b24	35	みさき	story	22	[f2]みさき：あっ！！	
-u049b24_36	u049b24	36	鳩子	story	22	鳩子：じゃあ、わたしはようとうぶへ[n]　　　いくから、またねー	
-u049b24_37	u049b24	37	虎太郎	story	22	[br-][bl-][g6,rrrrrrrr][wt50]虎太郎：・・・まったく鳩子のやつ・・・	
-u049b24_38	u049b24	38	みさき	story	22	[f1]みさき：あの、小林・・・くん？[n]　　　　学校、はよ　いかへんと・・・	
-u049b24_39	u049b24	39	虎太郎	story	22	虎太郎：そうだ、入学式！	
-u049b24_40	u049b24	40	みさき	story	22	[D6][f4]みさき：いそがんと！	
-u049b24_41	u049b24	41	虎太郎	story	22	虎太郎：いそがないと！！	
+u049b24_00	u049b24	0	みさき	story	22	[g0,s3ddddddd][f6]みさき：（ヒカル！　きょうから[n]　　　　わたしも中学生！！）	[g0,s3ddddddd][f6]MISAKI: (Hikaru! As of[n]  today, I am in[n]  middle school!!)
+u049b24_01	u049b24	1	みさき	story	22	みさき：（新しい学校に[n]　　　　いくのはチョットふあんやけど・・・[n]　　　　一緒にがんばろな！）	MISAKI: (New school is[n]  a bit scary, but[n]  let us do our best!)
+u049b24_02	u049b24	2	みさき	story	22	[t][wm][x,6,22,$16,$1b][g6,s3uuuuuuu][af0,2,16][wt20][af0,0,16][wt20][af0,2,16][wt20][f1]みさき：・・・？	[t][wm][x,6,22,$16,$1b][g6,s3uuuuuuu][af0,2,16][wt20][af0,0,16][wt20][af0,2,16][wt20][f1]MISAKI: ...?
+u049b24_03	u049b24	3	みさき	story	22	みさき：えーと・・・左でええんやったっけ？[n]　　　　どうしよう、また　みち　まちがえて[n]　　　　しもたんかな・・・	MISAKI: Um... was it[n]  left? Oh no, did I[n]  get lost again...?
+u049b24_04	u049b24	4	？？？	story	22	[wm][a6,2,16]？？？：それ・・・エンジェルでしょ？	[wm][a6,2,16]???: That... is an[n]  Angel, right?
+u049b24_05	u049b24	5	みさき	story	22	[wt10][af0,0,16][s$67][f1]みさき：な？	[wt10][af0,0,16][s$67][f1]MISAKI: Huh?
+u049b24_06	u049b24	6	？？？	story	22	[bc4]？？？：見せてもらってもいい？	[bc4]???: Can I see her?
+u049b24_07	u049b24	7	みさき	story	22	[v$d4]みさき：・・・あ、うん　ええよ	[v$d4]MISAKI: Ah, yes, sure.
+u049b24_08	u049b24	8	？？？	story	22	？？？：ふーん、けいりょう型ね[n]　　　　小さいけどバネがきいてて・・・[n]　　　　スピードがありそう	???: Hmm, lightweight[n]  type. Small, springy[n]  and speedy!
+u049b24_09	u049b24	9	みさき	story	22	[f2]みさき：え、なんでそんなことがわかるん？	[f2]MISAKI: Huh? How can[n]  you tell all that?
+u049b24_10	u049b24	10	？？？	story	22	？？？：だってほら、このかんせつが・・・[n]　　　　・・・あれ？	???: Look, this joint[n]  here... ...Huh?
+u049b24_11	u049b24	11	みさき	story	22	[f1]みさき：？？？	[f1]MISAKI: ???
+u049b24_12	u049b24	12	？？？	story	22	？？？：・・・この子、どうしてはだかなの？	???: ...Why is this[n]  girl naked?
+u049b24_13	u049b24	13	みさき	story	22	[f2]みさき：あ！ま、まだきのう買ったばかりで、[n]　　　　ふくはできてないんよ！	[f2]MISAKI: Ah! I bought[n]  her yesterday, so[n]  no clothes yet!
+u049b24_14	u049b24	14	？？？	story	22	？？？：でも、はだかはかわいそうよ[n]　　　　・・・・・・・・・・・・・・・・・・[n]　　　　・・・・・・・・・はい、できた	???: But poor thing,[n]  naked like that...[n]  ......There, done.
+u049b24_15	u049b24	15	みさき	story	22	[bc-][i9][f3][v$d4]みさき：あ・・・ありがと！	[bc-][i9][f3][v$d4]MISAKI: Th-thank you!
+u049b24_16	u049b24	16	？？？	story	22	[wt20][i-][bc4]？？？：あなた、名前は？	[wt20][i-][bc4]???: What is your[n]  name, then?
+u049b24_17	u049b24	17	みさき	story	22	みさき：え？・・・わたしは鈴原みさき、[n]　　　　この子はヒカルっていうの！	MISAKI: Eh? ...I am[n]  Misaki Suzuhara,[n]  and she is Hikaru!
+u049b24_18	u049b24	18	？？？	story	22	？？？：いい名前ね、わたしは・・・	???: A nice name.[n]  As for me, I am...
+u049b24_19	u049b24	19	？？？	story	22	[bc-][x,5,22,$15,$1a]？？？：鳩子ーっ！！	[bc-][x,5,22,$15,$1a]???: Hatoko!!
+u049b24_20	u049b24	20	？？？	story	22	[x,5,22,$15,$1a][g5,s5uuuuuu][wm][af5,2,16][br3][f1]？？？：お前、勝手にきえるなよ！[n]　　　　いつもいつもー！！	[x,5,22,$15,$1a][g5,s5uuuuuu][wm][af5,2,16][br3][f1]???: Do not just[n]  vanish on me! Every[n]  single time!!
+u049b24_21	u049b24	21	？？？	story	22	[bl4]？？？：もう、すぐ子どもあつかいするんだから[n]　　　　ようちえんくらい、一人でいけるわ	[bl4]???: You always treat[n]  me like a child![n]  I can go alone!
+u049b24_22	u049b24	22	？？？	story	22	？？？：あのなー[n]　　　　お前はまだ、ようちえんじ　だろ！	???: Listen![n]  You are still a[n]  kindergartener!
+u049b24_23	u049b24	23	？？？	story	22	？？？：・・・この子、知り合いなのか？	???: ...Do you know[n]  this girl?
+u049b24_24	u049b24	24	？？？	story	22	？？？：いま知り合ったの	???: We just met.
+u049b24_25	u049b24	25	？？？	story	22	？？？：わたし、小林鳩子[c4]（こばやし　はとこ）[c0][n]　　　　エリオル学園ようとうぶ　の[n]　　　　ラビットぐみ	???: [c4]Hatoko Kobayashi[c0][n]Rabbit class, Eriol[n]Academy kindergarten!
+u049b24_26	u049b24	26	鳩子	story	22	鳩子：こっちは、いちおう、わたしの兄[n]　　　小林虎太郎[c4]（こばやし　こたろう）[c0][n]　　　エリオル学園ちゅうとうぶの１年生	HATOKO: My sort-of[n]bro, [c4]Kotaro Kobayashi[c0],[n]Eriol Academy, year 1!
+u049b24_27	u049b24	27	虎太郎	story	22	虎太郎：ん？いちおうってなんだよ！	KOTARO: Huh? What do[n]  you mean, sort of!
+u049b24_28	u049b24	28	みさき	story	22	[f3]みさき：ちゅうとうぶ１年・・・[n]　　　　わたしとおなじだ！	[f3]MISAKI: Middle school,[n]  first year... same[n]  as me!
+u049b24_29	u049b24	29	虎太郎	story	22	虎太郎：じゃあ・・・新入生なのか！？	KOTARO: So... you are[n]  a new student!?
+u049b24_30	u049b24	30	みさき	story	22	[f1]みさき：うん	[f1]MISAKI: Yeah.
+u049b24_31	u049b24	31	虎太郎	story	22	虎太郎：・・・・・・・・・・・・	KOTARO: ............
+u049b24_32	u049b24	32	みさき	story	22	みさき：・・・・・・・・・・・・	MISAKI: ............
+u049b24_33	u049b24	33	鳩子	story	22	鳩子：・・・で、お二人さん　ちゅうとうぶは[n]　　　入学式のじかんじゃない？	HATOKO: Is it not time[n]  for the entrance[n]  ceremony, you two?
+u049b24_34	u049b24	34	虎太郎	story	22	虎太郎：あ・・・！	KOTARO: Ah...!
+u049b24_35	u049b24	35	みさき	story	22	[f2]みさき：あっ！！	[f2]MISAKI: Ah!!
+u049b24_36	u049b24	36	鳩子	story	22	鳩子：じゃあ、わたしはようとうぶへ[n]　　　いくから、またねー	HATOKO: Well, I am off[n]  to kindergarten![n]  See you!
+u049b24_37	u049b24	37	虎太郎	story	22	[br-][bl-][g6,rrrrrrrr][wt50]虎太郎：・・・まったく鳩子のやつ・・・	[br-][bl-][g6,rrrrrrrr][wt50]KOTARO: Honestly,[n]  that Hatoko...
+u049b24_38	u049b24	38	みさき	story	22	[f1]みさき：あの、小林・・・くん？[n]　　　　学校、はよ　いかへんと・・・	[f1]MISAKI: Um, Kobayashi?[n]  We should hurry[n]  to school...
+u049b24_39	u049b24	39	虎太郎	story	22	虎太郎：そうだ、入学式！	KOTARO: Oh! The[n]  entrance ceremony!
+u049b24_40	u049b24	40	みさき	story	22	[D6][f4]みさき：いそがんと！	[D6][f4]MISAKI: Hurry, hurry!
+u049b24_41	u049b24	41	虎太郎	story	22	虎太郎：いそがないと！！	KOTARO: Let us hurry!!
 u049b24_42	u049b24	42		story	22	[af5,2,16][g5,s5r][wm][g5,s5rrrrrrrr][g0,s5rrrrrrrr][wm][dw>]	
 u04a4dc_00	u04a4dc	0		story	22	[x,1,25,$20,$09][Z1][D1]	
 u04a4f4_00	u04a4f4	0		story	22	[x,0,25,$20,$09][Z0][x,10,19,$1a,$1d][D0]	
 u04a51c_00	u04a51c	0		story	22	[B$0]	
-u04a524_00	u04a524	0	みさき	story	22	[f5]みさき：わたし・・・ほんまに東京で[n]　　　　やっていけるんやろか・・・	
-u04a524_01	u04a524	1	みさき	story	22	[wt20][s$de][i0][f1]みさき：・・・・・・・・・・・・・・・？？	
+u04a524_00	u04a524	0	みさき	story	22	[f5]みさき：わたし・・・ほんまに東京で[n]　　　　やっていけるんやろか・・・	[f5]MISAKI: Can I really[n]  make it here in[n]  Tokyo...?
+u04a524_01	u04a524	1	みさき	story	22	[wt20][s$de][i0][f1]みさき：・・・・・・・・・・・・・・・？？	[wt20][s$de][i0][f1]MISAKI: ...........??
 u04a524_02	u04a524	2		story	22	[i-][s$df][wt40][db>]	
-u04a5c0_00	u04a5c0	0	みさき	story	22	[f1]みさき：いってきまーす！	
+u04a5c0_00	u04a5c0	0	みさき	story	22	[f1]みさき：いってきまーす！	[f1]MISAKI: I am off!
 u04a5c0_01	u04a5c0	1		story	22	[db>]	
 u04a5e4_00	u04a5e4	0		story	22	[D0]	
 u04a5e8_00	u04a5e8	0		story	22	[db<][f7]	
 u04a5f0_00	u04a5f0	0		story	22	[wt40][db>]	
-u04a5fc_00	u04a5fc	0	祥子	story	22	[g4,s3uuuuurrrrr][wm][af4,2,16][bc2][f1]祥子：えー！　東京駅からここまで　あるいて[n]　　　こようなんて、そんなムチャだよ！[n]　　　なん駅あると思ってんの？	
-u04a5fc_01	u04a5fc	1	みさき	story	22	[f6]みさき：えへ、ちょっといろいろあって、[n]　　　　買いものしたら　おかねが・・・	
-u04a5fc_02	u04a5fc	2	祥子	story	22	祥子：ふーん、東京ついてすぐ買いもの[n]　　　なんて、みさきも女の子だねぇ	
-u04a5fc_03	u04a5fc	3	祥子	story	22	[bc-][g4,s3uurrrd]祥子：で、なに買ってきたの？[n]　　　中、見ちゃうわよー[wm][af4,0,16][a1,2,16]	
-u04a5fc_04	u04a5fc	4	祥子	story	22	[wt20]祥子：・・・・・・・・・・・・・・・・・・・[n]　　　あ、これ・・・	
-u04a5fc_05	u04a5fc	5	みさき	story	22	[f1]みさき：それエンジェリックレイヤー、それで[n]　　　　じぶんだけのエンジェルがつくれるんよ	
-u04a5fc_06	u04a5fc	6	みさき	story	22	[f6]みさき：たまたま　東京駅のＴＶで[n]　　　　見たんだけど、白い羽はえたんが[n]　　　　めちゃカッコよかったんよー	
-u04a5fc_07	u04a5fc	7	みさき	story	22	[f01]みさき：それでわたしもやってみよ思て・・・[n]　　　　どうしたん？　おばさん？[n]　　　　祥子おばさ・・・	
-u04a5fc_08	u04a5fc	8	祥子	story	22	[bc2][f5]祥子：祥子さんでしょ、祥子さん！[W,0,5,3][n]　　　これでも、びじんニュースキャスターで[n]　　　とおっているんだから！	
-u04a5fc_09	u04a5fc	9	祥子	story	22	[f1]祥子：ま、たしかに　あんたの　おかあさんの[n]　　　妹では　あるんだけどねー	
-u04a5fc_10	u04a5fc	10	祥子	story	22	祥子：・・・萩子[c4]（しゅうこ）[c0]姉さんと[n]　　　最後にあったのは・・・いつ？	
-u04a5fc_11	u04a5fc	11	みさき	story	22	みさき：おかあさん？ようちえんのころだよー[n]　　　　もう、あんましおぼえとらんけど・・・	
-u04a5fc_12	u04a5fc	12	みさき	story	22	みさき：おかあさん、おしごと[n]　　　　いそがしいんやと思う	
-u04a5fc_13	u04a5fc	13	みさき	story	22	みさき：でも、まい月[n]　　　　おかねもおくってくれるし・・・	
-u04a5fc_14	u04a5fc	14	みさき	story	22	みさき：そのおかげでわたし、[n]　　　　東京の学校にいけるんやもん！	
-u04a5fc_15	u04a5fc	15	祥子	story	22	祥子：そっか、そうだよね・・・[n]　　　さ、つかれたでしょ[n]　　　おふろ、入っちゃいな！	
-u04a5fc_16	u04a5fc	16	みさき	story	22	[f6]みさき：うん！	
-u04a5fc_17	u04a5fc	17	みさき	story	22	[f1]みさき：あ、そやエンジェルエッグ、おふろで[n]　　　　開けろってかいてあったから、これ[n]　　　　おふろにもってかな！	
-u04a5fc_18	u04a5fc	18	祥子	story	22	[bc-][t][j,0,0,0,1][g1,ddddld][wm][D1][wt70][g4,s3d][wm][af4,0,16][wt30][bc2][f7]祥子：やっぱ・・・[n]　　　ち　はあらそえんのかねぇ・・・	
+u04a5fc_00	u04a5fc	0	祥子	story	22	[g4,s3uuuuurrrrr][wm][af4,2,16][bc2][f1]祥子：えー！　東京駅からここまで　あるいて[n]　　　こようなんて、そんなムチャだよ！[n]　　　なん駅あると思ってんの？	[g4,s3uuuuurrrrr][wm][af4,2,16][bc2][f1]SHOKO: What! On foot[n]  from Tokyo Station?[n]  How many stations?!
+u04a5fc_01	u04a5fc	1	みさき	story	22	[f6]みさき：えへ、ちょっといろいろあって、[n]　　　　買いものしたら　おかねが・・・	[f6]MISAKI: Heh, a few[n]  things came up,[n]  and my money went...
+u04a5fc_02	u04a5fc	2	祥子	story	22	祥子：ふーん、東京ついてすぐ買いもの[n]　　　なんて、みさきも女の子だねぇ	SHOKO: First thing in[n]  Tokyo, shopping![n]  Such a girl, Misaki!
+u04a5fc_03	u04a5fc	3	祥子	story	22	[bc-][g4,s3uurrrd]祥子：で、なに買ってきたの？[n]　　　中、見ちゃうわよー[wm][af4,0,16][a1,2,16]	[bc-][g4,s3uurrrd]SHOKO: So what did you[n]  buy? Let me take a[n]  look inside![wm][af4,0,16][a1,2,16]
+u04a5fc_04	u04a5fc	4	祥子	story	22	[wt20]祥子：・・・・・・・・・・・・・・・・・・・[n]　　　あ、これ・・・	[wt20]SHOKO: ..............[n]  Ah, this is...
+u04a5fc_05	u04a5fc	5	みさき	story	22	[f1]みさき：それエンジェリックレイヤー、それで[n]　　　　じぶんだけのエンジェルがつくれるんよ	[f1]MISAKI: Angelic Layer![n]  With it you can make[n]  your own Angel!
+u04a5fc_06	u04a5fc	6	みさき	story	22	[f6]みさき：たまたま　東京駅のＴＶで[n]　　　　見たんだけど、白い羽はえたんが[n]　　　　めちゃカッコよかったんよー	[f6]MISAKI: Saw it on TV[n]at Tokyo Station.[n]White wings, so cool!
+u04a5fc_07	u04a5fc	7	みさき	story	22	[f01]みさき：それでわたしもやってみよ思て・・・[n]　　　　どうしたん？　おばさん？[n]　　　　祥子おばさ・・・	[f01]MISAKI: So I wanted to[n]  try too! What is[n]  wrong, Aunt Shoko...
+u04a5fc_08	u04a5fc	8	祥子	story	22	[bc2][f5]祥子：祥子さんでしょ、祥子さん！[W,0,5,3][n]　　　これでも、びじんニュースキャスターで[n]　　　とおっているんだから！	[bc2][f5]SHOKO: Shoko![W,0,5,3][n]  Not Auntie! I am a[n]  pretty news anchor!
+u04a5fc_09	u04a5fc	9	祥子	story	22	[f1]祥子：ま、たしかに　あんたの　おかあさんの[n]　　　妹では　あるんだけどねー	[f1]SHOKO: Well, I am[n]  the younger sister[n]  of your mother.
+u04a5fc_10	u04a5fc	10	祥子	story	22	祥子：・・・萩子[c4]（しゅうこ）[c0]姉さんと[n]　　　最後にあったのは・・・いつ？	SHOKO: ...When did I[n]  last see my sister[n]  [c4]Shuko[c0]?
+u04a5fc_11	u04a5fc	11	みさき	story	22	みさき：おかあさん？ようちえんのころだよー[n]　　　　もう、あんましおぼえとらんけど・・・	MISAKI: Mom? Back in[n]kindergarten. I do not[n]recall much...
+u04a5fc_12	u04a5fc	12	みさき	story	22	みさき：おかあさん、おしごと[n]　　　　いそがしいんやと思う	MISAKI: Mom must be[n]  busy with her work.
+u04a5fc_13	u04a5fc	13	みさき	story	22	みさき：でも、まい月[n]　　　　おかねもおくってくれるし・・・	MISAKI: But she sends[n]  me money every[n]  month, so...
+u04a5fc_14	u04a5fc	14	みさき	story	22	みさき：そのおかげでわたし、[n]　　　　東京の学校にいけるんやもん！	MISAKI: Thanks to[n]  her, I can go to[n]  school in Tokyo!
+u04a5fc_15	u04a5fc	15	祥子	story	22	祥子：そっか、そうだよね・・・[n]　　　さ、つかれたでしょ[n]　　　おふろ、入っちゃいな！	SHOKO: I see... Right.[n]  Come on, you must be[n]  tired. Take a bath!
+u04a5fc_16	u04a5fc	16	みさき	story	22	[f6]みさき：うん！	[f6]MISAKI: Okay!
+u04a5fc_17	u04a5fc	17	みさき	story	22	[f1]みさき：あ、そやエンジェルエッグ、おふろで[n]　　　　開けろってかいてあったから、これ[n]　　　　おふろにもってかな！	[f1]MISAKI: Angel Egg says[n]open it in the bath,[n]so I will take it in!
+u04a5fc_18	u04a5fc	18	祥子	story	22	[bc-][t][j,0,0,0,1][g1,ddddld][wm][D1][wt70][g4,s3d][wm][af4,0,16][wt30][bc2][f7]祥子：やっぱ・・・[n]　　　ち　はあらそえんのかねぇ・・・	[bc-][t][j,0,0,0,1][g1,ddddld][wm][D1][wt70][g4,s3d][wm][af4,0,16][wt30][bc2][f7]SHOKO: As I thought...[n]  blood will tell, I[n]  suppose...
 u04a5fc_19	u04a5fc	19		story	22	[db>][Z0]	
-u04acac_00	u04acac	0	みさき	story	22	[wt100][i7][f1]みさき：これがドール・・・[n]　　　　ちょっと、こわいかも・・・	
-u04acac_01	u04acac	1	みさき	story	22	みさき：・・・ううん、でもがんばらんと[n]　　　　わたしだけのエンジェル、[n]　　　　つくるんやもん！	
+u04acac_00	u04acac	0	みさき	story	22	[wt100][i7][f1]みさき：これがドール・・・[n]　　　　ちょっと、こわいかも・・・	[wt100][i7][f1]MISAKI: So this is[n]  the doll... It is[n]  kind of scary...
+u04acac_01	u04acac	1	みさき	story	22	みさき：・・・ううん、でもがんばらんと[n]　　　　わたしだけのエンジェル、[n]　　　　つくるんやもん！	MISAKI: ...No, I will[n]  do my best! I am[n]  making my own Angel!
 u04acac_02	u04acac	2		story	22	[i-][t][wt130][db>][Z1]	
-u04ad70_00	u04ad70	0	女の子	story	22	[f1]女の子：これから　じゅくにいくの	
+u04ad70_00	u04ad70	0	女の子	story	22	[f1]女の子：これから　じゅくにいくの	[f1]GIRL: Going to cram[n]school now.
 u04ad70_01	u04ad70	1		story	22		
-u04ad98_00	u04ad98	0	男	story	22	[f1]男：うるさいなぁ、まよったんなら[n]　　駅員に聞けよな！	
+u04ad98_00	u04ad98	0	男	story	22	[f1]男：うるさいなぁ、まよったんなら[n]　　駅員に聞けよな！	[f1]MAN: Stop bugging me![n]  If you are lost,[n]  ask the staff!
 u04ad98_01	u04ad98	1		story	22		
-u04add4_00	u04add4	0	男	story	22	[f1]男：こ、このポスターの子、かわいいなぁ[n]　　き、きみも　そう思うだろぉ？	
-u04add4_01	u04add4	1	みさき	story	22	[f2]みさき：え？・・そ、そそ、そうですね	
+u04add4_00	u04add4	0	男	story	22	[f1]男：こ、このポスターの子、かわいいなぁ[n]　　き、きみも　そう思うだろぉ？	[f1]MAN: Th, this poster[n]  girl is cute. Y,[n]  you think so too?
+u04add4_01	u04add4	1	みさき	story	22	[f2]みさき：え？・・そ、そそ、そうですね	[f2]MISAKI: Eh? ...[n]Y, y-yes, she is.
 u04add4_02	u04add4	2		story	22	[a48,2,16]	
-u04ae54_00	u04ae54	0	みさき	story	22	[f1]みさき：あ、あのー	
-u04ae54_01	u04ae54	1	女	story	22	女：ごめんなさい、こうみえても[n]　　いそがしいのよ[n]　　こんど　じかんが　あるときにね	
-u04ae54_02	u04ae54	2	みさき	story	22	[af57,0,16][f5]みさき：東京の人、[n]　　　　なんかみんな　いそがしそうやな・・・	
+u04ae54_00	u04ae54	0	みさき	story	22	[f1]みさき：あ、あのー	[f1]MISAKI: Um, excuse me.
+u04ae54_01	u04ae54	1	女	story	22	女：ごめんなさい、こうみえても[n]　　いそがしいのよ[n]　　こんど　じかんが　あるときにね	WOMAN: Sorry, I am[n]  busier than I look.[n]  Another time, okay?
+u04ae54_02	u04ae54	2	みさき	story	22	[af57,0,16][f5]みさき：東京の人、[n]　　　　なんかみんな　いそがしそうやな・・・	[af57,0,16][f5]MISAKI: Everyone in[n]  Tokyo seems so[n]  busy...
 u04ae54_03	u04ae54	3		story	22		
-u04af14_00	u04af14	0	女	story	22	[f1]女：しんじゅく駅まではいくらかしら？	
+u04af14_00	u04af14	0	女	story	22	[f1]女：しんじゅく駅まではいくらかしら？	[f1]WOMAN: How much to[n]  Shinjuku Station?
 u04af14_01	u04af14	1		story	22	[af66,3,16]	
-u04af48_00	u04af48	0	みさき	story	22	[f1]みさき：すみません、えきの　でぐちは[n]　　　　どこですか？	
-u04af48_01	u04af48	1	駅員	story	22	駅員：かいさつぐちを　でて　つきあたりを[n]　　　みぎ　に　なります	
-u04af48_02	u04af48	2	みさき	story	22	[f6]みさき：ありがとうございました	
+u04af48_00	u04af48	0	みさき	story	22	[f1]みさき：すみません、えきの　でぐちは[n]　　　　どこですか？	[f1]MISAKI: Excuse me,[n]  where is the station[n]  exit?
+u04af48_01	u04af48	1	駅員	story	22	駅員：かいさつぐちを　でて　つきあたりを[n]　　　みぎ　に　なります	ATTENDANT: Go out the[n]  gates and turn right[n]  at the end.
+u04af48_02	u04af48	2	みさき	story	22	[f6]みさき：ありがとうございました	[f6]MISAKI: Thank you[n]  very much!
 u04af48_03	u04af48	3		story	22		
-u04aff0_00	u04aff0	0	店員	story	22	[f1]店員：いらっしゃいませ[n]　　　なにを　おもとめですか？	
-u04aff0_01	u04aff0	1	みさき	story	22	[f2]みさき：まっ、まだ決めてないんです[n]　　　　（きのう　おかね　つかいすぎたから、[n]　　　　買いものはひかえよっと）	
+u04aff0_00	u04aff0	0	店員	story	22	[f1]店員：いらっしゃいませ[n]　　　なにを　おもとめですか？	[f1]CLERK: Welcome![n]  What can I get you?
+u04aff0_01	u04aff0	1	みさき	story	22	[f2]みさき：まっ、まだ決めてないんです[n]　　　　（きのう　おかね　つかいすぎたから、[n]　　　　買いものはひかえよっと）	[f2]MISAKI: N, not yet.[n](I spent too much[n]yesterday. Hold back.)
 u04aff0_02	u04aff0	2		story	22		
-u04b0a4_00	u04b0a4	0	みさき	story	22	[f1]みさき：えーっと、あのー・・・	
-u04b0a4_01	u04b0a4	1	店員	story	22	店員：こんにちは、ごようけんは[n]　　　なんでしょう？	
-u04b0a4_02	u04b0a4	2	みさき	story	22	みさき：レイヤーのこと、[n]　　　　聞きたいんですけど・・・	
+u04b0a4_00	u04b0a4	0	みさき	story	22	[f1]みさき：えーっと、あのー・・・	[f1]MISAKI: Um, well...
+u04b0a4_01	u04b0a4	1	店員	story	22	店員：こんにちは、ごようけんは[n]　　　なんでしょう？	CLERK: Hello there.[n]  What are you[n]  looking for?
+u04b0a4_02	u04b0a4	2	みさき	story	22	みさき：レイヤーのこと、[n]　　　　聞きたいんですけど・・・	MISAKI: I would like[n]  to ask about the[n]  Layer...
 u04b0a4_03	u04b0a4	3	店員	story	22	店員：レイヤー・・・[n]　　　ああ、エントリーですね[n]　　　しょうしょうお待ち下さい	
 u04b0a4_04	u04b0a4	4	みさき	story	22	[f2]みさき：エントリー？[n]　　　　（エントリーってなんのことやろ？）[n]　　　　・・・は、はい！	
 u04b0a4_05	u04b0a4	5	店員	story	22	店員：はい、どうぞ[n]　　　エントリーナンバーは１５です	

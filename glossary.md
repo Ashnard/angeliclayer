@@ -48,7 +48,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 円香 | Madoka | | character | |
 | 楓 | Kaede | | character | |
 | 最 | Sai | | character | |
-| 萩子 | Hagiko | | character | |
+| 萩子 | Shuko | | in-game furigana しゅうこ; use Shuko | Hagiko |
 | 京子 | Kyoko | | character | |
 | アテナ | Athena | | champion Angel | |
 | エレーン | Elaine | | Angel | |
@@ -71,6 +71,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | αボタン / βボタン | A button / B button | | | |
 | 山の手せん | Yamanote Line | | train line | |
 | えびす駅 | Ebisu Station | | | |
+| ラビットぐみ | Rabbit class | | school class | |
+| ようとうぶ | kindergarten | | Eriol Academy kindergarten | |
 | コンセントレーション | Concentration | | battle resource | |
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |
