@@ -90,6 +90,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ピッフル | Piffle | | | |
 | 大会会場 | Tournament Hall | | place | |
 | マイエンジェルモード | My Angel Mode | | game mode | |
+| 氷川優子 | Yuko Hikawa | | character | |
+| 高速の鈴鹿 | Flash Suzuka | | Suzuka move/epithet | |
 | コンセントレーション | Concentration | | battle resource | |
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |
