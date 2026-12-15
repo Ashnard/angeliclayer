@@ -27,14 +27,38 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 鈴原みさき / みさき | Misaki Suzuhara / Misaki | | main character, 12-year-old | Misaki-chan, Suzuhara-san |
+| 三原一郎 / いっちゃん | Ichiro Mihara / Icchan | | eccentric creator of Angelic Layer | I-chan, Itchan |
+| 小林虎太郎 / 虎太郎 | Kotaro Kobayashi / Kotaro | | Misaki's classmate and friend | Tora |
+| 小林鳩子 / 鳩子 | Hatoko Kobayashi / Hatoko | | Kotaro's younger sister | Hatoko-chan |
+| 木崎珠代 / 珠代 | Tamayo Kizaki / Tamayo | | Misaki's friend | Tamayo-chan |
+| 浅見祥子 / 祥子 | Shoko Asami / Shoko | | Misaki's aunt, newscaster | Shouko, Sachiko |
+| 三原王二郎 / 王二郎 | Ojiro Mihara / Ojiro | | Icchan's brother / rival | Ohjiro |
+| ヒカル | Hikaru | | Misaki's Angel | Hikaru-chan |
+| 鈴鹿 | Suzuka | | Angel | |
+| マオ | Mao | | Angel | |
+| エンジェル | Angel | | fighting doll | |
+| デウス | Deus | | Angel controller/owner | |
+| レイヤー | Layer | | battle arena / game | |
+| エンジェルエッグ | Angel Egg | | starting item | |
+| エンジェリックレイヤー | Angelic Layer | | the game/sport | |
+| コンセントレーション | Concentration | | battle resource | |
+| モジュール | Module | | equipped moves | |
+| アイテム | Item | | | |
+| シナリオ | Scenario | | story chapter | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 東京 | Tokyo | | | |
+| 和歌山 | Wakayama | | | |
+| エリオル学園 | Eriol Academy | | Misaki's school | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| ウィザード | Wizard | | tutorial opponent | |
+| アンジェル? | | | | |
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+- (none yet; batches b001-b024 split into work/tl, unassigned)
