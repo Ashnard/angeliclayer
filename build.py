@@ -2,6 +2,7 @@
 
     python -X utf8 build.py              # full build -> build/angeliclayer_en.gba
     python -X utf8 build.py --identity   # unpack+repack with no edits -> build/identity.gba (must equal the ROM)
+    python -X utf8 build.py --proof      # one English page -> build/proof.gba
 
 Checks the dump against rom.sha1 first. Units whose English fits the original byte budget stay in place (zero-padded);
 longer ones are appended in free space (0x5FC018+) and every u32 pointer to the old address is rewritten.
@@ -30,6 +31,7 @@ OUT = BUILD / "angeliclayer_en.gba"
 FREE_START = 0x5FC018
 ARCHIVE_START = 0x3B2685  # ns archive: never patch words at/after this offset
 ROM_SIZE = 0x800000
+PROOF_PAGE = "[v$d4][f1]MISAKI: Phew![n]I made it!"
 
 
 def pointer_slots(d: bytes, target: int) -> list[int]:
@@ -56,15 +58,17 @@ def load_pages() -> dict[str, list[dict]]:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--identity", action="store_true", help="repack with no edits for the byte-identical test")
-    ap.add_argument("--markers", action="store_true", help="marker build: every Japanese page becomes 'ID <unit> <page>'")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--identity", action="store_true", help="repack with no edits for the byte-identical test")
+    mode.add_argument("--markers", action="store_true", help="marker build: every Japanese page becomes 'ID <unit> <page>'")
+    mode.add_argument("--proof", action="store_true", help="only Misaki's first page in English")
     ap.add_argument("--out", type=Path, help="output ROM path")
     a = ap.parse_args(argv)
 
     check_rom.check()
     orig = ROM.read_bytes()
     d = bytearray(orig)
-    units_script = load_pages()
+    units_script = {} if a.proof else load_pages()
     BUILD.mkdir(exist_ok=True)
     if a.out:
         out_path = a.out
@@ -72,6 +76,8 @@ def main(argv=None) -> int:
         out_path = BUILD / "identity.gba"
     elif a.markers:
         out_path = BUILD / "angeliclayer_markers.gba"
+    elif a.proof:
+        out_path = BUILD / "proof.gba"
     else:
         out_path = OUT
     JP_DISPLAY = re.compile(r"[\u3001-\u30ff\u3400-\u9fff\uff01-\uff60]")
@@ -94,6 +100,8 @@ def main(argv=None) -> int:
         rows = units_script.get(uid)
         if rows is None:
             rows = [{"id": f"{uid}_{i:02d}", "jp": p, "en": ""} for i, p in enumerate(orig_pages)]
+        if a.proof and uid == "u0452a8":
+            rows[0]["en"] = PROOF_PAGE
         if [r["jp"] for r in rows] != orig_pages:
             sys.exit(f"{uid}: script/pages.tsv JP differs from the ROM (re-run tools/extract.py?): {rows[0]['jp']!r}")
         translated = any(r.get("en") for r in rows)
@@ -149,6 +157,22 @@ def main(argv=None) -> int:
             sys.exit(f"identity build differs from the original at {len(diff)} bytes, first 0x{diff[0]:x}")
         out_path.write_bytes(d)
         print(f"identity ok: {out_path.relative_to(ROOT)} is byte-identical ({hashlib.sha1(d).hexdigest()})")
+        return 0
+
+    if a.proof:
+        # The verified opening pointer and the relocated unit are the only permitted edits.
+        start = 0x452A8
+        slot = 0x165E4
+        end = orig.index(b"\0", start) + 1
+        rest = orig[orig.index(b"%p", start, end):end]
+        message = tc.encode_en(PROOF_PAGE) + rest
+        expected = bytearray(orig)
+        struct.pack_into("<I", expected, slot, 0x08000000 | FREE_START)
+        expected[FREE_START:FREE_START + len(message)] = message
+        if d != expected:
+            sys.exit("proof differs outside the opening page or its verified relocation")
+        out_path.write_bytes(d)
+        print(f"one-page proof: {out_path} ({hashlib.sha1(d).hexdigest()})")
         return 0
 
     out_path.write_bytes(d)

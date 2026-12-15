@@ -109,6 +109,17 @@ class NSArchive(unittest.TestCase):
 
 
 class IdentityBuild(unittest.TestCase):
+    def test_opening_proof(self):
+        subprocess.run([sys.executable, "-X", "utf8", "build.py", "--proof"], cwd=ROOT,
+                       check=True, capture_output=True)
+        proof = (ROOT / "build" / "proof.gba").read_bytes()
+        pointer = int.from_bytes(proof[0x165E4:0x165E8], "little")
+        self.assertEqual(pointer, 0x085FC018)
+        opening = proof[pointer - 0x08000000:].split(b"\0", 1)[0]
+        first, rest = opening.split(b"%p", 1)
+        self.assertEqual(first.decode("cp932"), "%v$d4%f1ＭＩＳＡＫＩ：　Ｐｈｅｗ！%nＩ　ｍａｄｅ　ｉｔ！")
+        self.assertEqual(rest, ROM.read_bytes()[0x452A8:].split(b"\0", 1)[0].split(b"%p", 1)[1])
+
     def test_identity_is_byte_identical(self):
         r = subprocess.run([sys.executable, "-X", "utf8", "build.py", "--identity"], cwd=ROOT,
                            capture_output=True, text=True)
