@@ -156,171 +156,171 @@ u042dd8_00	u042dd8	0		story	22	ＣＴＲマジックガード	CTR Magic Guard
 u042df0_00	u042df0	0		story	22	コンセントレーション　６　　鈴鹿のひっさつわざで、はんげき	Concentration 6[n]Counterattack with[n]Suzuka special move.
 u042e2c_00	u042e2c	0		story	22	ＣＴＲローリングサンダー	CTR Rolling Thunder
 u042e78_00	u042e78	0		story	22	コンセントレーション　４　　アテナのひっさつわざではんげき！	Concentration 4[n]Counterattack with[n]Athena special move!
-u042eb8_00	u042eb8	0		story	22	ＣＴＲレッグロックスロー	
-u042ed8_00	u042ed8	0		story	22	コンセントレーション　１　　相手の攻撃を、キックではんげき！	
-u042f18_00	u042f18	0		story	22	ＣＴＲキック	
-u042f58_00	u042f58	0		story	22	コンセントレーション　２　　相手をうしろへほうりなげる	
-u042f90_00	u042f90	0		story	22	バックフリップ	
-u042fac_00	u042fac	0		story	22	みしよう（あきモジュールです。デバッグモードを入れると出るだけです）	
-u042ff4_00	u042ff4	0		story	22	つかえません！	
-u04302c_00	u04302c	0		story	22	コンセントレーション　３　　相手をひっかけてふっとばします	
-u043068_00	u043068	0		story	22	ラリアット	
-u043094_00	u043094	0		story	22	コンセントレーション　２　　相手のうしろへまわりこむ	
-u0430cc_00	u0430cc	0		story	22	まわりこみ	
-u043108_00	u043108	0		story	22	コンセントレーション　３　　すばやくうしろへ２マスいどうし、相手とのきょりをとろう	
-u04315c_00	u04315c	0		story	22	バックてんｘ２	
-u043188_00	u043188	0		story	22	コンセントレーション　２　　すばやくうしろへいどうし、相手とのきょりをとろう	
-u0431d8_00	u0431d8	0		story	22	バックてん	
-u0431f8_00	u0431f8	0		story	22	せつめい	
-u043208_00	u043208	0		story	22	ぼうぐ１６	
-u043214_00	u043214	0		story	22	ぼうぐ１５	
-u043220_00	u043220	0		story	22	ぼうぐ１４	
-u04322c_00	u04322c	0		story	22	ぼうぐ１３	
-u043238_00	u043238	0		story	22	クリティカルヒットをねらえるはず！　　　　　ダメージをへらし、そうかいなファイトを！！	
-u043290_00	u043290	0		story	22	アスモデウスマテル	
-u0432a4_00	u0432a4	0		story	22	とにかく攻撃をさけたいあなたに！　　　　　　相手のミスをさそい、ダメージもへらします	
-u0432fc_00	u0432fc	0		story	22	バルベリトマテル	
-u043310_00	u043310	0		story	22	天使ののうりょくをひきだせます！　　　　　　クリティカルヒットをねらうならこれ！	
-u043364_00	u043364	0		story	22	ウェリエマテル	
-u043374_00	u043374	0		story	22	天使ののうりょくをひきだせます！　　　　　　防御をＵＰ、クリティカルヒットは出やすく！	
-u0433cc_00	u0433cc	0		story	22	アスタロトマテル	
-u0433e0_00	u0433e0	0		story	22	あなたの天使をみがるに！！　　　　　　　　　あたりやすく、よけやすい！！	
-u04342c_00	u04342c	0		story	22	ロステルマテル	
-u04343c_00	u04343c	0		story	22	攻撃があたらないとおなやみのあなたに！！　　めいちゅうだけでなく　攻撃・防御もＵＰ！	
-u043494_00	u043494	0		story	22	オエイレトマテル	
-u0434a8_00	u0434a8	0		story	22	防御はこれひとつで、あんしんサポート！　　　せっきょくてきなファイトができそうです	
-u0434fc_00	u0434fc	0		story	22	セラフィムマテル	
-u043510_00	u043510	0		story	22	防御にふあんをかんじるあなたに！！　　　　　天使の防御をきょうりょくにサポート！	
-u043564_00	u043564	0		story	22	ケルビムマテル	
-u043574_00	u043574	0		story	22	防御にふあんをかんじるあなたに！！　　　　　パワフルな天使との対戦におすすめです！	
-u0435c8_00	u0435c8	0		story	22	トロウンズマテル	
-u0435dc_00	u0435dc	0		story	22	ダメージがとてもきになるあなたに！　　　　　防御をＵＰしてガードをかためよう	
-u04362c_00	u04362c	0		story	22	ドミニオンマテル	
-u043640_00	u043640	0		story	22	ダメージがきになるあなたに！　　　　　　　　防御をＵＰしてダメージをへらそう	
-u043690_00	u043690	0		story	22	バーチャマテル	
-u0436a0_00	u0436a0	0		story	22	あなたの天使をグレードアップ！　　　　　　　のうりょくＵＰで１ランク上のファイトを！！	
-u0436f8_00	u0436f8	0		story	22	パワーマテル	
-u043708_00	u043708	0		story	22	アイテム１６	
-u043718_00	u043718	0		story	22	アイテム１５	
-u043728_00	u043728	0		story	22	アイテム１４	
-u043738_00	u043738	0		story	22	アイテム１３	
-u043748_00	u043748	0		story	22	コンボをつなげたいあなたに！　　　　　　　　コンセントレーションの回復が２ばいになります	
-u0437a4_00	u0437a4	0		story	22	リカバリピアス	
-u0437b4_00	u0437b4	0		story	22	みがるさがほしいあなたに！　　　　　　　　　からだがかるくなり、移動はんいがひろがります	
-u043810_00	u043810	0		story	22	フェザーアンクレット	
-u043828_00	u043828	0		story	22	クリティカルヒットがすきなかたに！　　　　　そうかいなファイトで、きぶんもすっきり！	
-u043880_00	u043880	0		story	22	ラックリボン	
-u043890_00	u043890	0		story	22	しょしんしゃにおすすめ！　　　　　　　　　　きほんてきな　のうりょくがおぎなえます	
-u0438e4_00	u0438e4	0		story	22	アビリティリング	
-u0438f8_00	u0438f8	0		story	22	のこり１ポイントに泣いたあなたへ！　　　　　フィジカルをきょうりょくにサポートします　　	
-u043954_00	u043954	0		story	22	マルチプライバレッタ	
-u04396c_00	u04396c	0		story	22	とにかく攻撃！というあなたにおすすめ　　　　攻撃は最大の防御なり！！	
-u0439b4_00	u0439b4	0		story	22	バーサーカベルト	
-u0439c8_00	u0439c8	0		story	22	すばやさＵＰでかろやかに！　　　　　　　　　きまる！　さける！！	
-u043a0c_00	u043a0c	0		story	22	ホーリーブレスレット	
-u043a24_00	u043a24	0		story	22	ハイパワーをのぞむあなたに！　　　　　　　　攻撃ＵＰで大ダメージを！！	
-u043a6c_00	u043a6c	0		story	22	グレイブグラブ	
-u043a7c_00	u043a7c	0		story	22	攻撃じゅうしのあなたにおすすめ！　　　　　　攻撃ＵＰで大ダメージを！！	
-u043ac4_00	u043ac4	0		story	22	カラミティグラブ	
-u043ad8_00	u043ad8	0		story	22	攻撃がふあんな天使におすすめ！　　　　　　　攻撃ＵＰでダメージをたくさんあたえよう！！	
-u043b30_00	u043b30	0		story	22	アサルトグラブ	
-u043b40_00	u043b40	0		story	22	すばやさＵＰでかろやかに！　　　　　　　　　あたる！　よける！！	
-u043b84_00	u043b84	0		story	22	セイクリッドチョーカー	
-u043b9c_00	u043b9c	0		story	22	天使ののうりょくをＵＰ！　　　　　　　　　　ベストがおもいので、動きがにぶくなる・・・　	
-u043bf8_00	u043bf8	0		story	22	ヘビーウェイトベスト	
-u044230_00	u044230	0	店員	story	22	[H]店員：エンジェルポイントで、アイテムや[n]　　　ぼうぐを　かうことができます[n]　　　なにを　おもとめですか？	
-u044300_00	u044300	0	店員	story	22	店員：ありがとうございました	
-u044324_00	u044324	0	店員	story	22	店員：ざんねんですが、ポイントが　たりません	
-u044354_00	u044354	0		story	22	　　　ほかに　ごようは　ありますか？	
-u04438c_00	u04438c	0	店員	story	22	[C]店員：ありがとうございました[n]　　　またおこしください	
+u042eb8_00	u042eb8	0		story	22	ＣＴＲレッグロックスロー	CTR Leg Lock Throw
+u042ed8_00	u042ed8	0		story	22	コンセントレーション　１　　相手の攻撃を、キックではんげき！	Concentration 1[n]Counter enemy attacks[n]with a kick!
+u042f18_00	u042f18	0		story	22	ＣＴＲキック	CTR Kick
+u042f58_00	u042f58	0		story	22	コンセントレーション　２　　相手をうしろへほうりなげる	Concentration 2[n]Toss the foe back!
+u042f90_00	u042f90	0		story	22	バックフリップ	Back Flip
+u042fac_00	u042fac	0		story	22	みしよう（あきモジュールです。デバッグモードを入れると出るだけです）	Unused (empty module.[n]It only appears in[n]debug mode.)
+u042ff4_00	u042ff4	0		story	22	つかえません！	Cannot use this!
+u04302c_00	u04302c	0		story	22	コンセントレーション　３　　相手をひっかけてふっとばします	Concentration 3[n]Hook the foe and send[n]them flying!
+u043068_00	u043068	0		story	22	ラリアット	Lariat
+u043094_00	u043094	0		story	22	コンセントレーション　２　　相手のうしろへまわりこむ	Concentration 2[n]Circle around behind[n]the opponent
+u0430cc_00	u0430cc	0		story	22	まわりこみ	Circle Around
+u043108_00	u043108	0		story	22	コンセントレーション　３　　すばやくうしろへ２マスいどうし、相手とのきょりをとろう	Concentration 3[n]Quickly move 2 spaces[n]back to gain distance!
+u04315c_00	u04315c	0		story	22	バックてんｘ２	Back Turn x2
+u043188_00	u043188	0		story	22	コンセントレーション　２　　すばやくうしろへいどうし、相手とのきょりをとろう	Concentration 2[n]Quickly move back to[n]gain distance!
+u0431d8_00	u0431d8	0		story	22	バックてん	Back Turn
+u0431f8_00	u0431f8	0		story	22	せつめい	Description
+u043208_00	u043208	0		story	22	ぼうぐ１６	Armor 16
+u043214_00	u043214	0		story	22	ぼうぐ１５	Armor 15
+u043220_00	u043220	0		story	22	ぼうぐ１４	Armor 14
+u04322c_00	u04322c	0		story	22	ぼうぐ１３	Armor 13
+u043238_00	u043238	0		story	22	クリティカルヒットをねらえるはず！　　　　　ダメージをへらし、そうかいなファイトを！！	Aim for critical hits![n]Cut damage and enjoy a[n]refreshing fight!!
+u043290_00	u043290	0		story	22	アスモデウスマテル	Asmodeus Mater
+u0432a4_00	u0432a4	0		story	22	とにかく攻撃をさけたいあなたに！　　　　　　相手のミスをさそい、ダメージもへらします	Want to dodge attacks?[n]Baits foe mistakes and[n]cuts damage too!
+u0432fc_00	u0432fc	0		story	22	バルベリトマテル	Balberith Mater
+u043310_00	u043310	0		story	22	天使ののうりょくをひきだせます！　　　　　　クリティカルヒットをねらうならこれ！	Draw out Angel power![n]Aim for critical hits[n]with this one!
+u043364_00	u043364	0		story	22	ウェリエマテル	Werie Mater
+u043374_00	u043374	0		story	22	天使ののうりょくをひきだせます！　　　　　　防御をＵＰ、クリティカルヒットは出やすく！	Draw out Angel power![n]Defense UP, criticals[n]come more easily!
+u0433cc_00	u0433cc	0		story	22	アスタロトマテル	Astaroth Mater
+u0433e0_00	u0433e0	0		story	22	あなたの天使をみがるに！！　　　　　　　　　あたりやすく、よけやすい！！	Make your Angel agile![n]Easy to hit, easy to[n]dodge!!
+u04342c_00	u04342c	0		story	22	ロステルマテル	Rostel Mater
+u04343c_00	u04343c	0		story	22	攻撃があたらないとおなやみのあなたに！！　　めいちゅうだけでなく　攻撃・防御もＵＰ！	Attacks keep missing?[n]Not just accuracy, but[n]attack and defense UP!
+u043494_00	u043494	0		story	22	オエイレトマテル	Oeireto Mater
+u0434a8_00	u0434a8	0		story	22	防御はこれひとつで、あんしんサポート！　　　せっきょくてきなファイトができそうです	One piece for defense,[n]safe support! Time to[n]fight aggressively!
+u0434fc_00	u0434fc	0		story	22	セラフィムマテル	Seraphim Mater
+u043510_00	u043510	0		story	22	防御にふあんをかんじるあなたに！！　　　　　天使の防御をきょうりょくにサポート！	Uneasy about defense?![n]Strongly supports the[n]defense of your Angel!
+u043564_00	u043564	0		story	22	ケルビムマテル	Cherubim Mater
+u043574_00	u043574	0		story	22	防御にふあんをかんじるあなたに！！　　　　　パワフルな天使との対戦におすすめです！	Uneasy about defense?![n]Great for facing[n]powerful Angels!
+u0435c8_00	u0435c8	0		story	22	トロウンズマテル	Thrones Mater
+u0435dc_00	u0435dc	0		story	22	ダメージがとてもきになるあなたに！　　　　　防御をＵＰしてガードをかためよう	Worried about damage?[n]Raise defense and[n]tighten your guard!
+u04362c_00	u04362c	0		story	22	ドミニオンマテル	Dominion Mater
+u043640_00	u043640	0		story	22	ダメージがきになるあなたに！　　　　　　　　防御をＵＰしてダメージをへらそう	Worried about damage?[n]Raise defense and[n]reduce the damage!
+u043690_00	u043690	0		story	22	バーチャマテル	Virtue Mater
+u0436a0_00	u0436a0	0		story	22	あなたの天使をグレードアップ！　　　　　　　のうりょくＵＰで１ランク上のファイトを！！	Upgrade your Angel![n]Ability UP for a fight[n]one rank higher!!
+u0436f8_00	u0436f8	0		story	22	パワーマテル	Power Mater
+u043708_00	u043708	0		story	22	アイテム１６	Item 16
+u043718_00	u043718	0		story	22	アイテム１５	Item 15
+u043728_00	u043728	0		story	22	アイテム１４	Item 14
+u043738_00	u043738	0		story	22	アイテム１３	Item 13
+u043748_00	u043748	0		story	22	コンボをつなげたいあなたに！　　　　　　　　コンセントレーションの回復が２ばいになります	Want to chain combos?[n]Concentration recovery[n]is doubled!
+u0437a4_00	u0437a4	0		story	22	リカバリピアス	Recovery Earring
+u0437b4_00	u0437b4	0		story	22	みがるさがほしいあなたに！　　　　　　　　　からだがかるくなり、移動はんいがひろがります	Want more nimbleness?[n]A lighter body with[n]wider movement range!
+u043810_00	u043810	0		story	22	フェザーアンクレット	Feather Anklet
+u043828_00	u043828	0		story	22	クリティカルヒットがすきなかたに！　　　　　そうかいなファイトで、きぶんもすっきり！	Love critical hits?[n]Refreshing fight, and[n]your mood will clear!
+u043880_00	u043880	0		story	22	ラックリボン	Luck Ribbon
+u043890_00	u043890	0		story	22	しょしんしゃにおすすめ！　　　　　　　　　　きほんてきな　のうりょくがおぎなえます	Great for beginners![n]Makes up for basic[n]abilities!
+u0438e4_00	u0438e4	0		story	22	アビリティリング	Ability Ring
+u0438f8_00	u0438f8	0		story	22	のこり１ポイントに泣いたあなたへ！　　　　　フィジカルをきょうりょくにサポートします　　	Cried at 1 point left?[n]Strongly supports your[n]physical stats!  
+u043954_00	u043954	0		story	22	マルチプライバレッタ	Multiply Barrette
+u04396c_00	u04396c	0		story	22	とにかく攻撃！というあなたにおすすめ　　　　攻撃は最大の防御なり！！	Love to just attack?[n]The best defense is a[n]strong offense!!
+u0439b4_00	u0439b4	0		story	22	バーサーカベルト	Berserker Belt
+u0439c8_00	u0439c8	0		story	22	すばやさＵＰでかろやかに！　　　　　　　　　きまる！　さける！！	Speed UP, so nimble![n]Land hits! Dodge!!
+u043a0c_00	u043a0c	0		story	22	ホーリーブレスレット	Holy Bracelet
+u043a24_00	u043a24	0		story	22	ハイパワーをのぞむあなたに！　　　　　　　　攻撃ＵＰで大ダメージを！！	Want high power?[n]Attack UP for big[n]damage!!
+u043a6c_00	u043a6c	0		story	22	グレイブグラブ	Grave Glove
+u043a7c_00	u043a7c	0		story	22	攻撃じゅうしのあなたにおすすめ！　　　　　　攻撃ＵＰで大ダメージを！！	Focused on attack?[n]Attack UP for big[n]damage!!
+u043ac4_00	u043ac4	0		story	22	カラミティグラブ	Calamity Glove
+u043ad8_00	u043ad8	0		story	22	攻撃がふあんな天使におすすめ！　　　　　　　攻撃ＵＰでダメージをたくさんあたえよう！！	Worried about attack?[n]Attack UP to deal lots[n]of damage!!
+u043b30_00	u043b30	0		story	22	アサルトグラブ	Assault Glove
+u043b40_00	u043b40	0		story	22	すばやさＵＰでかろやかに！　　　　　　　　　あたる！　よける！！	Speed UP, so nimble![n]Hit! Dodge!!
+u043b84_00	u043b84	0		story	22	セイクリッドチョーカー	Sacred Choker
+u043b9c_00	u043b9c	0		story	22	天使ののうりょくをＵＰ！　　　　　　　　　　ベストがおもいので、動きがにぶくなる・・・　	Angel abilities UP![n]The vest is heavy, so[n]moves get sluggish... 
+u043bf8_00	u043bf8	0		story	22	ヘビーウェイトベスト	Heavyweight Vest
+u044230_00	u044230	0	店員	story	22	[H]店員：エンジェルポイントで、アイテムや[n]　　　ぼうぐを　かうことができます[n]　　　なにを　おもとめですか？	[H]CLERK: Angel Points[n]buy items and armor.[n]What do you need?
+u044300_00	u044300	0	店員	story	22	店員：ありがとうございました	CLERK: Thank you so[n]very much!
+u044324_00	u044324	0	店員	story	22	店員：ざんねんですが、ポイントが　たりません	CLERK: I am sorry, but[n]you do not have[n]enough points.
+u044354_00	u044354	0		story	22	　　　ほかに　ごようは　ありますか？	   Need anything else?
+u04438c_00	u04438c	0	店員	story	22	[C]店員：ありがとうございました[n]　　　またおこしください	[C]CLERK: Thank you so[n]much! Please come[n]  again!
 u04438c_01	u04438c	1		story	22		
-u044418_00	u044418	0		story	22	ぼうぐをかう	
-u044428_00	u044428	0		story	22	アイテムをかう	
-u044438_00	u044438	0		story	22	モジュールをかう	
-u04444c_00	u04444c	0		story	22	やっぱりやめる	
-u04457c_00	u04457c	0		story	22	どちらをしようしますか？	
-u044598_00	u044598	0		story	22	ヒカル	
-u0445a4_00	u0445a4	0		story	22	あいうえお　まみむめも　だぢづでど　ＡＢＣＤＥＦＧかきくけこ　や　ゆ　よ　ばびぶべぼ　ＨＩＪＫＬＭＮさしすせそ　らりるれろ　ぱぴぷぺぽ　ＯＰＱＲＳＴＵたちつてと　わをんー～　ぁぃぅぇぉ　ＶＷＸＹＺ、。なにぬねの　がぎぐげご　っゃゅょゎ　！？＆◎◎◎◎はひふへほ　ざじずぜぞ　０１２３４５６７８９□◎◎	
-u0446d4_00	u0446d4	0		story	22	アイウエオ　マミムメモ　ダヂヅデド　ａｂｃｄｅｆｇカキクケコ　ヤ　ユ　ヨ　バビブベボ　ｈｉｊｋｌｍｎサシスセソ　ラリルレロ　パピプペポ　ｏｐｑｒｓｔｕタチツテト　ワヲン－～　ァィゥェォ　ｖｗｘｙｚ、。ナニヌネノ　ガギグゲゴ　ッャュョヮ　！？＆◎◎◎◎ハヒフヘホ　ザジズゼゾ　０１２３４５６７８９□◎◎	
-u044860_00	u044860	0		story	22	なまえをにゅうりょくしてください	
-u044884_00	u044884	0		story	22	エントリーコールをにゅうりょくしてください	
+u044418_00	u044418	0		story	22	ぼうぐをかう	Buy Armor
+u044428_00	u044428	0		story	22	アイテムをかう	Buy Items
+u044438_00	u044438	0		story	22	モジュールをかう	Buy Modules
+u04444c_00	u04444c	0		story	22	やっぱりやめる	Never Mind
+u04457c_00	u04457c	0		story	22	どちらをしようしますか？	Which will you use?
+u044598_00	u044598	0		story	22	ヒカル	Hikaru
+u0445a4_00	u0445a4	0		story	22	あいうえお　まみむめも　だぢづでど　ＡＢＣＤＥＦＧかきくけこ　や　ゆ　よ　ばびぶべぼ　ＨＩＪＫＬＭＮさしすせそ　らりるれろ　ぱぴぷぺぽ　ＯＰＱＲＳＴＵたちつてと　わをんー～　ぁぃぅぇぉ　ＶＷＸＹＺ、。なにぬねの　がぎぐげご　っゃゅょゎ　！？＆◎◎◎◎はひふへほ　ざじずぜぞ　０１２３４５６７８９□◎◎	aiueo mamimumemo[n]dadidudedo ABCDEFG[n]kakikukeko ya yu yo[n]babibubebo HIJKLMN[n]sashisuseso rarirurero[n]papipupepo OPQRSTU[n]tachitsuteto wawon-~[n]aiueo VWXYZ ,.[n]naninuneno gagigugego[n]tsuyayuyowa !?&@@@@[n]hahifuheho zajizuzezo[n]0123456789 (box)@@
+u0446d4_00	u0446d4	0		story	22	アイウエオ　マミムメモ　ダヂヅデド　ａｂｃｄｅｆｇカキクケコ　ヤ　ユ　ヨ　バビブベボ　ｈｉｊｋｌｍｎサシスセソ　ラリルレロ　パピプペポ　ｏｐｑｒｓｔｕタチツテト　ワヲン－～　ァィゥェォ　ｖｗｘｙｚ、。ナニヌネノ　ガギグゲゴ　ッャュョヮ　！？＆◎◎◎◎ハヒフヘホ　ザジズゼゾ　０１２３４５６７８９□◎◎	AIUEO MAMIMUMEMO[n]DADIDUDEDO abcdefg[n]KAKIKUKEKO YA YU YO[n]BABIBUBEBO hijklmn[n]SASHISUSESO RARIRURERO[n]PAPIPUPEPO opqrstu[n]TACHITSUTETO WAWON-~[n]AIUEO vwxyz ,.[n]NANINUNENO GAGIGUGEGO[n]TSUYAYUYOWA !?&@@@@[n]HAHIFUHEHO ZAJIZUZEZO[n]0123456789 (box)@@
+u044860_00	u044860	0		story	22	なまえをにゅうりょくしてください	Please enter a name.
+u044884_00	u044884	0		story	22	エントリーコールをにゅうりょくしてください	Please enter an[n]entry call.
 u044938_00	u044938	0		story	22	[2d]	
 u04493c_00	u04493c	0		story	22	[3d]	
 u044940_00	u044940	0		story	22	[5d]	
-u044944_00	u044944	0		story	22	〒ボタンでモジュールの選択[n]αボタンでそうび[n]βボタンでもどす	
-u0449b4_00	u0449b4	0		story	22	投げ	
-u0449bc_00	u0449bc	0		story	22	移動	
-u0449c4_00	u0449c4	0		story	22	回復	
-u0449cc_00	u0449cc	0		story	22	特殊	
-u0449d4_00	u0449d4	0		story	22	返し	
-u0449dc_00	u0449dc	0		story	22	追撃	
+u044944_00	u044944	0		story	22	〒ボタンでモジュールの選択[n]αボタンでそうび[n]βボタンでもどす	D-pad: select module[n]A button: equip[n]B button: go back
+u0449b4_00	u0449b4	0		story	22	投げ	Throw
+u0449bc_00	u0449bc	0		story	22	移動	Move
+u0449c4_00	u0449c4	0		story	22	回復	Recovery
+u0449cc_00	u0449cc	0		story	22	特殊	Special
+u0449d4_00	u0449d4	0		story	22	返し	Counter
+u0449dc_00	u0449dc	0		story	22	追撃	Follow-up
 u044fd0_00	u044fd0	0		story	22		
-u044fd0_01	u044fd0	1		story	22	長い文字列のチェック[n]０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９	
-u045104_00	u045104	0		story	22	[b00]＊＊＊＊＊＊＊＊＊＊＊＊＊[c00FF00]行末禁則文字（２０００円）[n]＊＊＊＊＊＊＊＊行頭禁則文字[cFF0000]（２０００円）	
-u045104_01	u045104	1		story	22	置換文字列（bun）とか（suu）。	
+u044fd0_01	u044fd0	1		story	22	長い文字列のチェック[n]０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９０１２３４５６７８９	Long string check[n]0123456789012345678901[n]2345678901234567890123[n]4567890123456789012345[n]6789012345678901234567[n]8901234567890123456789[n]0123456789012345678901[n]23456789
+u045104_00	u045104	0		story	22	[b00]＊＊＊＊＊＊＊＊＊＊＊＊＊[c00FF00]行末禁則文字（２０００円）[n]＊＊＊＊＊＊＊＊行頭禁則文字[cFF0000]（２０００円）	[b00]*************[c00FF00]line-end[n]prohibited character[n](2000 yen)[n]********line-start[n]prohibited character[cFF0000][n](2000 yen)
+u045104_01	u045104	1		story	22	置換文字列（bun）とか（suu）。	Replacement text (bun)[n]and (suu).
 u045104_02	u045104	2		story	22		
-u0451a8_00	u0451a8	0		story	22	こんなヤツ	
-u0451b4_00	u0451b4	0		story	22	こんなの	
+u0451a8_00	u0451a8	0		story	22	こんなヤツ	A guy like this
+u0451b4_00	u0451b4	0		story	22	こんなの	Something like this
 u0451c0_00	u0451c0	0		story	22	[n]	
 u0451c4_00	u0451c4	0		story	22		
 u0451c4_01	u0451c4	1		story	22		
 u045238_00	u045238	0		story	22	[x,39,19,$1a,$07][x,66,19,$13,$11][x,37,19,$12,$11]	
 u04526c_00	u04526c	0		story	22	[af39,1,16][af66,1,16][af37,1,16][B$11][s$dd][wt10][db<][wt20][g1,l]	
-u0452a8_00	u0452a8	0	みさき	story	22	[v$d4][f1]みさき：ふー、とうちゃくした・・・	
-u0452a8_01	u0452a8	1	みさき	story	22	[f2]みさき：（おかあさん・・・[n]　　　　わたし東京にきたよ・・・）	
-u0452a8_02	u0452a8	2	みさき	story	22	[t][af1,0,16][wt15][a1,0,16][wt5][a1,2,16][wt15][a1,0,16][wt5][af1,0,16][wt15][a1,0,16][wt5][a1,2,16][wt15][a1,1,16][wt5][g1,l][f1]みさき：大っきな駅やなぁ[n]　　　　えーっと・・・まずは降りる　かいだん[n]　　　　さがさんと・・・	
-u0452a8_03	u0452a8	3	みさき	story	22	[t][af1,0,16][wt12][a1,0,16][wt5][a1,2,16][wt12][a1,0,16][wt5][af1,0,16][wt12][a1,0,16][wt5][a1,2,16][wt12][a1,1,16][wt5][g1,llllddd][wm][a1,0,16][wt25][af1,0,16][wt5][af1,2,16][wt25][af1,0,16][wt5][a1,0,16][wt25][af1,0,16][wt5][af1,2,16][wt25][af1,0,16][wt5][af1,0,16][g1,ddddddddddd][wm][f1]みさき：あったあった、やっぱり都会やと[n]　　　　かいだんも大っきいし、人も[n]　　　　いっぱいおるし、にぎやかやなぁ	
+u0452a8_00	u0452a8	0	みさき	story	22	[v$d4][f1]みさき：ふー、とうちゃくした・・・	[v$d4][f1]MISAKI: Phew...[n]I arrived...
+u0452a8_01	u0452a8	1	みさき	story	22	[f2]みさき：（おかあさん・・・[n]　　　　わたし東京にきたよ・・・）	[f2]MISAKI: (Mom...[n]   I came to Tokyo...)
+u0452a8_02	u0452a8	2	みさき	story	22	[t][af1,0,16][wt15][a1,0,16][wt5][a1,2,16][wt15][a1,0,16][wt5][af1,0,16][wt15][a1,0,16][wt5][a1,2,16][wt15][a1,1,16][wt5][g1,l][f1]みさき：大っきな駅やなぁ[n]　　　　えーっと・・・まずは降りる　かいだん[n]　　　　さがさんと・・・	[t][af1,0,16][wt15][a1,0,16][wt5][a1,2,16][wt15][a1,0,16][wt5][af1,0,16][wt15][a1,0,16][wt5][a1,2,16][wt15][a1,1,16][wt5][g1,l][f1]MISAKI: Big station![n]  Um... first, stairs[n]  down... Find them!
+u0452a8_03	u0452a8	3	みさき	story	22	[t][af1,0,16][wt12][a1,0,16][wt5][a1,2,16][wt12][a1,0,16][wt5][af1,0,16][wt12][a1,0,16][wt5][a1,2,16][wt12][a1,1,16][wt5][g1,llllddd][wm][a1,0,16][wt25][af1,0,16][wt5][af1,2,16][wt25][af1,0,16][wt5][a1,0,16][wt25][af1,0,16][wt5][af1,2,16][wt25][af1,0,16][wt5][af1,0,16][g1,ddddddddddd][wm][f1]みさき：あったあった、やっぱり都会やと[n]　　　　かいだんも大っきいし、人も[n]　　　　いっぱいおるし、にぎやかやなぁ	[t][af1,0,16][wt12][a1,0,16][wt5][a1,2,16][wt12][a1,0,16][wt5][af1,0,16][wt12][a1,0,16][wt5][a1,2,16][wt12][a1,1,16][wt5][g1,llllddd][wm][a1,0,16][wt25][af1,0,16][wt5][af1,2,16][wt25][af1,0,16][wt5][a1,0,16][wt25][af1,0,16][wt5][af1,2,16][wt25][af1,0,16][wt5][af1,0,16][g1,ddddddddddd][wm][f1]MISAKI: Found it![n]  City stairs are big,[n]  many people, lively!
 u0452a8_04	u0452a8	4		story	22	[db>]	
-u045560_00	u045560	0	みさき	story	22	[v$d4][f1]みさき：あったあった、やっぱり都会やと[n]　　　　かいだんも大っきいし、人も[n]　　　　いっぱいおるし、にぎやかやなぁ	
+u045560_00	u045560	0	みさき	story	22	[v$d4][f1]みさき：あったあった、やっぱり都会やと[n]　　　　かいだんも大っきいし、人も[n]　　　　いっぱいおるし、にぎやかやなぁ	[v$d4][f1]MISAKI: Found it![n]  City stairs are big,[n]  many people, lively!
 u045560_01	u045560	1		story	22	[db>]	
 u0455e4_00	u0455e4	0		story	22	[o1]	
 u0455e8_00	u0455e8	0		story	22	[x,38,20,$18,$14][x,39,20,$13,$13][x,48,20,$1b,$0f][x,57,20,$1a,$19][x,66,20,$22,$13][x,75,20,$1f,$1b]	
 u04564c_00	u04564c	0		story	22	[B$11][af1,2,16][a38,1,16][af39,0,16][a48,2,16][af57,0,16][af66,3,16][a75,1,16][db<]	
-u045698_00	u045698	0	みさき	story	22	[g1,s2dlllldd][f1]みさき：えーっと、山の手せん　に　のりかえて	
-u045698_01	u045698	1	みさき	story	22	みさき：・・・えびす駅下車、っと・・・	
-u045698_02	u045698	2	みさき	story	22	[f6]みさき：おじいちゃんとおばあちゃんは[n]　　　　しんぱい　しとったけど、[n]　　　　これなら一人で大丈・・・	
-u045698_03	u045698	3	みさき	story	22	[wm][a1,2,16][f2][s$66]みさき：なーーーーーーーーー！！！	
-u045698_04	u045698	4	みさき	story	22	[f1]みさき：・・・そと、出てしもた・・・	
-u045698_05	u045698	5		story	22	[f7][c4]まちがって　かいさつを出てしまいました[n]とりあえず　でぐちをさがしてみましょう	
+u045698_00	u045698	0	みさき	story	22	[g1,s2dlllldd][f1]みさき：えーっと、山の手せん　に　のりかえて	[g1,s2dlllldd][f1]MISAKI: Um... transfer[n]to the Yamanote Line
+u045698_01	u045698	1	みさき	story	22	みさき：・・・えびす駅下車、っと・・・	MISAKI: ...Get off at[n]Ebisu Station, and...
+u045698_02	u045698	2	みさき	story	22	[f6]みさき：おじいちゃんとおばあちゃんは[n]　　　　しんぱい　しとったけど、[n]　　　　これなら一人で大丈・・・	[f6]MISAKI: Grandpa and[n]  Grandma were worried[n]  but I am fine alone!
+u045698_03	u045698	3	みさき	story	22	[wm][a1,2,16][f2][s$66]みさき：なーーーーーーーーー！！！	[wm][a1,2,16][f2][s$66]MISAKI: Whaaaaaat?!!!
+u045698_04	u045698	4	みさき	story	22	[f1]みさき：・・・そと、出てしもた・・・	[f1]MISAKI: ...I ended up[n]outside...
+u045698_05	u045698	5		story	22	[f7][c4]まちがって　かいさつを出てしまいました[n]とりあえず　でぐちをさがしてみましょう	[f7][c4]I exited the ticket[n]gate by mistake. Now[n]let us find the exit.
 u045698_06	u045698	6		story	22	[c0][g1,s4]	
-u04582c_00	u04582c	0		story	22	[f7][c4]まちがって　かいさつを出てしまいました[n]とりあえず　でぐちをさがしてみましょう	
+u04582c_00	u04582c	0		story	22	[f7][c4]まちがって　かいさつを出てしまいました[n]とりあえず　でぐちをさがしてみましょう	[f7][c4]I exited the ticket[n]gate by mistake. Now[n]let us find the exit.
 u04582c_01	u04582c	1		story	22	[c0]	
-u045888_00	u045888	0	みさき	story	22	[f5]みさき：やっぱ・・・祥子おばさんに、むかえに　　　　来てもらえばよかったかなあ・・・	
+u045888_00	u045888	0	みさき	story	22	[f5]みさき：やっぱ・・・祥子おばさんに、むかえに　　　　来てもらえばよかったかなあ・・・	[f5]MISAKI: ...Maybe I[n]should have asked Aunt[n]Shoko to pick me up...
 u045888_01	u045888	1		story	22	[t][j0,0,0,1][D1][x8,20,$1e,$14][wt50][z8][wt50][g8,dllds3dd][wm][a8,0,16][wt20][af8,0,16][wt20][a8,0,16][g8,s5uuuls4ll][af57,3,32][wt20][af57,1,32][wt20][af57,3,32][af8,0,16][wt15][a8,0,16][wt15][g57,s2L][af8,0,16][wt15][a8,0,16][a8,1,16][g8,s4llds3dd][wm][a8,0,16][af57,2,16][a8,0,16][wt20][af8,0,16][wt20][a8,0,16][wt20][a8,2,16][a8,2,16][g8,s4uuuls3ll][a57,1,32][wt10][g57,s3Rs2R][wm][af57,3,32][g57,s4,ddrrr][af8,0,16][wt40][a8,0,16][wt15][af8,0,16][wt15][a8,1,16][g8,s3ldds5dddrd][wm][db>][Z1][Bf9][wt30]	
 u045aa4_00	u045aa4	0		story	22	[x,39,21,$19,$0a][x,57,21,$19,$0c][x,48,21,$1a,$0d][x,66,21,$19,$0f]	
 u045ae8_00	u045ae8	0		story	22	[B$11][af39,2,16][af57,2,16][af48,2,16][af66,2,16][wt30][db<]	
-u045b20_00	u045b20	0	みさき	story	22	[af1,2,16][e1][J0,0,192,100][wt60][e-][j20,-100,50][x,8,21,$16,$08][wt100][Z1][wt60][g8,r][wm][af8,2,16][f1]みさき：なんなん、これ？きれい・・・	
-u045b20_01	u045b20	1	みさき	story	22	[s$de][wt150][s$b4][f1]みさき：でも・・・[n]　　　　なんで　いきなりケンカするん？	
-u045b20_02	u045b20	2	女の子	story	22	[s$b4][wt30][s$b5][x,37,21,$16,$0c][x,38,21,$16,$0e][g37,s3rr][g38,s3rr][wm][a38,2,16]女の子：エンジェリックレイヤーだよ、ほらぁ！	
-u045b20_03	u045b20	3	男の子	story	22	[af37,0,16]男の子：ホントだ、エンジェリックレイヤー！！	
-u045b20_04	u045b20	4	みさき	story	22	[g1,r][wm][f1]みさき：エンジェミックレイヤー？[n]　　　　この白いのと、黒いののケンカが？	
-u045b20_05	u045b20	5	男の子	story	22	男の子：ちーーがーーう！	
-u045b20_06	u045b20	6	女の子	story	22	[a38,3,32]女の子：エ・ン・ジェ・リッ・ク！！	
-u045b20_07	u045b20	7	男の子	story	22	[af37,1,32,]男の子：レ・イ・ヤー！！！	
-u045b20_08	u045b20	8	みさき	story	22	[f2][g1,L][wm][s$66]みさき：な、・・・は、はい・・・	
-u045b20_09	u045b20	9	みさき	story	22	[af1,2,16][s$b6][wt30][s$b6][wt30][s$b7][wt80][s$df][af37,2,16][af38,2,16][f4]みさき：大っきさがちがいすぎる、[n]　　　　このままやったら・・・[n]　　　　白いのん、負けてしまう・・・	
-u045b20_10	u045b20	10	みさき	story	22	[f2]みさき：・・・・・・・・・・・・・・・・・・	
-u045b20_11	u045b20	11	みさき	story	22	[f5]みさき：もう　あかん・・・[n]　　　　やっぱり・・・やっぱり、小っこいと[n]　　　　なにするんも　そんかぁ・・・	
-u045b20_12	u045b20	12	みさき	story	22	[s$df][f2]みさき：・・・・・・！！！	
-u045b20_13	u045b20	13	みさき	story	22	[i2][s$ba][W,1,12,3][s$bf][f2]みさき：ああ！	
-u045b20_14	u045b20	14	司会者	story	22	[i-][i3][t][s$df][r2,119,56][wt20][R0,7,0,50]司会者：アテナ・・・ウィン！！	
-u045b20_15	u045b20	15	司会者	story	22	司会者：みごとな　ぎゃくてん勝利！[n]　　　　公式大会３れんぱ　は[n]　　　　ダテではありません！	
-u045b20_16	u045b20	16	司会者	story	22	司会者：これで、公式戦れんしょうきろく[n]　　　　を７９に　のばし・・・	
-u045b20_17	u045b20	17	司会者	story	22	司会者：チャンピオンとして[n]　　　　不動の　ちいをきずきました！	
-u045b20_18	u045b20	18	みさき	story	22	[i-][r-][g1,r][wm][f2]みさき：や、やった・・・！	
-u045b20_19	u045b20	19	みさき	story	22	[af1,0,16][a38,2,16][f3]みさき：やったー！やったやった、やったー！！	
-u045b20_20	u045b20	20	みさき	story	22	[a1,2,16][af37,0,16][f6]みさき：すごいよ！あんな小っこいのに、[n]　　　　あんな大っきい人に勝ったよー！！	
-u045b20_21	u045b20	21	？？？	story	22	[af1,3,32][af37,3,16][af38,3,16][g8,ddddd][wm][af8,2,16]？？？：・・・人ちゃうでー！	
-u045b20_22	u045b20	22	みさき	story	22	[a1,0,16][a37,0,16][a38,0,16][f1][s$67]みさき：な！？	
-u045b20_23	u045b20	23	？？？	story	22	？？？：あれはエンジェル・・・人がそうさ[n]　　　　して動かす・・・いわば人形や	
-u045b20_24	u045b20	24	男の子	story	22	男の子：！！　わ、わわ白衣だー！	
-u045b20_25	u045b20	25	女の子	story	22	女の子：うわぁー！！	
-u045b20_26	u045b20	26	みさき	story	22	[g37,s5ulll][g38,s5dlll][wm][D37][D38][f2]みさき：えー！あれが人形！？	
-u045b20_27	u045b20	27	？？？	story	22	[bc6]？？？：人形、ってもハイテクが[n]　　　　ごっそりつまっとるオモチャ[n]　　　　やけどな・・・	
-u045b20_28	u045b20	28	？？？	story	22	？？？：エンジェル・・・つまり人形[n]　　　　どうしを戦わせてあそぶ・・・	
-u045b20_29	u045b20	29	みさき	story	22	[f1]みさき：それが・・・[n]　　　　エンジェリックレイヤー？	
-u045b20_30	u045b20	30	？？？	story	22	？？？：そや、「天使のりょういき」[n]　　　　っちゅうコトやな	
-u045b20_31	u045b20	31	みさき	story	22	[f1]みさき：あ、あの・・・おもちゃってことは[n]　　　　お店で買えるんですか？	
+u045b20_00	u045b20	0	みさき	story	22	[af1,2,16][e1][J0,0,192,100][wt60][e-][j20,-100,50][x,8,21,$16,$08][wt100][Z1][wt60][g8,r][wm][af8,2,16][f1]みさき：なんなん、これ？きれい・・・	[af1,2,16][e1][J0,0,192,100][wt60][e-][j20,-100,50][x,8,21,$16,$08][wt100][Z1][wt60][g8,r][wm][af8,2,16][f1]MISAKI: What is this?[n]So pretty...
+u045b20_01	u045b20	1	みさき	story	22	[s$de][wt150][s$b4][f1]みさき：でも・・・[n]　　　　なんで　いきなりケンカするん？	[s$de][wt150][s$b4][f1]MISAKI: But... why did[n]  they suddenly start[n]  fighting?
+u045b20_02	u045b20	2	女の子	story	22	[s$b4][wt30][s$b5][x,37,21,$16,$0c][x,38,21,$16,$0e][g37,s3rr][g38,s3rr][wm][a38,2,16]女の子：エンジェリックレイヤーだよ、ほらぁ！	[s$b4][wt30][s$b5][x,37,21,$16,$0c][x,38,21,$16,$0e][g37,s3rr][g38,s3rr][wm][a38,2,16]GIRL: Angelic Layer![n]Look over there!
+u045b20_03	u045b20	3	男の子	story	22	[af37,0,16]男の子：ホントだ、エンジェリックレイヤー！！	[af37,0,16]BOY: It is really[n]Angelic Layer!!
+u045b20_04	u045b20	4	みさき	story	22	[g1,r][wm][f1]みさき：エンジェミックレイヤー？[n]　　　　この白いのと、黒いののケンカが？	[g1,r][wm][f1]MISAKI: Engemick[n]Layer? White and black[n]ones are fighting?
+u045b20_05	u045b20	5	男の子	story	22	男の子：ちーーがーーう！	BOY: Wroooong!!
+u045b20_06	u045b20	6	女の子	story	22	[a38,3,32]女の子：エ・ン・ジェ・リッ・ク！！	[a38,3,32]GIRL: En-ge-lick!!
+u045b20_07	u045b20	7	男の子	story	22	[af37,1,32,]男の子：レ・イ・ヤー！！！	[af37,1,32,]BOY: Lay-er!!!
+u045b20_08	u045b20	8	みさき	story	22	[f2][g1,L][wm][s$66]みさき：な、・・・は、はい・・・	[f2][g1,L][wm][s$66]MISAKI: Huh...?[n]Y-yes...
+u045b20_09	u045b20	9	みさき	story	22	[af1,2,16][s$b6][wt30][s$b6][wt30][s$b7][wt80][s$df][af37,2,16][af38,2,16][f4]みさき：大っきさがちがいすぎる、[n]　　　　このままやったら・・・[n]　　　　白いのん、負けてしまう・・・	[af1,2,16][s$b6][wt30][s$b6][wt30][s$b7][wt80][s$df][af37,2,16][af38,2,16][f4]MISAKI: The gap is too[n]  big! At this rate,[n]  White will lose...
+u045b20_10	u045b20	10	みさき	story	22	[f2]みさき：・・・・・・・・・・・・・・・・・・	[f2]MISAKI:[n]..................
+u045b20_11	u045b20	11	みさき	story	22	[f5]みさき：もう　あかん・・・[n]　　　　やっぱり・・・やっぱり、小っこいと[n]　　　　なにするんも　そんかぁ・・・	[f5]MISAKI: I give up...[n]  After all... a small[n]  kid gets nothing...
+u045b20_12	u045b20	12	みさき	story	22	[s$df][f2]みさき：・・・・・・！！！	[s$df][f2]MISAKI: ......!!!
+u045b20_13	u045b20	13	みさき	story	22	[i2][s$ba][W,1,12,3][s$bf][f2]みさき：ああ！	[i2][s$ba][W,1,12,3][s$bf][f2]MISAKI: Aah!
+u045b20_14	u045b20	14	司会者	story	22	[i-][i3][t][s$df][r2,119,56][wt20][R0,7,0,50]司会者：アテナ・・・ウィン！！	[i-][i3][t][s$df][r2,119,56][wt20][R0,7,0,50]HOST: Athena... wins!!
+u045b20_15	u045b20	15	司会者	story	22	司会者：みごとな　ぎゃくてん勝利！[n]　　　　公式大会３れんぱ　は[n]　　　　ダテではありません！	HOST: What a comeback![n]  Official three-peat[n]  is no fluke!
+u045b20_16	u045b20	16	司会者	story	22	司会者：これで、公式戦れんしょうきろく[n]　　　　を７９に　のばし・・・	HOST: With this, the[n]  official win streak[n]  extends to 79...
+u045b20_17	u045b20	17	司会者	story	22	司会者：チャンピオンとして[n]　　　　不動の　ちいをきずきました！	HOST: As champion, she[n]  holds an unshakable[n]  position at the top!
+u045b20_18	u045b20	18	みさき	story	22	[i-][r-][g1,r][wm][f2]みさき：や、やった・・・！	[i-][r-][g1,r][wm][f2]MISAKI: W-we won...!
+u045b20_19	u045b20	19	みさき	story	22	[af1,0,16][a38,2,16][f3]みさき：やったー！やったやった、やったー！！	[af1,0,16][a38,2,16][f3]MISAKI: Hooray![n]We won, we won,[n]hooray!!
+u045b20_20	u045b20	20	みさき	story	22	[a1,2,16][af37,0,16][f6]みさき：すごいよ！あんな小っこいのに、[n]　　　　あんな大っきい人に勝ったよー！！	[a1,2,16][af37,0,16][f6]MISAKI: Wow! It is so[n]  small, yet it beat a[n]  person that big!!
+u045b20_21	u045b20	21	？？？	story	22	[af1,3,32][af37,3,16][af38,3,16][g8,ddddd][wm][af8,2,16]？？？：・・・人ちゃうでー！	[af1,3,32][af37,3,16][af38,3,16][g8,ddddd][wm][af8,2,16]???: ...Not a person!
+u045b20_22	u045b20	22	みさき	story	22	[a1,0,16][a37,0,16][a38,0,16][f1][s$67]みさき：な！？	[a1,0,16][a37,0,16][a38,0,16][f1][s$67]MISAKI: Huh!?
+u045b20_23	u045b20	23	？？？	story	22	？？？：あれはエンジェル・・・人がそうさ[n]　　　　して動かす・・・いわば人形や	???: It is an Angel...[n]  a doll that people[n]  control and move...
+u045b20_24	u045b20	24	男の子	story	22	男の子：！！　わ、わわ白衣だー！	BOY: !! W-whoa, a[n]white coat!!
+u045b20_25	u045b20	25	女の子	story	22	女の子：うわぁー！！	GIRL: Uwaaa!!
+u045b20_26	u045b20	26	みさき	story	22	[g37,s5ulll][g38,s5dlll][wm][D37][D38][f2]みさき：えー！あれが人形！？	[g37,s5ulll][g38,s5dlll][wm][D37][D38][f2]MISAKI: What?! That is[n]a doll!?
+u045b20_27	u045b20	27	？？？	story	22	[bc6]？？？：人形、ってもハイテクが[n]　　　　ごっそりつまっとるオモチャ[n]　　　　やけどな・・・	[bc6]???: It is a doll, but[n]  a toy packed full of[n]  high tech... though!
+u045b20_28	u045b20	28	？？？	story	22	？？？：エンジェル・・・つまり人形[n]　　　　どうしを戦わせてあそぶ・・・	???: An Angel... in[n]  other words, dolls[n]  fighting for fun...
+u045b20_29	u045b20	29	みさき	story	22	[f1]みさき：それが・・・[n]　　　　エンジェリックレイヤー？	[f1]MISAKI: So that is...[n]  Angelic Layer?
+u045b20_30	u045b20	30	？？？	story	22	？？？：そや、「天使のりょういき」[n]　　　　っちゅうコトやな	???: Right, it means[n]  "realm of Angels,"[n]  so to speak.
+u045b20_31	u045b20	31	みさき	story	22	[f1]みさき：あ、あの・・・おもちゃってことは[n]　　　　お店で買えるんですか？	[f1]MISAKI: U-um... a toy,[n]  can I buy one at a[n]  store?
 u045b20_32	u045b20	32	？？？	story	22	？？？：・・・じぶん、ほしいか？[n]　　　　エンジェル？	
 u045b20_33	u045b20	33	みさき	story	22	[f1]みさき：あのーどこで買えるんですか！？	
 u045b20_34	u045b20	34	？？？	story	22	？？？：よっしゃ！こんかいは　とくべつに[n]　　　　このオレが　おしえたる！	

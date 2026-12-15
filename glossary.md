@@ -64,6 +64,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ハイパーモード | Hyper Mode | | | |
 | フィジカル | Physical | | stat/gauge | |
 | きあいため | Spirit Charge | | move | |
+| マテル | Mater | | Angel | |
+| ぼうぐ | Armor | | equipment type | |
+| エンジェルポイント | Angel Points | | currency | |
+| エントリーコール | entry call | | | |
+| αボタン / βボタン | A button / B button | | | |
+| 山の手せん | Yamanote Line | | train line | |
+| えびす駅 | Ebisu Station | | | |
 | コンセントレーション | Concentration | | battle resource | |
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |
