@@ -1,41 +1,54 @@
 # Graphics text survey
 
-In scope by default (decision D5): every tile-drawn Japanese element is redrawn in English.
+Run `python -X utf8 tools/gfx_survey.py` from the root and open `work/survey/index.html`.
+This reads the checked original dump and uses the skill's tiles.py. No save or prior extraction needed.
+Add `--sweep` for the complete raw ROM and archive scan. Generated files stay under work/.
 
-## Confirmed rows
+- `archive.tsv` lists all 1,509 contiguous headers, compressed slot sizes and decoded lengths. Raw blocks are in `all/`.
+- `maps.tsv` lists all 197 .asc maps. 195 have candidate previews. 63 of those reference cells outside the
+  selected bank, shown as tile data filled with zeroes. Two m_pass maps lack a known tileset.
+  Regular cells are little-endian u16 with flips and palette. Affine maps use byte indices, excluding CLRF metadata.
+- `labels.tsv` lists 25 nonempty OBJ frames by source, decimal offset in the matching .bin, dimensions and first
+  tile per object. Each object is two tiles high in 1D order. Previews are 2×, battle colours are diagnostic.
+- `sweep/index.tsv` locates 3,226 raw sheets in gba4 and gba8. The 306 skips are flat fill or shorter than a tile.
+  Use the index to find the source offset. Do not redraw the raw font banks.
 
-| # | Screen / element | Where | Source | Status |
-|---|---|---|---|---|
-| G1 | Title logo: `機動天使エンジェリックレイヤー` | title screen | **`title_sp.fnt`** (ns archive, 6464 bytes = 202 4bpp tiles, 16-col sheet) with palette bank 1 of `title_sp.acl`; proof `work/ns/title_logo_clean.png` and `work/ns/title_fnt_palettes.png` | identified; redraw pending |
-| G2 | Title subtitle: `みさきと夢の天使達` | title screen, under the logo | same `title_sp.fnt` sheet (palette bank 1) | identified; redraw pending |
-| G3 | Title copyright: `(C)CLAMP/エンジェリック製作委員会・テレビ東京` and `(C)2001 EPOCH CO.,LTD.` | title screen bottom | same title block or font tiles drawn small | pending |
-| G4 | Epoch logo screen: `エポック社` | boot, before title | `op_*`/boot assets in `ns` archive | pending |
+## Redraw inventory
 
-| G5 | Opening prologue text pre-rendered as tiles: `それは「卵」の入った歯車でした。` / `その名は` / `「エンジェルエッグ」` / `その卵をもれなく機密と愛と勇気で` / `「天使」に育てていく` / `それが・・・` | opening (`op_*` sequence) | **`op_font.acg`** (ns archive, 16384 bytes = 512 4bpp tiles), maps `opfont1-4.asc`; rendered proof `work/ns/op_font4.png` | pending redraw |
-| G6 | Title menu labels pre-rendered as tiles: `アドベンチャーストーリー`, `はじめから`, `つづきから`, `マイエンジェルストーリー`, `対戦`, `サウンドライブラリ`, `２人対戦` | title menu | **`title_sp.fnt`** sheet (also `title_sp.acg` sprites + `title_sp.bin` frame data; palette `title_sp.acl` bank 1); proof `work/ns/title_logo_clean.png` | identified; redraw pending |
+Decision D5 covers all Japanese graphics, including credits (D3). Rows below are verified by static reconstruction
+unless qualified. All redraws remain pending. Shared maps and duplicate tile copies need runtime checks before edits.
 
-**Newly extracted notes (verified by rendering `work/ns/all/`):** `title_sp.fnt` (6464 bytes, 4bpp tiles, palette
-bank 1 of `title_sp.acl`) holds the large logo `機動天使エンジェリックレイヤー`, `ANGELIC LAYER`, subtitle
-`みさきと夢の天使達`, `PRESS START BUTTON` and all title menu labels — proof `work/ns/title_logo_clean.png`.
-`title_sp.acg` holds companion sprites (207 matched tiles at OBJ VRAM), `op_font.acg` is the opening prologue text,
-`op_en.acg` is the looping line art, `title_00.acg` is background art. Asset loading order at boot (logged with
-`tools/debug/nslog.lua`, `work/qa/loadertest/log.txt`): f308 op_wing.bin/fnt, f309 title_sp.bin, f311 title_sp.fnt,
-f315 title_sp.acl, f316 epoch.acg, f325 epoch.asc, f327 op_en.acg, f336 op_en.asc, f337 epoch.acl, f631 op_en.acl,
-f760 op_egg.acg, f807 op_egg.acl, f808 op_egg.asc, f814 op_font.acg, f836 opfont1.asc.
+| ID | Screen and element | Archive source / gallery key |
+|---|---|---|
+| G1 | Main 機動天使エンジェリックレイヤー logo | al_title.acg and affine al_title.asc |
+| G2 | みさきと夢の天使達 | title_sp.fnt frame 72, bank 1 |
+| G3 | Title production committee and TV Tokyo copyright | al_cc.asc uses al_title.acg |
+| G4 | 株式会社エポック社 boot logo | epoch.acg + epoch.asc, 4bpp |
+| G5 | Opening narration from それは「夢」の入った卵でした。 through それが・・・ | op_font.acg + opfont1–4.asc |
+| G6 | アドバンスストーリー, はじめから, つづきから, マイエンジェルストーリー, 対戦, サウンドライブラリ | title_sp.fnt frames 150/180/198/216/252/264. Duplicate title_sp.acg includes ２Ｐ対戦 at tiles 409–413 and 441–445 (32 columns), usage unknown |
+| G7 | Field pause labels 天使 / セーブ / そうさ / ヒント | fld_win.acg + fld_win.asc |
+| G8 | Link error and return to title | errar.acg + errar.asc |
+| G9 | Angel commands, design, switching, stats, modules and parameters | al_kanri.acg with al_kanri, al_kanr2/3, al_type, al_chan, al_state, al_para, al_moju/2 |
+| G10 | Equipment prompts and stats | al_soubi.acg with al_soubi, al_bougu, al_item |
+| G11 | Kana keyboards, mode and confirm labels | al_name.acg with al_name and al_name2. Coordinate layout changes with input code |
+| G12 | Fight, offense, rhythm combination and defense banners | btl_sp1–4.fnt |
+| G13 | Hikaru, player 1 and player 2 win/loss banners | btl_sp5–9 and btl_spa.fnt |
+| G14 | Game over and rounds 1–3 | btl_spb–e.fnt. f/g English, h blank |
+| G15 | Cast, staff, special thanks, companies and copyright | al_stf01–13.acg and matching .asc, shared al_stf.acl. al_end already reads END |
+| G16 | Logo over Misaki | evtbg_33.acg, 8bpp |
+| G17 | Logo, subtitle, release date and publisher | show.acg, 8bpp, possibly unused |
 
-## Font-drawn, not graphics (no redraw needed)
+## Runtime evidence and gaps
 
-- All dialogue, menus, move lists, scenario labels (`シナリオ１ー４` at 0x4BDAC), save/config messages, speaker names.
-- "PRESS START BUTTON", "GAME BOY"/"Nintendo" (boot logo) are already English or emulator-owned.
+After `python -X utf8 build.py --markers` run
 
-## Still to tour (phase 1/2 with the debug tool)
+    python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/angeliclayer_markers.gba --out work/qa/survey --route tools/routes/boot.txt --script tools/debug/nslog.lua --shots 420,540,600,780,1800 --sheet --smoke
 
-- Chapter/scenario title cards and area-name banners.
-- Battle result/win/lose labels drawn as tiles.
-- Game over screen, staff roll/credits, ending.
-- Any name-entry keyboard or menu sheet drawn as tiles.
-- Static sweep: `tiles.py sweep rom/angeliclayer.gba --fmt gba4 --out work/sweep` and review `index.tsv`; then
-  decompress the `ns` archive and sweep the decompressed blocks (currently blocked on the codec).
+The sheet and log confirm the Epoch, title and menu sequence and the opening story marker (story_open).
+Title loads title_sp.bin/fnt/acl, al_title.acg/asc and al_cc.asc. The logo is separate from the menu sprites.
+The prologue loads without skipping the intro (earlier log in work/qa/loadertest).
 
-**Done when** every Japanese-on-screen element from the marker tour and static sweep is either a known string or a row
-in this table.
+Phase 1 stays open until the marker tour covers chapter cards, area signs, battle, link, name entry,
+game over, ending and credits. Check small signs, evtbg_06, m_pass and incomplete maps in the emulator.
+Repeated character sheets were sampled. The static scan cannot rule out scattered lettering or tell which
+duplicate copies are live. Record new Japanese elements here with scene and source.

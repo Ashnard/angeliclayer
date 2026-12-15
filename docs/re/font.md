@@ -1,5 +1,9 @@
 # Font
 
+The raw sweep also identified a 4bpp font at 0x3AA240–0x3B263F (1,056 tiles).
+Lookup at 0x08012D50 references the cp932 chart at 0x044A8C and literal 0x083AA240 at 0x12D98.
+Exclude this bank from graphics redraws.
+
 ## Glyph bank (verified in the emulator)
 
 - Text uses **8x8, 4bpp linear (GBA `gba4`) tiles**, copied to **OBJ VRAM** (font tiles at VRAM 0x16080-0x17BFF).

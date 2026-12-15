@@ -16,7 +16,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `pointers.md` | pointer format, reference sites, relocation plan, free space | verified for starts |
 | `compression.md` | `ns` resource archive, compressed graphics, uncompressed text | partly guessed |
 | `font.md` | 4bpp glyph bank, ASCII/full-width Latin mapping, VRAM use | verified |
-| `graphics.md` | tile-drawn Japanese survey | partial (title confirmed, tour/sweep pending) |
+| `graphics.md` | tile-drawn Japanese survey | static sweep and gallery ready, marker tour partial |
 | `debug.md` | runtime state, text pointer/cursor, warp + string viewer | partial (story_open + strview working) |
 | `save.md` | save file layout, fixture, load route, event/VM state | partial (fixture loads, no checksum; VM flags TBD) |
 | `events.md` | 8-byte map-event record table, story-flag diffs, player coords | verified record layout/coords; map-id name TBD |

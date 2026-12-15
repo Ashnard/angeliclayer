@@ -51,5 +51,4 @@
 `work/ns/` holds decompressed `op_wing.bin/.fnt`, `title_sp.bin/.fnt/.acl`, `op_en.acg/.acl/.asc`,
 `op_egg.acg/.acl/.asc`, `op_font.acg/.acl`, `opfont1-4.asc`; archive also has `al_title.acg/.acl/.asc` and
 `title_00..16.acg/.asc` (16384-byte tiles, 512-byte palettes, 2048-byte maps). Rendering `op_en.acg` as 8bpp
-shows the looping blue line/art, not the logo text itself; title text tiles/source still to identify among
-`title_sp.*` / `al_title.*` / `title_NN.*`.
+shows the looping blue line/art. See `graphics.md` for the logo in al_title.acg, copyright map and title sprites.
