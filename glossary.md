@@ -42,6 +42,28 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | レイヤー | Layer | | battle arena / game | |
 | エンジェルエッグ | Angel Egg | | starting item | |
 | エンジェリックレイヤー | Angelic Layer | | the game/sport | |
+| 〒ボタン | D-pad | | control-cross button | |
+| αタイプ / βタイプ | Type Alpha / Type Beta | | control settings | |
+| 林子 | Ringo | | character | |
+| 円香 | Madoka | | character | |
+| 楓 | Kaede | | character | |
+| 最 | Sai | | character | |
+| 萩子 | Hagiko | | character | |
+| 京子 | Kyoko | | character | |
+| アテナ | Athena | | champion Angel | |
+| エレーン | Elaine | | Angel | |
+| 白姫 | Shirahime | | Angel | |
+| ブランシェ | Blanche | | Angel | |
+| ランガ | Ranga | | Angel | |
+| 椿 | Tsubaki | | Angel | |
+| バスケス | Vasquez | | character | |
+| カタリナ | Katarina | | Angel | |
+| クイーン | Queen | | Angel | |
+| SI174号 | SI174 | | | |
+| シャドウパンサー | Shadow Panther | | Angel | |
+| ハイパーモード | Hyper Mode | | | |
+| フィジカル | Physical | | stat/gauge | |
+| きあいため | Spirit Charge | | move | |
 | コンセントレーション | Concentration | | battle resource | |
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |

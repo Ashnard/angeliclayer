@@ -1,28 +1,28 @@
 id	unit	page	speaker	box	max	jp	en
-u03c3c4_00	u03c3c4	0		story	22	いざなって～	
-u03c3f0_00	u03c3f0	0		story	22	[C]大切な天使のかんりをおこないます	
-u03c414_00	u03c414	0		story	22	[C]これまでのゲームしんこうを[n]ほぞんします	
-u03c440_00	u03c440	0		story	22	[C]〒ボタンの入りょくタイプを[n]へんこうします	
-u03c470_00	u03c470	0		story	22	[C]ヒントをひょうじします	
-u03c4a4_00	u03c4a4	0		story	22	[C]いままでのおはなしを、セーブしますか？[n][c8]ちゅうい！　うわがきすると、[n]いままでのデータは、きえてしまいます[c0]	
-u03c518_00	u03c518	0		story	22	[C]セーブが終わる[n]まででんげんをきら[n]ないで下さい	
-u03c54c_00	u03c54c	0		story	22	[C]セーブ[n]終わったよ！	
-u03c564_00	u03c564	0		story	22	[C]どちらのタイプ[n]にしますか	
-u03c584_00	u03c584	0		story	22	[C]〒ボタンの操さ[n]はαタイプに[n]せっていされました	
-u03c5b8_00	u03c5b8	0		story	22	[C]〒ボタンの操さ[n]はβタイプに[n]せっていされました	
-u03eb8c_00	u03eb8c	0		story	22	[C]いままでのおはなしを、セーブしますか？[n][c8]ちゅうい！　うわがきすると、[n]いままでのデータは、きえてしまいます[c0]	
-u03ec00_00	u03ec00	0		story	22	[C]セーブが終わる[n]まででんげんをきら[n]ないで下さい	
-u03ec34_00	u03ec34	0		story	22	[C]セーブ[n]終わったよ！	
-u03ec58_00	u03ec58	0	みさき	story	22	[fl8][s$6e]みさき：なー　負けてしもた・・・[n]　　　　もういっかい、いっしょにがんばろ！	
-u03ecb0_00	u03ecb0	0	鳩子	story	22	[fl14][s$27]鳩子：もう負けないで[n]　　　あなたの強さ　このゲームで証明して！	
-u03ecfc_00	u03ecfc	0	林子	story	22	[fl16][s$7e]林子：めげずに最後までプレーするんだぞ！[n]　　　林子のおねがい∞	
-u03ed48_00	u03ed48	0	円香	story	22	[fl17][s$5c]円香：だめね・・・[n]　　　あなた　もっとたんれんすることね	
-u03ed90_00	u03ed90	0	楓	story	22	[fl18][s$3f]楓：長じかんのプレーは　おからだに[n]　　さわりますよ[n]　　きをつけてくださいね	
-u03edec_00	u03edec	0	最	story	22	[fl19][s$a4]最：ゲームだとおもってあまく見るな[n]　　おまえのちから　そんなものなのか？	
-u03ee44_00	u03ee44	0	萩子	story	22	[fl24][s$87]萩子：またゲームオーバーね　ふふふ[n]　　　はやく　みさきと戦わせてね∞	
-u03ee98_00	u03ee98	0	京子	story	22	[fl10][s$47]京子：・・・負けたなんて　おもわないでよね！	
-u03eed0_00	u03eed0	0	いっちゃん	story	22	[fl27][s$53]いっちゃん：なんや　またゲームオーバーか・・[n]　　　　　　あんまり負けてばかりやと[n]　　　　　　罰ゲームやで！	
-u03ef4c_00	u03ef4c	0	王二郎	story	22	[fl23][s$76]王二郎：フフフ　くせんしてるみたいだね[n]　　　　ベストをつくして　がんばって！	
+u03c3c4_00	u03c3c4	0		story	22	いざなって～	Here We Go~
+u03c3f0_00	u03c3f0	0		story	22	[C]大切な天使のかんりをおこないます	[C]Manage your precious[n]Angel.
+u03c414_00	u03c414	0		story	22	[C]これまでのゲームしんこうを[n]ほぞんします	[C]Save your game[n]progress so far.
+u03c440_00	u03c440	0		story	22	[C]〒ボタンの入りょくタイプを[n]へんこうします	[C]Change the input type[n]of the D-pad.
+u03c470_00	u03c470	0		story	22	[C]ヒントをひょうじします	[C]Display hints.
+u03c4a4_00	u03c4a4	0		story	22	[C]いままでのおはなしを、セーブしますか？[n][c8]ちゅうい！　うわがきすると、[n]いままでのデータは、きえてしまいます[c0]	[C]Save the story so far?[n][c8]Caution! Overwriting[n]erases all saved data.[c0]
+u03c518_00	u03c518	0		story	22	[C]セーブが終わる[n]まででんげんをきら[n]ないで下さい	[C]Please do not turn off[n]the power until[n]saving is complete.
+u03c54c_00	u03c54c	0		story	22	[C]セーブ[n]終わったよ！	[C]Saving[n]is done!
+u03c564_00	u03c564	0		story	22	[C]どちらのタイプ[n]にしますか	[C]Which type[n]do you want?
+u03c584_00	u03c584	0		story	22	[C]〒ボタンの操さ[n]はαタイプに[n]せっていされました	[C]The D-pad controls[n]are now set to[n]Type Alpha.
+u03c5b8_00	u03c5b8	0		story	22	[C]〒ボタンの操さ[n]はβタイプに[n]せっていされました	[C]The D-pad controls[n]are now set to[n]Type Beta.
+u03eb8c_00	u03eb8c	0		story	22	[C]いままでのおはなしを、セーブしますか？[n][c8]ちゅうい！　うわがきすると、[n]いままでのデータは、きえてしまいます[c0]	[C]Save the story so far?[n][c8]Caution! Overwriting[n]erases all saved data.[c0]
+u03ec00_00	u03ec00	0		story	22	[C]セーブが終わる[n]まででんげんをきら[n]ないで下さい	[C]Please do not turn off[n]the power until[n]saving is complete.
+u03ec34_00	u03ec34	0		story	22	[C]セーブ[n]終わったよ！	[C]Saving[n]is done!
+u03ec58_00	u03ec58	0	みさき	story	22	[fl8][s$6e]みさき：なー　負けてしもた・・・[n]　　　　もういっかい、いっしょにがんばろ！	[fl8][s$6e]MISAKI: Aw, I lost...[n]    One more time,[n]    let us try as one!
+u03ecb0_00	u03ecb0	0	鳩子	story	22	[fl14][s$27]鳩子：もう負けないで[n]　　　あなたの強さ　このゲームで証明して！	[fl14][s$27]HATOKO: Do not lose[n]  again! Prove your[n]strength in this game!
+u03ecfc_00	u03ecfc	0	林子	story	22	[fl16][s$7e]林子：めげずに最後までプレーするんだぞ！[n]　　　林子のおねがい∞	[fl16][s$7e]RINGO: Never give up,[n]    play to the end![n]  Ringo asks, forever!
+u03ed48_00	u03ed48	0	円香	story	22	[fl17][s$5c]円香：だめね・・・[n]　　　あなた　もっとたんれんすることね	[fl17][s$5c]MADOKA: No good...[n]  You must train more.
+u03ed90_00	u03ed90	0	楓	story	22	[fl18][s$3f]楓：長じかんのプレーは　おからだに[n]　　さわりますよ[n]　　きをつけてくださいね	[fl18][s$3f]KAEDE: Long hours of[n]  play can harm your[n]  health. Take care!
+u03edec_00	u03edec	0	最	story	22	[fl19][s$a4]最：ゲームだとおもってあまく見るな[n]　　おまえのちから　そんなものなのか？	[fl19][s$a4]SAI: Do not think[n]  this is just a game.[n]  Is that your power?
+u03ee44_00	u03ee44	0	萩子	story	22	[fl24][s$87]萩子：またゲームオーバーね　ふふふ[n]　　　はやく　みさきと戦わせてね∞	[fl24][s$87]HAGIKO: Game over[n]  again, hee hee![n]Misaki, fight me soon!
+u03ee98_00	u03ee98	0	京子	story	22	[fl10][s$47]京子：・・・負けたなんて　おもわないでよね！	[fl10][s$47]KYOKO: ...Do not think[n]  that I lost!
+u03eed0_00	u03eed0	0	いっちゃん	story	22	[fl27][s$53]いっちゃん：なんや　またゲームオーバーか・・[n]　　　　　　あんまり負けてばかりやと[n]　　　　　　罰ゲームやで！	[fl27][s$53]ICCHAN: Game over[n]  again? Lose too much[n]  and punishment game!
+u03ef4c_00	u03ef4c	0	王二郎	story	22	[fl23][s$76]王二郎：フフフ　くせんしてるみたいだね[n]　　　　ベストをつくして　がんばって！	[fl23][s$76]OJIRO: Heh heh heh,[n]  you are struggling![n]  Do your best, okay!
 u03f0e0_00	u03f0e0	0		story	22	[#][3d]	
 u03f0e8_00	u03f0e8	0		story	22	[#][2d]	
 u03f1a4_00	u03f1a4	0		story	22	[1x]	
@@ -30,132 +30,132 @@ u03f1a8_00	u03f1a8	0		story	22	[8x]
 u03f1dc_00	u03f1dc	0		story	22	[x] [s]	
 u03f5a8_00	u03f5a8	0		story	22	[#][s]	
 u03f5b0_00	u03f5b0	0		story	22	[#][s][03d]	
-u041d98_00	u041d98	0		story	22	ウィザード（チュートリアル用）	
-u041db8_00	u041db8	0		story	22	ひらてうらうち	
-u041ddc_00	u041ddc	0		story	22	コンセントレーション　２　　相手といちをいれかわります	
-u041e14_00	u041e14	0		story	22	グラップルいれかえ	
-u041e38_00	u041e38	0		story	22	コンセントレーション　２　　１マスまえにいどう	
-u041e68_00	u041e68	0		story	22	いどうｘ１	
-u041e74_00	u041e74	0		story	22	あしひっかけくびがり	
-u041e8c_00	u041e8c	0		story	22	しゅとう	
-u041e98_00	u041e98	0		story	22	マキシローリングサンダー	
-u041eb4_00	u041eb4	0		story	22	アテナ	
-u041ebc_00	u041ebc	0		story	22	カウンター２	
-u041ecc_00	u041ecc	0		story	22	ウィザード	
-u041ed8_00	u041ed8	0		story	22	マジックガード	
-u041ee8_00	u041ee8	0		story	22	まわしげり	
-u041ef4_00	u041ef4	0		story	22	２れんぞくまわしげり	
-u041f0c_00	u041f0c	0		story	22	へんけいカウンター	
-u041f20_00	u041f20	0		story	22	ショートうらけん	
-u041f34_00	u041f34	0		story	22	SI174号	
-u041f3c_00	u041f3c	0		story	22	ひじうち	
-u041f48_00	u041f48	0		story	22	けりあげ	
-u041f54_00	u041f54	0		story	22	リフトアップ	
-u041f64_00	u041f64	0		story	22	エレーン	
-u041f70_00	u041f70	0		story	22	リバージョンヘキサゴン	
-u041f88_00	u041f88	0		story	22	白姫（脱衣）	
-u041f98_00	u041f98	0		story	22	ビンタ	
-u041fa0_00	u041fa0	0		story	22	パンチ	
-u041fa8_00	u041fa8	0		story	22	白姫	
-u041fb0_00	u041fb0	0		story	22	ダウンこうげき	
-u041fc0_00	u041fc0	0		story	22	ハンマースロー	
-u041fd0_00	u041fd0	0		story	22	ライトニングシュート	
-u041fe8_00	u041fe8	0		story	22	トゥキック	
-u042004_00	u042004	0		story	22	ブランシェ	
-u042010_00	u042010	0		story	22	アッパー	
-u04201c_00	u04201c	0		story	22	カウンター	
-u042028_00	u042028	0		story	22	カンフーパンチ	
-u042038_00	u042038	0		story	22	カンフーキック	
-u042048_00	u042048	0		story	22	マオ	
-u042050_00	u042050	0		story	22	かいてん２れんきゃく	
-u042068_00	u042068	0		story	22	みわくのおどり	
-u042078_00	u042078	0		story	22	しのおどり２	
-u042088_00	u042088	0		story	22	かいてんキック	
-u042098_00	u042098	0		story	22	ランガ	
-u0420a0_00	u0420a0	0		story	22	かいてんしゅとう	
-u0420b4_00	u0420b4	0		story	22	きりもみジャンプキック	
-u0420cc_00	u0420cc	0		story	22	ていくうジャンプキック	
-u0420f4_00	u0420f4	0		story	22	椿	
-u0420f8_00	u0420f8	0		story	22	いなし	
-u042100_00	u042100	0		story	22	キックれんだ	
-u042110_00	u042110	0		story	22	鈴鹿	
-u042128_00	u042128	0		story	22	しりおとし	
-u042134_00	u042134	0		story	22	ロングキック	
-u042144_00	u042144	0		story	22	キック	
-u04214c_00	u04214c	0		story	22	バスケス	
-u042158_00	u042158	0		story	22	メガトンパンチ	
-u042168_00	u042168	0		story	22	スピンコンビネーション２	
-u042184_00	u042184	0		story	22	スピンコンビネーション１	
-u0421a0_00	u0421a0	0		story	22	キャメルスピン	
-u0421b0_00	u0421b0	0		story	22	レイバックスピン	
-u0421c4_00	u0421c4	0		story	22	カタリナ	
-u0421d0_00	u0421d0	0		story	22	スピンキック	
-u0421e0_00	u0421e0	0		story	22	むごんのふくじゅう	
-u0421f4_00	u0421f4	0		story	22	バラとごうもん	
-u042204_00	u042204	0		story	22	クイーン（鞭）	
-u042214_00	u042214	0		story	22	つきのよにひびくかんき	
-u04222c_00	u04222c	0		story	22	ひざまずくじゅうしゃ	
-u042244_00	u042244	0		story	22	じゅうぞくせしもの	
-u042258_00	u042258	0		story	22	クイーン	
-u042264_00	u042264	0		story	22	ぐしゃとじょおう	
-u042278_00	u042278	0		story	22	シャドウレイジ	
-u042288_00	u042288	0		story	22	シャープハンター	
-u04229c_00	u04229c	0		story	22	カットライトクロウ	
-u0422b0_00	u0422b0	0		story	22	シャドウパンサー	
-u0422c4_00	u0422c4	0		story	22	カットレフトクロウ	
-u042314_00	u042314	0		story	22	コンセントレーション　１０　鈴鹿のひっさつわざ　こうそくのかいてんキック	
-u042360_00	u042360	0		story	22	ローリングサンダー	
-u0423a4_00	u0423a4	0		story	22	コンセントレーション　６　　マオのひっさつわざ	
-u0423d4_00	u0423d4	0		story	22	風彩龍刃	
-u042414_00	u042414	0		story	22	コンセントレーション　４　　ランガのひっさつわざ　風をおこして攻撃！	
-u04245c_00	u04245c	0		story	22	しのおどり	
-u042474_00	u042474	0		story	22	コンセントレーション　３　　とびあがってキック攻撃	
-u0424a8_00	u0424a8	0		story	22	ジャンプキック	
-u0424e8_00	u0424e8	0		story	22	コンセントレーション　２　　あしもとをねらって、ダウンさせる	
-u042528_00	u042528	0		story	22	あしばらい	
-u04255c_00	u04255c	0		story	22	コンセントレーション　３　　ひざでけりあげる	
-u04258c_00	u04258c	0		story	22	ひざげり	
-u0425c8_00	u0425c8	0		story	22	コンセントレーション　５　　れんぞくでキック	
-u0425f8_00	u0425f8	0		story	22	キックコンビネーション	
-u04263c_00	u04263c	0		story	22	コンセントレーション　４　　かいてんキック	
-u042668_00	u042668	0		story	22	ローリングソバット	
-u042698_00	u042698	0		story	22	コンセントレーション　３　　キック攻撃	
-u0426c0_00	u0426c0	0		story	22	ミドルキック	
-u042704_00	u042704	0		story	22	コンセントレーション　１２　アテナのひっさつわざ	
-u042738_00	u042738	0		story	22	アストラルエミッション	
-u04277c_00	u04277c	0		story	22	コンセントレーション　３　　相手をつきとばします	
-u0427b0_00	u0427b0	0		story	22	つきだし	
-u0427ec_00	u0427ec	0		story	22	コンセントレーション　３　　とびあがってパンチ攻撃	
-u042820_00	u042820	0		story	22	ジャンプパンチ	
-u04285c_00	u04285c	0		story	22	コンセントレーション　３　　突き上げるパンチで相手をうかせる	
-u04289c_00	u04289c	0		story	22	アッパーカット	
-u0428d8_00	u0428d8	0		story	22	コンセントレーション　３　　こうはんいにパンチ	
-u042908_00	u042908	0		story	22	うらけん	
-u042940_00	u042940	0		story	22	コンセントレーション　３　　たさいなパンチをくりだす	
-u042978_00	u042978	0		story	22	ワンツーコンボ	
-u0429ac_00	u0429ac	0		story	22	コンセントレーション　２　　パンチで攻撃	
-u0429d8_00	u0429d8	0		story	22	ストレート	
-u042a04_00	u042a04	0		story	22	コンセントレーション　３　　すばやいパンチをれんだ！	
-u042a3c_00	u042a3c	0		story	22	ジャブｘ３	
-u042a68_00	u042a68	0		story	22	コンセントレーション　３　　すばやくパンチをくりだす	
-u042aa0_00	u042aa0	0		story	22	ジャブｘ２	
-u042abc_00	u042abc	0		story	22	コンセントレーション　１　　すばやくパンチ！	
-u042aec_00	u042aec	0		story	22	ジャブ	
-u042b24_00	u042b24	0		story	22	コンセントレーション　０　　コンセントレーションの回復ができる（大）	
-u042b6c_00	u042b6c	0		story	22	きあいためｘ２	
-u042bb0_00	u042bb0	0		story	22	コンセントレーション　０　　コンセントレーションの回復ができる（小）	
-u042bf8_00	u042bf8	0		story	22	きあいため	
-u042c30_00	u042c30	0		story	22	コンセントレーション　２　　相手とのちからくらべ！	
-u042c64_00	u042c64	0		story	22	キャッチアンドスロウ	
-u042ca8_00	u042ca8	0		story	22	コンセントレーション　２　　ダウンしている相手にふみつけ攻撃！	
-u042ce8_00	u042ce8	0		story	22	フットスタンプ	
-u042d30_00	u042d30	0		story	22	コンセントレーション　４　　ブランシェのひっさつわざ　１ターンずつフィジカルがへる	
-u042d84_00	u042d84	0		story	22	ハイパーモード	
-u042d94_00	u042d94	0		story	22	コンセントレーション　４　　ウィザードのひっさつわざで、はんげき！	
-u042dd8_00	u042dd8	0		story	22	ＣＴＲマジックガード	
-u042df0_00	u042df0	0		story	22	コンセントレーション　６　　鈴鹿のひっさつわざで、はんげき	
-u042e2c_00	u042e2c	0		story	22	ＣＴＲローリングサンダー	
-u042e78_00	u042e78	0		story	22	コンセントレーション　４　　アテナのひっさつわざではんげき！	
+u041d98_00	u041d98	0		story	22	ウィザード（チュートリアル用）	Wizard (Tutorial)
+u041db8_00	u041db8	0		story	22	ひらてうらうち	Open Palm Backhand
+u041ddc_00	u041ddc	0		story	22	コンセントレーション　２　　相手といちをいれかわります	Concentration 2[n]Swap positions with[n]the opponent.
+u041e14_00	u041e14	0		story	22	グラップルいれかえ	Grapple Swap
+u041e38_00	u041e38	0		story	22	コンセントレーション　２　　１マスまえにいどう	Concentration 2[n]Move 1 square[n]forward.
+u041e68_00	u041e68	0		story	22	いどうｘ１	Move x1
+u041e74_00	u041e74	0		story	22	あしひっかけくびがり	Leg Trip Neck Grab
+u041e8c_00	u041e8c	0		story	22	しゅとう	Hand Chop
+u041e98_00	u041e98	0		story	22	マキシローリングサンダー	Maxi Rolling Thunder
+u041eb4_00	u041eb4	0		story	22	アテナ	Athena
+u041ebc_00	u041ebc	0		story	22	カウンター２	Counter 2
+u041ecc_00	u041ecc	0		story	22	ウィザード	Wizard
+u041ed8_00	u041ed8	0		story	22	マジックガード	Magic Guard
+u041ee8_00	u041ee8	0		story	22	まわしげり	Roundhouse Kick
+u041ef4_00	u041ef4	0		story	22	２れんぞくまわしげり	Double Roundhouse Kick
+u041f0c_00	u041f0c	0		story	22	へんけいカウンター	Transform Counter
+u041f20_00	u041f20	0		story	22	ショートうらけん	Short Backfist
+u041f34_00	u041f34	0		story	22	SI174号	SI174
+u041f3c_00	u041f3c	0		story	22	ひじうち	Elbow Strike
+u041f48_00	u041f48	0		story	22	けりあげ	Rising Kick
+u041f54_00	u041f54	0		story	22	リフトアップ	Lift Up
+u041f64_00	u041f64	0		story	22	エレーン	Elaine
+u041f70_00	u041f70	0		story	22	リバージョンヘキサゴン	Reversion Hexagon
+u041f88_00	u041f88	0		story	22	白姫（脱衣）	Shirahime (Stripped)
+u041f98_00	u041f98	0		story	22	ビンタ	Slap
+u041fa0_00	u041fa0	0		story	22	パンチ	Punch
+u041fa8_00	u041fa8	0		story	22	白姫	Shirahime
+u041fb0_00	u041fb0	0		story	22	ダウンこうげき	Down Attack
+u041fc0_00	u041fc0	0		story	22	ハンマースロー	Hammer Throw
+u041fd0_00	u041fd0	0		story	22	ライトニングシュート	Lightning Shoot
+u041fe8_00	u041fe8	0		story	22	トゥキック	Toe Kick
+u042004_00	u042004	0		story	22	ブランシェ	Blanche
+u042010_00	u042010	0		story	22	アッパー	Upper
+u04201c_00	u04201c	0		story	22	カウンター	Counter
+u042028_00	u042028	0		story	22	カンフーパンチ	Kung Fu Punch
+u042038_00	u042038	0		story	22	カンフーキック	Kung Fu Kick
+u042048_00	u042048	0		story	22	マオ	Mao
+u042050_00	u042050	0		story	22	かいてん２れんきゃく	Spinning Double Kick
+u042068_00	u042068	0		story	22	みわくのおどり	Bewitching Dance
+u042078_00	u042078	0		story	22	しのおどり２	Dance of Death 2
+u042088_00	u042088	0		story	22	かいてんキック	Spinning Kick
+u042098_00	u042098	0		story	22	ランガ	Ranga
+u0420a0_00	u0420a0	0		story	22	かいてんしゅとう	Spinning Hand Chop
+u0420b4_00	u0420b4	0		story	22	きりもみジャンプキック	Corkscrew Jump Kick
+u0420cc_00	u0420cc	0		story	22	ていくうジャンプキック	Low Jump Kick
+u0420f4_00	u0420f4	0		story	22	椿	Tsubaki
+u0420f8_00	u0420f8	0		story	22	いなし	Deflect
+u042100_00	u042100	0		story	22	キックれんだ	Kick Barrage
+u042110_00	u042110	0		story	22	鈴鹿	Suzuka
+u042128_00	u042128	0		story	22	しりおとし	Hip Drop
+u042134_00	u042134	0		story	22	ロングキック	Long Kick
+u042144_00	u042144	0		story	22	キック	Kick
+u04214c_00	u04214c	0		story	22	バスケス	Vasquez
+u042158_00	u042158	0		story	22	メガトンパンチ	Megaton Punch
+u042168_00	u042168	0		story	22	スピンコンビネーション２	Spin Combination 2
+u042184_00	u042184	0		story	22	スピンコンビネーション１	Spin Combination 1
+u0421a0_00	u0421a0	0		story	22	キャメルスピン	Camel Spin
+u0421b0_00	u0421b0	0		story	22	レイバックスピン	Layback Spin
+u0421c4_00	u0421c4	0		story	22	カタリナ	Katarina
+u0421d0_00	u0421d0	0		story	22	スピンキック	Spin Kick
+u0421e0_00	u0421e0	0		story	22	むごんのふくじゅう	Silent Revenge
+u0421f4_00	u0421f4	0		story	22	バラとごうもん	Rose and Torture
+u042204_00	u042204	0		story	22	クイーン（鞭）	Queen (Whip)
+u042214_00	u042214	0		story	22	つきのよにひびくかんき	A Joy Echoing[n]on a Moonlit Night
+u04222c_00	u04222c	0		story	22	ひざまずくじゅうしゃ	Kneeling Servant
+u042244_00	u042244	0		story	22	じゅうぞくせしもの	The Subjugated
+u042258_00	u042258	0		story	22	クイーン	Queen
+u042264_00	u042264	0		story	22	ぐしゃとじょおう	The Fool and the Queen
+u042278_00	u042278	0		story	22	シャドウレイジ	Shadow Rage
+u042288_00	u042288	0		story	22	シャープハンター	Sharp Hunter
+u04229c_00	u04229c	0		story	22	カットライトクロウ	Cut Right Claw
+u0422b0_00	u0422b0	0		story	22	シャドウパンサー	Shadow Panther
+u0422c4_00	u0422c4	0		story	22	カットレフトクロウ	Cut Left Claw
+u042314_00	u042314	0		story	22	コンセントレーション　１０　鈴鹿のひっさつわざ　こうそくのかいてんキック	Concentration 10[n]Suzuka special move:[n]High-speed Spin Kick
+u042360_00	u042360	0		story	22	ローリングサンダー	Rolling Thunder
+u0423a4_00	u0423a4	0		story	22	コンセントレーション　６　　マオのひっさつわざ	Concentration 6[n]Mao special move.
+u0423d4_00	u0423d4	0		story	22	風彩龍刃	Windy Dragon Blade
+u042414_00	u042414	0		story	22	コンセントレーション　４　　ランガのひっさつわざ　風をおこして攻撃！	Concentration 4[n]Ranga special move:[n]Summon wind to attack!
+u04245c_00	u04245c	0		story	22	しのおどり	Dance of Death
+u042474_00	u042474	0		story	22	コンセントレーション　３　　とびあがってキック攻撃	Concentration 3[n]Jump up and attack[n]with a kick.
+u0424a8_00	u0424a8	0		story	22	ジャンプキック	Jump Kick
+u0424e8_00	u0424e8	0		story	22	コンセントレーション　２　　あしもとをねらって、ダウンさせる	Concentration 2[n]Aim for the feet and[n]knock them down.
+u042528_00	u042528	0		story	22	あしばらい	Leg Sweep
+u04255c_00	u04255c	0		story	22	コンセントレーション　３　　ひざでけりあげる	Concentration 3[n]Kick upward with[n]the knee.
+u04258c_00	u04258c	0		story	22	ひざげり	Knee Kick
+u0425c8_00	u0425c8	0		story	22	コンセントレーション　５　　れんぞくでキック	Concentration 5[n]Unleash a flurry[n]of kicks.
+u0425f8_00	u0425f8	0		story	22	キックコンビネーション	Kick Combination
+u04263c_00	u04263c	0		story	22	コンセントレーション　４　　かいてんキック	Concentration 4[n]Spinning Kick.
+u042668_00	u042668	0		story	22	ローリングソバット	Rolling Sobat
+u042698_00	u042698	0		story	22	コンセントレーション　３　　キック攻撃	Concentration 3[n]Kick attack.
+u0426c0_00	u0426c0	0		story	22	ミドルキック	Middle Kick
+u042704_00	u042704	0		story	22	コンセントレーション　１２　アテナのひっさつわざ	Concentration 12[n]Athena special move.
+u042738_00	u042738	0		story	22	アストラルエミッション	Astral Emission
+u04277c_00	u04277c	0		story	22	コンセントレーション　３　　相手をつきとばします	Concentration 3[n]Knock the opponent[n]far back!
+u0427b0_00	u0427b0	0		story	22	つきだし	Push Out
+u0427ec_00	u0427ec	0		story	22	コンセントレーション　３　　とびあがってパンチ攻撃	Concentration 3[n]Jump up and attack[n]with a punch.
+u042820_00	u042820	0		story	22	ジャンプパンチ	Jump Punch
+u04285c_00	u04285c	0		story	22	コンセントレーション　３　　突き上げるパンチで相手をうかせる	Concentration 3[n]Launch the opponent[n]with an upward punch.
+u04289c_00	u04289c	0		story	22	アッパーカット	Uppercut
+u0428d8_00	u0428d8	0		story	22	コンセントレーション　３　　こうはんいにパンチ	Concentration 3[n]Punch a wide range.
+u042908_00	u042908	0		story	22	うらけん	Backfist
+u042940_00	u042940	0		story	22	コンセントレーション　３　　たさいなパンチをくりだす	Concentration 3[n]Unleash a variety[n]of punches.
+u042978_00	u042978	0		story	22	ワンツーコンボ	One-Two Combo
+u0429ac_00	u0429ac	0		story	22	コンセントレーション　２　　パンチで攻撃	Concentration 2[n]Attack with a punch.
+u0429d8_00	u0429d8	0		story	22	ストレート	Straight Punch
+u042a04_00	u042a04	0		story	22	コンセントレーション　３　　すばやいパンチをれんだ！	Concentration 3[n]Fire a rapid volley[n]of quick punches!
+u042a3c_00	u042a3c	0		story	22	ジャブｘ３	Jab x3
+u042a68_00	u042a68	0		story	22	コンセントレーション　３　　すばやくパンチをくりだす	Concentration 3[n]Throw quick punches.
+u042aa0_00	u042aa0	0		story	22	ジャブｘ２	Jab x2
+u042abc_00	u042abc	0		story	22	コンセントレーション　１　　すばやくパンチ！	Concentration 1[n]A quick punch!
+u042aec_00	u042aec	0		story	22	ジャブ	Jab
+u042b24_00	u042b24	0		story	22	コンセントレーション　０　　コンセントレーションの回復ができる（大）	Concentration 0[n]Restores Concentration[n](large).
+u042b6c_00	u042b6c	0		story	22	きあいためｘ２	Spirit Charge x2
+u042bb0_00	u042bb0	0		story	22	コンセントレーション　０　　コンセントレーションの回復ができる（小）	Concentration 0[n]Restores Concentration[n](small).
+u042bf8_00	u042bf8	0		story	22	きあいため	Spirit Charge
+u042c30_00	u042c30	0		story	22	コンセントレーション　２　　相手とのちからくらべ！	Concentration 2[n]A test of strength[n]with the opponent!
+u042c64_00	u042c64	0		story	22	キャッチアンドスロウ	Catch and Throw
+u042ca8_00	u042ca8	0		story	22	コンセントレーション　２　　ダウンしている相手にふみつけ攻撃！	Concentration 2[n]Stomp attack on a[n]downed opponent!
+u042ce8_00	u042ce8	0		story	22	フットスタンプ	Foot Stomp
+u042d30_00	u042d30	0		story	22	コンセントレーション　４　　ブランシェのひっさつわざ　１ターンずつフィジカルがへる	Concentration 4[n]Blanche special move:[n]Physical -1 each turn.
+u042d84_00	u042d84	0		story	22	ハイパーモード	Hyper Mode
+u042d94_00	u042d94	0		story	22	コンセントレーション　４　　ウィザードのひっさつわざで、はんげき！	Concentration 4[n]Counterattack with[n]Wizard special move!
+u042dd8_00	u042dd8	0		story	22	ＣＴＲマジックガード	CTR Magic Guard
+u042df0_00	u042df0	0		story	22	コンセントレーション　６　　鈴鹿のひっさつわざで、はんげき	Concentration 6[n]Counterattack with[n]Suzuka special move.
+u042e2c_00	u042e2c	0		story	22	ＣＴＲローリングサンダー	CTR Rolling Thunder
+u042e78_00	u042e78	0		story	22	コンセントレーション　４　　アテナのひっさつわざではんげき！	Concentration 4[n]Counterattack with[n]Athena special move!
 u042eb8_00	u042eb8	0		story	22	ＣＴＲレッグロックスロー	
 u042ed8_00	u042ed8	0		story	22	コンセントレーション　１　　相手の攻撃を、キックではんげき！	
 u042f18_00	u042f18	0		story	22	ＣＴＲキック	
