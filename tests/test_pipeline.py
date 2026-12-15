@@ -98,6 +98,15 @@ class NSArchive(unittest.TestCase):
             raw = nsarchive.decompress(d[data:data + comp], decomp)
             self.assertEqual(len(raw), want, name)
 
+    def test_compress_roundtrip(self):
+        d = ROM.read_bytes()
+        ents = {name: (comp, decomp, data) for _, name, comp, decomp, data in nsarchive.entries(d)}
+        comp, decomp, data = ents["fld_msg.fnt"]
+        raw = nsarchive.decompress(d[data:data + comp], decomp)
+        packed = nsarchive.compress(raw)
+        self.assertEqual(nsarchive.decompress(packed, len(raw)), raw)
+        self.assertLessEqual(len(packed), comp)
+
 
 class IdentityBuild(unittest.TestCase):
     def test_identity_is_byte_identical(self):

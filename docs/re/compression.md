@@ -40,9 +40,11 @@
   - bit `1` -> literal byte (read byte-aligned from payload)
   - bits `0 1` -> 16-bit LE word `w`: length = `(w & 0xF) + 3`, distance = `(w >> 4) + 1`
   - bits `0 0 b3 b4` -> length = `2 + b3*2 + b4`, distance = `next_byte() + 1`
-- Tool: `python -X utf8 tools/nsarchive.py list [--grep]`, `extract OUT [NAME...]`, `decompress NAME OUT`.
-- Recompression writer is not written yet; entries sit back-to-back in a linked sequence starting at `0x083B2685`, so
-  graphics edits must either fit the original compressed slot or the archive chain must be re-laid out.
+- Tool: `python -X utf8 tools/nsarchive.py list [--grep]`, `extract OUT [NAME...]`, `decompress NAME OUT`,
+  `replace NAME RAW OUT [--rom]`. `compress()` is an optimal-parse encoder; `replace` rewrites one entry **in place**
+  only if the new compressed payload fits the original slot (original `comp_size` kept, payload zero-padded; verified
+  on `title_sp.fnt` 3007/3171). Entries sit back-to-back from `0x083B2685` to `0x5FB8B7` followed by pointer tables,
+  so growing an entry needs an archive re-layout (not done yet).
 
 ## Title/menu assets extracted
 

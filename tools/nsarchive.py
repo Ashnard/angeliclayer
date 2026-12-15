@@ -87,6 +87,111 @@ def decompress(data: bytes, decomp_size: int) -> bytes:
     return bytes(out)
 
 
+def compress(data: bytes) -> bytes:
+    """LZSS encoder for this codec: optimal parse (DP over bit cost), roundtrip-verified."""
+    n = len(data)
+    from collections import defaultdict
+    pos_by_key = defaultdict(list)
+    for k in range(n - 2):
+        pos_by_key[data[k:k + 3]].append(k)
+
+    INF = 10 ** 18
+    cost = [INF] * (n + 1)
+    choice = [None] * (n + 1)
+    cost[n] = 0
+    for i in range(n - 1, -1, -1):
+        # literal
+        best = 9 + cost[i + 1]  # 8 payload bits + 1 control bit
+        ch = ("lit", 1, 0)
+        if i + 1 < n and data[i:i + 3] in pos_by_key:
+            cands = [p for p in pos_by_key[data[i:i + 3]] if p < i and p >= i - 4096]
+            # dedupe and prefer nearest distances up to 256; cap candidates per i
+            if len(cands) > 96:
+                cands = cands[-96:]
+            seen = set()
+            for j in cands:
+                dist = i - j
+                if dist in seen:
+                    continue
+                seen.add(dist)
+                l = 0
+                while l < 18 and i + l < n and data[j + l] == data[i + l]:
+                    l += 1
+                for L in range(3, l + 1):
+                    c = 18 + cost[i + L]  # 16 payload + 2 control
+                    if c < best:
+                        best, ch = c, ("long", L, dist)
+        # short matches (length 2..5, distance 1..256)
+        for L in range(5, 1, -1):
+            if i + L > n:
+                continue
+            found = None
+            for j in range(i - 1, max(-1, i - 256) - 1, -1):
+                if data[j:j + L] == data[i:i + L]:
+                    found = i - j
+                    break
+            if found:
+                c = 12 + cost[i + L]  # 8 payload + 4 control
+                if c < best:
+                    best, ch = c, ("short", L, found)
+        cost[i] = best
+        choice[i] = ch
+
+    stream = bytearray()
+    ctrl_pos = None
+    bits_used = 8
+
+    def emit_bits(bits: str) -> None:
+        nonlocal ctrl_pos, bits_used
+        for bit in bits:
+            if ctrl_pos is None or bits_used == 8:
+                stream.append(0)
+                ctrl_pos = len(stream) - 1
+                bits_used = 0
+            if bit == "1":
+                stream[ctrl_pos] |= 1 << (7 - bits_used)
+            bits_used += 1
+
+    i = 0
+    while i < n:
+        kind, L, dist = choice[i]
+        if kind == "lit":
+            emit_bits("1")
+            stream.append(data[i])
+            i += 1
+        elif kind == "long":
+            emit_bits("01")
+            w = ((dist - 1) << 4) | (L - 3)
+            stream.append(w & 0xFF)
+            stream.append((w >> 8) & 0xFF)
+            i += L
+        else:
+            emit_bits("00" + ("1" if (L - 2) & 2 else "0") + ("1" if (L - 2) & 1 else "0"))
+            stream.append(dist - 1)
+            i += L
+    return bytes(stream)
+
+
+def replace_entry(rom: bytes, name: str, raw: bytes) -> tuple[bytes, int, int]:
+    """Replace one archive entry in place if the new compressed payload fits its original slot.
+
+    Returns (new_rom_bytes, new_comp_size, original_slot_size). Raises ValueError if it does not fit."""
+    for i, nm, comp, decomp, data in entries(rom):
+        if nm != name:
+            continue
+        packed = compress(raw)
+        if len(packed) > comp:
+            raise ValueError(f"{name}: compressed {len(packed)} > original slot {comp} bytes; cannot grow archive in place")
+        out = bytearray(rom)
+        struct.pack_into("<II", out, i + 8, comp, len(raw))  # keep slot size, update decompressed size
+        out[data:data + comp] = packed + b"\x00" * (comp - len(packed))
+        check = decompress(out[data:data + comp], len(raw))
+        if check != raw:
+            raise ValueError(f"{name}: internal roundtrip failed")
+        return bytes(out), len(packed), comp
+    raise KeyError(name)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -98,6 +203,11 @@ def main(argv=None) -> int:
     p = sub.add_parser("decompress")
     p.add_argument("name")
     p.add_argument("out", type=Path)
+    p = sub.add_parser("replace")
+    p.add_argument("name")
+    p.add_argument("raw", type=Path)
+    p.add_argument("out", type=Path)
+    p.add_argument("--rom", type=Path, default=ROM)
     a = ap.parse_args(argv)
     d = ROM.read_bytes()
     ents = list(entries(d))
@@ -106,6 +216,15 @@ def main(argv=None) -> int:
             if not a.grep or a.grep in name:
                 print(f"0x{i:06x} {name:20s} comp={comp:7d} decomp={decomp:7d} data=0x{data:06x}")
         print(f"{len(ents)} entries")
+        return 0
+    if a.cmd == "replace":
+        rom = a.rom.read_bytes()
+        try:
+            newrom, ncomp, slot = replace_entry(rom, a.name, a.raw.read_bytes())
+        except (ValueError, KeyError) as e:
+            sys.exit(str(e))
+        a.out.write_bytes(newrom)
+        print(f"{a.name}: replaced in place, compressed {ncomp}/{slot} slot bytes -> {a.out}")
         return 0
     if a.cmd == "decompress":
         for i, name, comp, decomp, data in ents:

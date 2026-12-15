@@ -6,8 +6,8 @@ In scope by default (decision D5): every tile-drawn Japanese element is redrawn 
 
 | # | Screen / element | Where | Source | Status |
 |---|---|---|---|---|
-| G1 | Title logo: `機動天使エンジェリックレイヤー` | title screen | `ns` archive title assets extracted to `work/ns/` (`op_*`, `title_sp.*`, `title_00..16.*`); exact tile source TBD | pending |
-| G2 | Title subtitle: `みさきと夢の天使達` | title screen, under the logo | same title block | pending |
+| G1 | Title logo: `機動天使エンジェリックレイヤー` | title screen | title screen uses OBJ tiles `title_sp.acg` (logo art) + `title_sp.fnt` (small text/font) found in VRAM at 0x10200-0x11B3F via vramfind; exact tile rects for redraw TBD | pending |
+| G2 | Title subtitle: `みさきと夢の天使達` | title screen, under the logo | same title block (`title_sp.*`) | pending |
 | G3 | Title copyright: `(C)CLAMP/エンジェリック製作委員会・テレビ東京` and `(C)2001 EPOCH CO.,LTD.` | title screen bottom | same title block or font tiles drawn small | pending |
 | G4 | Epoch logo screen: `エポック社` | boot, before title | `op_*`/boot assets in `ns` archive | pending |
 
