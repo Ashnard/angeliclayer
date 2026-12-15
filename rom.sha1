@@ -1,0 +1,2 @@
+# SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
+1a93edf81ca484201c97e365777186714694c077  rom/angeliclayer.gba
