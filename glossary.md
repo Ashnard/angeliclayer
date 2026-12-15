@@ -92,6 +92,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | マイエンジェルモード | My Angel Mode | | game mode | |
 | 氷川優子 | Yuko Hikawa | | character | |
 | 高速の鈴鹿 | Flash Suzuka | | Suzuka move/epithet | |
+| 岬了 | Ryo Misaki / RYO | | character, speaker tag RYO | |
+| にょろ | Nyoro | | Icchan's chant/sound | |
 | コンセントレーション | Concentration | | battle resource | |
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |
