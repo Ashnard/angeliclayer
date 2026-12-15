@@ -18,6 +18,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `font.md` | 4bpp glyph bank, ASCII/full-width Latin mapping, VRAM use | verified |
 | `graphics.md` | tile-drawn Japanese survey | partial (title confirmed, tour/sweep pending) |
 | `debug.md` | runtime state, text pointer/cursor, warp + string viewer | partial (story_open + strview working) |
+| `save.md` | save file layout, fixture, load route, event/VM state | partial (fixture loads, no checksum; VM flags TBD) |
 
 ## Quick facts
 
