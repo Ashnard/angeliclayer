@@ -73,6 +73,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | えびす駅 | Ebisu Station | | | |
 | ラビットぐみ | Rabbit class | | school class | |
 | ようとうぶ | kindergarten | | Eriol Academy kindergarten | |
+| 尾形 | Ogata | | character | |
+| 司会者 | Host | | announcer | |
+| 店員 | Clerk | | shop clerk | |
+| 警備員 | Guard | | | |
+| みさきち | Misakichi | | Tamayo's nickname for Misaki | |
+| チーフ | Chief | | Icchan's title | |
+| しんかんせん | Shinkansen | | bullet train | |
 | コンセントレーション | Concentration | | battle resource | |
 | モジュール | Module | | equipped moves | |
 | アイテム | Item | | | |
