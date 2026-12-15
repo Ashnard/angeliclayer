@@ -16,16 +16,18 @@ Add `--sweep` for the complete raw ROM and archive scan. Generated files stay un
 ## Redraw inventory
 
 Decision D5 covers all Japanese graphics, including credits (D3). Rows below are verified by static reconstruction
-unless qualified. All redraws remain pending. Shared maps and duplicate tile copies need runtime checks before edits.
+unless qualified. G1/G2/G3/G6 are redrawn in English by `tools/gfx_title.py` (strings in `script/title_gfx.tsv`,
+build.py patches `al_title.acg`, `al_title.asc`, `al_cc.asc`, `title_sp.fnt`, `title_sp.bin` with archive
+compaction); the other rows remain pending. Shared maps and duplicate tile copies need runtime checks before edits.
 
 | ID | Screen and element | Archive source / gallery key |
 |---|---|---|
-| G1 | Main 機動天使エンジェリックレイヤー logo | al_title.acg and affine al_title.asc |
-| G2 | みさきと夢の天使達 | title_sp.fnt frame 72, bank 1 |
-| G3 | Title production committee and TV Tokyo copyright | al_cc.asc uses al_title.acg |
+| G1 | Main 機動天使エンジェリックレイヤー logo — **done**: red `ANGELIC LAYER`, white `MOBILE ANGEL` line under it, crown band cleaned | al_title.acg and affine al_title.asc |
+| G2 | みさきと夢の天使達 — **done**: `MISAKI AND THE DREAM ANGELS` | title_sp.fnt frame 72, palette bank 0 |
+| G3 | Title production committee and TV Tokyo copyright — **done**: `©CLAMP/Angelic Production Committee, TV Tokyo` + `©2001 EPOCH CO., LTD.` | al_cc.asc uses al_title.acg; palette loaded from al_op01.acl (identical unused al_title.acl copy) |
 | G4 | 株式会社エポック社 boot logo | epoch.acg + epoch.asc, 4bpp |
 | G5 | Opening narration from それは「夢」の入った卵でした。 through それが・・・ | op_font.acg + opfont1–4.asc |
-| G6 | アドバンスストーリー, はじめから, つづきから, マイエンジェルストーリー, 対戦, サウンドライブラリ | title_sp.fnt frames 150/180/198/216/252/264. Duplicate title_sp.acg includes ２Ｐ対戦 at tiles 409–413 and 441–445 (32 columns), usage unknown |
+| G6 | アドバンスストーリー, はじめから, つづきから, マイエンジェルストーリー, 対戦, サウンドライブラリ — **done**: `ADVANCE STORY`, `NEW GAME`, `CONTINUE`, `MY ANGEL STORY`, `BATTLE`, `SOUND LIBRARY` | title_sp.fnt frames 150/180/198/216/252/264, palette banks 1 (active) / 3 (greyed). `title_sp.acg` is an unreferenced duplicate (no code name reference; title nslog loads only title_sp.fnt), so its ２Ｐ対戦 tiles are dead data |
 | G7 | Field pause labels 天使 / セーブ / そうさ / ヒント | fld_win.acg + fld_win.asc |
 | G8 | Link error and return to title | errar.acg + errar.asc |
 | G9 | Angel commands, design, switching, stats, modules and parameters | al_kanri.acg with al_kanri, al_kanr2/3, al_type, al_chan, al_state, al_para, al_moju/2 |

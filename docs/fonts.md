@@ -5,5 +5,5 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/Jersey15-Regular.ttf` | https://github.com/google/fonts/tree/main/ofl/jersey15 (Soft Type Project, 2023) | OFL 1.1 (`fonts/OFL-Jersey15.txt`) | yes, as rendered glyphs | title logo, subtitle, menu sprites, small logo line (`tools/gfx_title.py`) | none |
+| `fonts/Jersey10-Regular.ttf` | https://github.com/google/fonts/tree/main/ofl/jersey10 (Soft Type Project, 2023) | OFL 1.1 (`fonts/OFL-Jersey10.txt`) | yes, as rendered glyphs | title copyright footer (`tools/gfx_title.py`) | none |

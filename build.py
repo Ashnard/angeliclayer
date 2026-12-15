@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import textcodec as tc  # noqa: E402
 import check_rom  # noqa: E402
+import nsarchive  # noqa: E402
 import vwf  # noqa: E402
 
 ROM = ROOT / "rom" / "angeliclayer.gba"
@@ -178,6 +179,13 @@ def main(argv=None) -> int:
 
     if not a.identity:
         d = bytearray(vwf.apply(bytes(d)))
+    if not (a.identity or a.proof or a.markers):
+        import gfx_title  # noqa: E402
+        mods = gfx_title.replacements(orig)
+        d, gfx_stats = nsarchive.replace_entries(bytes(d), mods)
+        d = bytearray(d)
+        pack = ", ".join(f"{k}:{v[0]}/{v[1]}" for k, v in sorted(gfx_stats.items()))
+        print(f"title graphics: {pack}")
     out_path.write_bytes(d)
     (BUILD / "layout.json").write_text(json.dumps(layout, indent=1) + "\n", encoding="utf-8")
     (BUILD / "strings.tsv").write_text("\n".join(strings) + "\n", encoding="utf-8", newline="\n")

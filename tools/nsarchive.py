@@ -173,23 +173,59 @@ def compress(data: bytes) -> bytes:
 
 
 def replace_entry(rom: bytes, name: str, raw: bytes) -> tuple[bytes, int, int]:
-    """Replace one archive entry in place if the new compressed payload fits its original slot.
+    """Replace one archive entry (compacting the archive; see replace_entries).
 
-    Returns (new_rom_bytes, new_comp_size, original_slot_size). Raises ValueError if it does not fit."""
-    for i, nm, comp, decomp, data in entries(rom):
-        if nm != name:
-            continue
-        packed = compress(raw)
-        if len(packed) > comp:
-            raise ValueError(f"{name}: compressed {len(packed)} > original slot {comp} bytes; cannot grow archive in place")
-        out = bytearray(rom)
-        struct.pack_into("<II", out, i + 8, comp, len(raw))  # keep slot size, update decompressed size
-        out[data:data + comp] = packed + b"\x00" * (comp - len(packed))
-        check = decompress(out[data:data + comp], len(raw))
-        if check != raw:
-            raise ValueError(f"{name}: internal roundtrip failed")
-        return bytes(out), len(packed), comp
-    raise KeyError(name)
+    Returns (new_rom_bytes, new_comp_size, original_slot_size). Raises ValueError if growth exceeds the
+    archive's original end."""
+    newrom, stats = replace_entries(rom, {name: raw})
+    ncomp, slot = stats[name]
+    return newrom, ncomp, slot
+
+
+def replace_entries(rom: bytes, mods: dict[str, bytes]) -> tuple[bytes, dict[str, tuple[int, int]]]:
+    """Replace several archive entries, compacting the archive sequentially in place.
+
+    Entries keep their order; modified entries are recompressed with their exact compressed size in the
+    header (the loader stops when the compressed byte count reaches zero, so no zero padding is allowed).
+    Following entries shift by the cumulative size change. The archive may shrink but must not extend past
+    its original end (fixed tables live immediately after the archive). No ROM pointer targets an archive
+    entry (verified: only the archive base 0x083B2685 is referenced, at 0x1466c).
+    """
+    ents = list(entries(rom))
+    if not ents:
+        raise ValueError("empty archive")
+    start = ents[0][0]
+    orig_end = ents[-1][4] + ents[-1][2]
+    for k in range(1, len(ents)):
+        if ents[k][0] != ents[k - 1][4] + ents[k - 1][2]:
+            raise ValueError(f"archive not contiguous before {ents[k][1]}")
+    out = bytearray(rom)
+    cursor = start
+    stats: dict[str, tuple[int, int]] = {}
+    done = set()
+    for i, nm, comp, decomp, data in ents:
+        n = 0x20 + comp
+        if nm in mods:
+            raw = mods[nm]
+            packed = compress(raw)
+            if decompress(packed, len(raw)) != raw:
+                raise ValueError(f"{nm}: internal roundtrip failed")
+            hdr = bytes(rom[i:i + 8]) + struct.pack("<II", len(packed), len(raw)) + bytes(rom[i + 16:i + 32])
+            entry = hdr + packed
+            stats[nm] = (len(packed), comp)
+            done.add(nm)
+        else:
+            entry = bytes(rom[i:i + n])
+        if cursor + len(entry) > orig_end:
+            raise ValueError(f"archive would grow past original end {orig_end:#x} at {nm}")
+        out[cursor:cursor + len(entry)] = entry
+        cursor += len(entry)
+    missing = set(mods) - done
+    if missing:
+        raise KeyError(", ".join(sorted(missing)))
+    if cursor < orig_end:
+        out[cursor:orig_end] = b"\x00" * (orig_end - cursor)
+    return bytes(out), stats
 
 
 def main(argv=None) -> int:
@@ -224,7 +260,7 @@ def main(argv=None) -> int:
         except (ValueError, KeyError) as e:
             sys.exit(str(e))
         a.out.write_bytes(newrom)
-        print(f"{a.name}: replaced in place, compressed {ncomp}/{slot} slot bytes -> {a.out}")
+        print(f"{a.name}: replaced (archive compacted), compressed {ncomp}/{slot} original slot bytes -> {a.out}")
         return 0
     if a.cmd == "decompress":
         for i, name, comp, decomp, data in ents:
