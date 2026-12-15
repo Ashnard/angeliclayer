@@ -11,7 +11,14 @@ In scope by default (decision D5): every tile-drawn Japanese element is redrawn 
 | G3 | Title copyright: `(C)CLAMP/エンジェリック製作委員会・テレビ東京` and `(C)2001 EPOCH CO.,LTD.` | title screen bottom | same title block or font tiles drawn small | pending |
 | G4 | Epoch logo screen: `エポック社` | boot, before title | `op_*`/boot assets in `ns` archive | pending |
 
-Screenshot: `work/qa/setup/start/final.png` (title, 240x160); dump `work/qa/title_ppu/`.
+| G5 | Opening prologue text pre-rendered as tiles: `それは「卵」の入った歯車でした。` / `その名は` / `「エンジェルエッグ」` / `その卵をもれなく機密と愛と勇気で` / `「天使」に育てていく` / `それが・・・` | opening (`op_*` sequence) | **`op_font.acg`** (ns archive, 16384 bytes = 512 4bpp tiles), maps `opfont1-4.asc`; rendered proof `work/ns/op_font4.png` | pending redraw |
+| G6 | Title menu labels pre-rendered as tiles: `アドベンチャーストーリー`, `はじめから`, `つづきから`, `マイエンジェルストーリー`, `対戦`, `サウンドライブラリ`, `２人対戦` | title menu | **`title_sp.acg`** (ns archive, 16384 bytes = 512 4bpp tiles) + `title_sp.bin` / `title_sp.acl`; rendered proof `work/ns/title_sp_acg4.png` | pending redraw |
+
+**Newly extracted notes (verified by rendering `work/ns/all/`):** `title_sp.acg` also holds the subtitle `みさきと夢の天使達`
+and `PRESS START BUTTON`; `title_sp.fnt` (6464 bytes) holds small title/menu text glyph tiles;
+`op_font.acg` is the opening prologue text; `op_en.acg` is the looping line art; `title_00.acg` is background art.
+The large logo `機動天使エンジェリックレイヤー` tile source is still not isolated (82 unmatched title VRAM tiles),
+and the Epoch logo `エポック社` uses `epoch.acg`/`epoch.asc` (matched by vramfind at VRAM 0x8020-0x8EDF).
 
 ## Font-drawn, not graphics (no redraw needed)
 
