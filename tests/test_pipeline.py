@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import extract  # noqa: E402
+import nsarchive  # noqa: E402
 import textcodec as tc  # noqa: E402
 
 ROM = ROOT / "rom" / "angeliclayer.gba"
@@ -85,6 +86,17 @@ class ExtractorRoundtrip(unittest.TestCase):
         scanned = {off for off, _, _ in extract.scan_units(d)}
         self.assertEqual(len(textlike), len(scanned))
         self.assertEqual(set(textlike), scanned)
+
+
+class NSArchive(unittest.TestCase):
+    def test_decompress_known_entries(self):
+        d = ROM.read_bytes()
+        ents = {name: (comp, decomp, data) for _, name, comp, decomp, data in nsarchive.entries(d)}
+        for name, want in (("op_wing.bin", 24), ("fld_msg.fnt", 576), ("fld_msg.bin", 86),
+                           ("fld_spr.bin", 394), ("title_sp.fnt", 6464), ("op_en.acg", 16384)):
+            comp, decomp, data = ents[name]
+            raw = nsarchive.decompress(d[data:data + comp], decomp)
+            self.assertEqual(len(raw), want, name)
 
 
 class IdentityBuild(unittest.TestCase):

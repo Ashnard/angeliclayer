@@ -6,10 +6,10 @@ In scope by default (decision D5): every tile-drawn Japanese element is redrawn 
 
 | # | Screen / element | Where | Source | Status |
 |---|---|---|---|---|
-| G1 | Title logo: `機動天使エンジェリックレイヤー` | title screen | not raw-matched by `vramfind.py`; likely `op_wing.*` / `title_sp.*` in the `ns` archive (compressed) | pending |
+| G1 | Title logo: `機動天使エンジェリックレイヤー` | title screen | `ns` archive title assets extracted to `work/ns/` (`op_*`, `title_sp.*`, `title_00..16.*`); exact tile source TBD | pending |
 | G2 | Title subtitle: `みさきと夢の天使達` | title screen, under the logo | same title block | pending |
 | G3 | Title copyright: `(C)CLAMP/エンジェリック製作委員会・テレビ東京` and `(C)2001 EPOCH CO.,LTD.` | title screen bottom | same title block or font tiles drawn small | pending |
-| G4 | Epoch logo screen: `エポック社` | boot, before title | `op_...` archive entry | pending |
+| G4 | Epoch logo screen: `エポック社` | boot, before title | `op_*`/boot assets in `ns` archive | pending |
 
 Screenshot: `work/qa/setup/start/final.png` (title, 240x160); dump `work/qa/title_ppu/`.
 

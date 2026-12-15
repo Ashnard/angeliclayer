@@ -30,10 +30,24 @@
   glyph-code/width table (**guess**). Text rendering can proceed without it because full-width Latin is already
   mapped by the renderer.
 
-## Next steps for graphics work
+## Codec — solved (verified)
 
-1. Locate the archive loader/decompressor in code: search for the `ns` magic constant and the `0x20` header test, or
-   hook SWI calls. A 0xFFFFFFFF prefix on payloads is a useful signature.
-2. Write `tools/nsarchive.py` with extract + rebuild, and prove **byte-identical repack** of unmodified entries
-   (identity test) before editing any graphic.
-3. Decompress `op_wing.*` / `title_sp.*` for the title logo and subtitle.
+- Loader/decompressor: `0x08014638`/`0x08014654` (called with a filename pointer and destination; scans entries from
+  `0x083B2685`, matches `entry+0x10` 16-byte name, reads compressed size at `entry+8`, payload at `entry+0x20`).
+- The payload codec is **MSB-first bit-stream LZSS** (`tools/nsarchive.py`, implemented and verified against real
+  entries — output length equals decompressed size and compressed bytes are consumed exactly for `op_wing.bin`,
+  `fld_msg.fnt`, `fld_msg.bin`, `fld_spr.bin`, `title_sp.fnt`, `op_en.acg`):
+  - bit `1` -> literal byte (read byte-aligned from payload)
+  - bits `0 1` -> 16-bit LE word `w`: length = `(w & 0xF) + 3`, distance = `(w >> 4) + 1`
+  - bits `0 0 b3 b4` -> length = `2 + b3*2 + b4`, distance = `next_byte() + 1`
+- Tool: `python -X utf8 tools/nsarchive.py list [--grep]`, `extract OUT [NAME...]`, `decompress NAME OUT`.
+- Recompression writer is not written yet; entries sit back-to-back in a linked sequence starting at `0x083B2685`, so
+  graphics edits must either fit the original compressed slot or the archive chain must be re-laid out.
+
+## Title/menu assets extracted
+
+`work/ns/` holds decompressed `op_wing.bin/.fnt`, `title_sp.bin/.fnt/.acl`, `op_en.acg/.acl/.asc`,
+`op_egg.acg/.acl/.asc`, `op_font.acg/.acl`, `opfont1-4.asc`; archive also has `al_title.acg/.acl/.asc` and
+`title_00..16.acg/.asc` (16384-byte tiles, 512-byte palettes, 2048-byte maps). Rendering `op_en.acg` as 8bpp
+shows the looping blue line/art, not the logo text itself; title text tiles/source still to identify among
+`title_sp.*` / `al_title.*` / `title_NN.*`.
