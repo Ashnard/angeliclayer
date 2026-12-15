@@ -63,10 +63,24 @@ encoding.
 
 ## Charset conversion
 
-- Source decode: Python `cp932`.
-- Target encode: Python `cp932` of full-width forms:
-  - `Ａ-Ｚ` = 0x8260-0x8279, `ａ-ｚ` = 0x8281-0x829A, `０-９` = 0x824F-0x8258.
-  - ASCII `!`/`?` punctuation maps to `！`/`？`; use the full-width form so the renderer draws it.
-  - Keep `%` control codes as single-byte ASCII (they are parsed as commands, not drawn).
-- A `tbl/` table should therefore map cp932 bytes to characters so `encode(decode(bytes)) == bytes`; the English
-  side is normal text converted to full-width before cp932 encoding.
+- Source decode: Python `cp932`. Script form (`script/pages.tsv`): plain cp932 text with `%`-tokens turned into
+  `[token]` placeholders (e.g. `[p]`, `[n]`, `[f1]`, `[s$6e]`, `[a0,4,16]`). The build converts `[token]` back
+  to `%token` and translates English to full-width cp932.
+- **Verified punctuation (screenshots `work/qa/gt_test.png`, `work/qa/en4/text.png`):**
+  - Works: letters `A-Z a-z` -> `Ａ-Ｚ ａ-ｚ` (0x8260- / 0x8281-), digits -> `０-９`, space -> U+3000,
+    and punctuation `! # & ( ) * + - . / : ; < = > ? @ ~` (full-width forms).
+  - **Broken/blank for full-width ASCII forms:** `" ' , $ % [ ] { } ^ _ ` | \` (map to missing/wrong glyph tiles).
+  - Safe substitutes chosen in `tools/textcodec.py`: `,` -> `、` (U+3001), `"` toggles `「`/`」`, and
+    apostrophe/dollar/percent are rejected by the lint (write full forms: DO NOT, DOLLARS, PERCENT).
+- The build validates every English page (`textcodec.page_problem`): ASCII only, no unsafe punctuation, balanced
+  double quotes.
+- A `tbl/` table mapping cp932 bytes to characters can be generated; `jp_left.py --sjis` works on the Japanese ROM
+  without a table.
+
+## Insertion safety (verified)
+
+- `build.py` keeps a unit in place when the English cp932 bytes fit its original budget (zero-padded), otherwise
+  appends it at 0x5FC018+ and rewrites every 4-aligned u32 pointer < 0x3B2685 that equals the old address.
+- Manual test `work/qa/en4` relocated the opening unit and displayed `MISAKI: 「PHEW、 I AM!」` correctly.
+- Identity build (`python -X utf8 build.py --identity`) rebuilds every unit from decoded JP and is byte-identical
+  to the ROM (`build/identity.gba`).

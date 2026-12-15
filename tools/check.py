@@ -23,7 +23,9 @@ def main():
         if run([sys.executable, "-X", "utf8", "-m", "unittest", "discover", "-s", "tests", "-t", "."]):
             failed = 1
     if SCRIPT.is_dir() and any(SCRIPT.rglob("*.*")):
-        if run([sys.executable, "-X", "utf8", "tools/batches.py", "lint"]):
+        # `check` validates every shipped English line; `lint` also fails untranslated pages and is the
+        # release/full-check gate once translation is complete (see AGENTS.md / docs/status.md).
+        if run([sys.executable, "-X", "utf8", "tools/batches.py", "check"]):
             failed = 1
     return 1 if failed else 0
 

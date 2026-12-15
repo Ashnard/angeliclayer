@@ -13,3 +13,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-12-14 | Graphics text left in Japanese | none (default), list | None - every tile-drawn Japanese element (title, menus, banners, credits) is redrawn in English. |
 | D6 | 2026-12-14 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints and report at the end. |
 | D7 | 2026-12-14 | Git commit identity | user identity, repo-local placeholder | Repo-local placeholder because no global identity is configured; easy to change later. |
+| D8 | 2026-12-14 | Punctuation with missing/broken game glyphs | engine/font edit vs substitutes | Use substitutes now: comma -> Japanese comma glyph, `"` pair -> `「」`, apostrophe forbidden (write full forms), `$`/`%` spelled out; revisit a font patch only if reviews demand it. |

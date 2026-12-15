@@ -37,20 +37,23 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
-PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
-PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
-WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
-LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
+# Control tokens are script-side [name] placeholders (e.g. [p], [n], [f1], [wt20], [s$6e], [a0,4,16]); the build
+# converts them to the ROM's %token form. Never displayed.
+TOKEN = re.compile(r"\[[^\[\]\s]+\]")  # control codes and placeholders; must survive translation
+FREE = {"[n]"}  # layout codes the English may place freely
+VARIABLE = r"\[(?:s|v|f|af?)\$?[0-9a-fA-F]+\]"  # a name/number the game draws (speaker/face etc.)
+PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text (excluded units only)
+HONORIFICS = {}  # honorifics dropped per decision D1
+NEWLINE = "[n]"  # how the script writes a line break inside en
+PADS = set()  # codes that draw a blank cell: none
+WIDTH_UNIT = "chars"  # full-width cells; English is converted to full-width cp932 by the build
+LISTS = set()  # box groups whose line breaks separate records
 # script/*.csv and *.tsv: this game's header name for each field; a file without the id and jp columns
 # (a name map, a lookup table) is not script and is skipped.
 COLUMNS = {"id": "id", "jp": "jp", "en": "en", "max": "max", "speaker": "speaker", "box": "box", "dup": "dup"}
 ENTRIES = "entries"  # script/*.json: a list of entries, or an object holding it under this key ("strings"); an object
 # without the key (a width table) is skipped
+JP_DISPLAY = re.compile(r"[\u3001-\u30ff\u3400-\u9fff\uff01-\uff60]")  # anything readable that is not fullwidth alnum/space
 
 _KEY = {}  # id(entry) -> (entry, its key): id, or file:id when the id repeats across script files; holding the
 # entry keeps its id from being reused by another dict
@@ -105,9 +108,10 @@ def write_doc(path, doc):
 
 
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    """Only JP holding readable Japanese (kana, kanji or Japanese punctuation) is "untranslated"; codes alone
+    or pure fullwidth digits/letters would be re-queued forever."""
+    plain = TOKEN.sub("", entry.get("jp") or "")
+    return bool(JP_DISPLAY.search(plain)) and not entry.get("en")
 
 
 def group_of(entry):

@@ -1,0 +1,146 @@
+"""build.py: assemble build/angeliclayer_en.gba from the clean ROM + script/pages.tsv.
+
+    python -X utf8 build.py              # full build -> build/angeliclayer_en.gba
+    python -X utf8 build.py --identity   # unpack+repack with no edits -> build/identity.gba (must equal the ROM)
+
+Checks the dump against rom.sha1 first. Units whose English fits the original byte budget stay in place (zero-padded);
+longer ones are appended in free space (0x5FC018+) and every u32 pointer to the old address is rewritten.
+Also writes build/strings.tsv (page id -> final unit address) for text coverage.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import struct
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "tools"))
+import textcodec as tc  # noqa: E402
+import check_rom  # noqa: E402
+
+ROM = ROOT / "rom" / "angeliclayer.gba"
+SCRIPT = ROOT / "script" / "pages.tsv"
+BUILD = ROOT / "build"
+OUT = BUILD / "angeliclayer_en.gba"
+FREE_START = 0x5FC018
+ARCHIVE_START = 0x3B2685  # ns archive: never patch words at/after this offset
+ROM_SIZE = 0x800000
+
+
+def pointer_slots(d: bytes, target: int) -> list[int]:
+    want = struct.pack("<I", 0x08000000 | target)
+    hits, pos = [], 0
+    while True:
+        i = d.find(want, pos)
+        if i < 0:
+            return hits
+        if i % 4 == 0 and i < ARCHIVE_START:
+            hits.append(i)
+        pos = i + 1
+
+
+def load_pages() -> dict[str, list[dict]]:
+    units: dict[str, list[dict]] = {}
+    if not SCRIPT.exists():
+        return units
+    with open(SCRIPT, encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+            units.setdefault(row["unit"], []).append(row)
+    return units
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--identity", action="store_true", help="repack with no edits for the byte-identical test")
+    ap.add_argument("--out", type=Path, help="output ROM path")
+    a = ap.parse_args(argv)
+
+    check_rom.check()
+    orig = ROM.read_bytes()
+    d = bytearray(orig)
+    units_script = load_pages()
+    BUILD.mkdir(exist_ok=True)
+    out_path = a.out or (BUILD / "identity.gba" if a.identity else OUT)
+
+    # discover units from the original ROM
+    sys.path.insert(0, str(ROOT / "tools"))
+    import extract  # noqa: E402
+    scanned = extract.scan_units(orig)
+    by_addr = {f"u{off:06x}": (off, raw, text) for off, raw, text in scanned}
+
+    cursor = FREE_START
+    layout = {}
+    relocations = 0
+    inplace = 0
+    strings = []
+    missing_en = 0
+
+    for uid, (off, raw, text) in sorted(by_addr.items()):
+        orig_pages = [tc.to_script(p) for p in tc.split_pages(text)]
+        rows = units_script.get(uid)
+        if rows is None:
+            rows = [{"id": f"{uid}_{i:02d}", "jp": p, "en": ""} for i, p in enumerate(orig_pages)]
+        if [r["jp"] for r in rows] != orig_pages:
+            sys.exit(f"{uid}: script/pages.tsv JP differs from the ROM (re-run tools/extract.py?): {rows[0]['jp']!r}")
+        translated = any(r.get("en") for r in rows)
+        if a.identity:
+            translated = False
+            rebuilt = b"%p".join(tc.encode_jp(p) for p in orig_pages) + b"\x00"
+        elif translated:
+            parts = []
+            for r in rows:
+                if r.get("en"):
+                    prob = tc.page_problem(r["en"])
+                    if prob:
+                        sys.exit(f"{r['id']}: {prob}")
+                    parts.append(tc.encode_en(r["en"]))
+                else:
+                    missing_en += 1
+                    parts.append(tc.encode_jp(r["jp"]))
+            rebuilt = b"%p".join(parts) + b"\x00"
+        else:
+            rebuilt = raw + b"\x00"
+        cap = len(raw) + 1
+        if len(rebuilt) <= cap:
+            if translated or a.identity:
+                d[off:off + cap] = rebuilt + b"\x00" * (cap - len(rebuilt))
+            final = off
+            if translated:
+                inplace += 1
+        else:
+            final = (cursor + 3) & ~3
+            if final + len(rebuilt) > ROM_SIZE:
+                sys.exit("out of free space in the ROM tail")
+            d[final:final + len(rebuilt)] = rebuilt
+            cursor = final + len(rebuilt)
+            slots = pointer_slots(orig, off)
+            if not slots:
+                sys.exit(f"{uid}: needs relocation but no pointer slots found")
+            for s in slots:
+                struct.pack_into("<I", d, s, 0x08000000 | final)
+            relocations += 1
+        layout[uid] = {"orig": off, "addr": final, "len": len(rebuilt) - 1, "cap": cap, "translated": translated}
+        for i, r in enumerate(rows):
+            strings.append(f"{r['id']}\t{final:06x}")
+
+    if a.identity:
+        if bytes(d) != orig:
+            diff = [i for i in range(len(orig)) if d[i] != orig[i]]
+            sys.exit(f"identity build differs from the original at {len(diff)} bytes, first 0x{diff[0]:x}")
+        out_path.write_bytes(d)
+        print(f"identity ok: {out_path.relative_to(ROOT)} is byte-identical ({hashlib.sha1(d).hexdigest()})")
+        return 0
+
+    out_path.write_bytes(d)
+    (BUILD / "layout.json").write_text(json.dumps(layout, indent=1) + "\n", encoding="utf-8")
+    (BUILD / "strings.tsv").write_text("\n".join(strings) + "\n", encoding="utf-8", newline="\n")
+    print(f"built {out_path.relative_to(ROOT)}: {inplace} in place, {relocations} relocated, {missing_en} pages untranslated")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

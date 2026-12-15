@@ -1,0 +1,99 @@
+"""Pipeline tests: codec roundtrip, extractor roundtrip, coverage, identity build."""
+import csv
+import re
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import extract  # noqa: E402
+import textcodec as tc  # noqa: E402
+
+ROM = ROOT / "rom" / "angeliclayer.gba"
+PAGES = ROOT / "script" / "pages.tsv"
+
+
+class CodecRoundtrip(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.d = ROM.read_bytes()
+        cls.units = extract.scan_units(cls.d)
+
+    def test_units_found(self):
+        self.assertGreater(len(self.units), 1900)
+
+    def test_decode_encode_exact(self):
+        for off, raw, text in self.units:
+            pages = [tc.to_script(p) for p in tc.split_pages(text)]
+            rebuilt = b"%p".join(tc.encode_jp(p) for p in pages)
+            self.assertEqual(rebuilt, raw, f"unit 0x{off:x}")
+            self.assertEqual(tc.to_rom(tc.to_script(text)), text, f"unit 0x{off:x}")
+
+    def test_english_fullwidth(self):
+        en = '[f1]MISAKI: "PHEW, I ARRIVED..."[n]  HELLO! 100 PERCENT?'
+        problem = tc.page_problem(en)
+        self.assertIsNone(problem)
+        raw = tc.encode_en(en)
+        dec = raw.decode("cp932")
+        # tokens stay ASCII %form, plain text is full-width
+        self.assertTrue(dec.startswith("%f1"))
+        self.assertIn("%n", dec)
+        self.assertNotIn("M", re.sub(r"%[!-~]+", "", dec))
+        self.assertIn("ＭＩＳＡＫＩ：", dec)
+        self.assertIn("「ＰＨＥＷ、", dec)
+        self.assertIn("ＡＲＲＩＶＥＤ．．．」", dec)
+
+    def test_unsafe_chars_rejected(self):
+        for bad in ("IT'S", "5$", "50%", "a_b", "x[y"):
+            self.assertIsNotNone(tc.page_problem(bad), bad)
+        self.assertIsNotNone(tc.page_problem('[oops'))
+
+
+class ExtractorRoundtrip(unittest.TestCase):
+    def test_pages_tsv_rebuilds_rom(self):
+        with open(PAGES, encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+        units = {}
+        for r in rows:
+            units.setdefault(r["unit"], []).append(r)
+        d = ROM.read_bytes()
+        scanned = {f"u{off:06x}": (off, raw, text) for off, raw, text in extract.scan_units(d)}
+        self.assertEqual(set(units), set(scanned))
+        for uid, (off, raw, text) in scanned.items():
+            rebuilt = b"%p".join(tc.encode_jp(r["jp"]) for r in units[uid]) + b"\x00"
+            self.assertEqual(rebuilt, raw + b"\x00", f"{uid} at 0x{off:x}")
+
+    def test_coverage_of_pointed_text(self):
+        d = ROM.read_bytes()
+        refs = extract.pointer_targets(d)
+        textlike = []
+        pos = 0
+        while pos < extract.HI:
+            z = d.find(b"\x00", pos, extract.HI)
+            if z < 0:
+                break
+            if pos >= extract.LO and pos in refs and d[pos:z]:
+                try:
+                    t = d[pos:z].decode("cp932")
+                except UnicodeDecodeError:
+                    t = None
+                if t and (extract.JP.search(t) or t.startswith("%")) and not any(ord(c) < 0x20 for c in t):
+                    textlike.append(pos)
+            pos = z + 1
+        scanned = {off for off, _, _ in extract.scan_units(d)}
+        self.assertEqual(len(textlike), len(scanned))
+        self.assertEqual(set(textlike), scanned)
+
+
+class IdentityBuild(unittest.TestCase):
+    def test_identity_is_byte_identical(self):
+        r = subprocess.run([sys.executable, "-X", "utf8", "build.py", "--identity"], cwd=ROOT,
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual((ROOT / "build" / "identity.gba").read_bytes(), ROM.read_bytes())
+
+
+if __name__ == "__main__":
+    unittest.main()

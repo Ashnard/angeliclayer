@@ -15,10 +15,15 @@
 
 ## How Japanese and English map (verified)
 
-- Japanese text uses cp932 2-byte codes; the renderer maps them to these tiles.
-- **Full-width Latin cp932 codes draw the ASCII tiles**: `ＭＩＳＡＫＩ：ＰＨＥＷ！` rendered as `MISAKI: PHEW!`
-  in `work/qa/zen1/text.png`. So English is written in full-width cp932, no font edit required.
-- Single-byte ASCII inside a message is ignored (test A in `text.md`).
+- Japanese text uses cp932 2-byte codes; the renderer maps them to glyph tiles.
+- **Full-width Latin cp932 codes draw the ASCII glyphs**: `ＭＩＳＡＫＩ：ＰＨＥＷ！` rendered as `MISAKI: PHEW!`
+  in `work/qa/zen1/text.png`.
+- Single-byte ASCII inside a message is skipped (test A in `text.md`).
+- **The dialogue font is proportional and about 9 px tall**, drawn from tiles uploaded to BG VRAM at runtime
+  (seen in `work/qa/gt_test_ppu` VRAM around 0x4000+); the static 8x8 bank at 0x7B900 is the bold/menu font.
+  The box's usable text width is ~178 px; 22 full-width cells (the widest Japanese line) is the safe cell budget
+  used for `max=22` until boxes.py measures per-group limits in phase 5.
+- Punctuation coverage and the safe substitute mapping are in `text.md` (Charset conversion).
 
 ## Metrics (verified from screenshots)
 
