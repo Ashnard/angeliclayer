@@ -6,6 +6,20 @@ Unofficial English fan translation of **Angelic Layer: Misaki and the Dream Ange
 
 **Just want to play?** Apply the BPS patch from the release zip to a clean dump of the Japanese game with any BPS patcher (for example RomPatcher.js, flips or beat). This repository holds no game data you can play; you need your own dump of the Japanese game. The patch contains no original ROM data, and no pre-patched ROM is distributed.
 
+## Screenshots
+
+![Title screen](docs/screenshots/01-title.png)
+
+*Title screen*
+
+![Main menu](docs/screenshots/02-main-menu.png)
+
+*Main menu*
+
+![Opening story dialogue](docs/screenshots/03-opening.png)
+
+*Opening story dialogue*
+
 ## Translation status
 
 | Part | Status |
