@@ -34,8 +34,14 @@ Exclude this bank from graphics redraws.
 - The runtime dialogue font is proportional (~9 px tall), average glyph pitch about 7-8 px; the dialogue box usable
   width is ~178 px. 22 full-width Japanese cells (the widest JP line) is the safe budget used for `max=22` until
   `boxes.py` measures per-group limits in phase 5. (Earlier note claiming 29 monospaced 8 px cells was wrong.)
-- No VWF is implemented yet; the proof build uses the native full-width Latin glyphs. If a line will not fit, prefer
-  relocating the block or using extra `%n` lines over abbreviating (decision D4).
+- **VWF (variable width) implemented:** `tools/vwf.py` + `tools/vwf_hook.bin` patch the dialogue renderer call at
+  0x08012EE4 (Thumb BL to 0x08012C80) to a Thumb-1 hook at 0x0820B338, state at EWRAM 0x0203F300. Fullwidth
+  ASCII/Latin/punctuation (cp932 0x8140-0x829A) use ink-tight advances from `tools/vwf.py:build_tables`; kana/kanji
+  stay 8px. New lines clear VRAM text tiles to the background colour (0x03000D41) and draw glyphs with halfword
+  read-modify-write (GBA VRAM byte stores mirror across the halfword). `build.py` applies it to normal,
+  marker and proof builds (not `--identity`). Verified in `work/qa/vwf_proof_run/zoom.png` and full build
+  `work/qa/vwf_fullsmoke/zoom.png` (`MISAKI: Phew...` renders proportionally). Regenerate hook bytes with
+  `python -X utf8 tools/vwf.py --rebuild` (needs keystone in `work/asm`).
 
 ## VRAM layout note
 

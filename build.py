@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import textcodec as tc  # noqa: E402
 import check_rom  # noqa: E402
+import vwf  # noqa: E402
 
 ROM = ROOT / "rom" / "angeliclayer.gba"
 SCRIPT = ROOT / "script" / "pages.tsv"
@@ -171,10 +172,12 @@ def main(argv=None) -> int:
         expected[FREE_START:FREE_START + len(message)] = message
         if d != expected:
             sys.exit("proof differs outside the opening page or its verified relocation")
-        out_path.write_bytes(d)
-        print(f"one-page proof: {out_path} ({hashlib.sha1(d).hexdigest()})")
+        out_path.write_bytes(vwf.apply(bytes(d)))
+        print(f"one-page proof: {out_path} ({hashlib.sha1(out_path.read_bytes()).hexdigest()})")
         return 0
 
+    if not a.identity:
+        d = bytearray(vwf.apply(bytes(d)))
     out_path.write_bytes(d)
     (BUILD / "layout.json").write_text(json.dumps(layout, indent=1) + "\n", encoding="utf-8")
     (BUILD / "strings.tsv").write_text("\n".join(strings) + "\n", encoding="utf-8", newline="\n")
