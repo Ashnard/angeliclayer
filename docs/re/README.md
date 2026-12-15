@@ -19,6 +19,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `graphics.md` | tile-drawn Japanese survey | partial (title confirmed, tour/sweep pending) |
 | `debug.md` | runtime state, text pointer/cursor, warp + string viewer | partial (story_open + strview working) |
 | `save.md` | save file layout, fixture, load route, event/VM state | partial (fixture loads, no checksum; VM flags TBD) |
+| `events.md` | 8-byte map-event record table, story-flag diffs, player coords | verified record layout/coords; map-id name TBD |
 
 ## Quick facts
 

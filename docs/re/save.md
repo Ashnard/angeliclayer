@@ -40,8 +40,9 @@
 
 ## Still to map
 
-- Decode the `0x000-0x43F` VM/event state records (opcode-like 8-byte groups `19 id flag val …`) into named
-  chapter/story flags and current map/coords, so `warp.lua` can poke a chapter and `save.py` can set named fields
-  (chapter, inventory/points, party). ROM templates around `0x39BE04` are the reference layout.
-- Identify the `0x510` config block (button layout?) and the `0x500` hint pointer's gameplay effect.
+- **Decoded** in `events.md`: the `0x000-0x28F` table is map-event records (type, index, state, event_id, flags);
+  the four ROM templates, changed story-event records for the station map, and player/map coords at IWRAM
+  `0x0300191A`/`0x0300191B` (object table `0x03001900`, stride 0x24).
+- **Still to map:** a single explicit map-id byte (only the 4-template index 0..3 is known; station=0); named flags
+  for other maps; `0x510` config block and `0x500` hint pointer gameplay effect; inventory/points fields.
 - Add more game-written fixtures (later chapters, menus) once warps/save edits exist.
