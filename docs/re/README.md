@@ -12,4 +12,17 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `text.md` | encoding, control codes, text ranges, translation encoding | mostly verified |
+| `pointers.md` | pointer format, reference sites, relocation plan, free space | verified for starts |
+| `compression.md` | `ns` resource archive, compressed graphics, uncompressed text | partly guessed |
+| `font.md` | 4bpp glyph bank, ASCII/full-width Latin mapping, VRAM use | verified |
+| `graphics.md` | tile-drawn Japanese survey | partial (title confirmed, tour/sweep pending) |
+
+## Quick facts
+
+- ROM: 8 MiB, game code `AALJ`, SHA-1 `1a93edf81ca484201c97e365777186714694c077`.
+- Text is Shift-JIS (`cp932`) in NUL-terminated blocks, mostly 0x3C3C4-0x7D88C.
+- English renders as **full-width SJIS Latin** (e.g. `ＭＩＳＡＫＩ` = `82 6C 82 68 ...`). Single-byte ASCII in a
+  text block draws nothing (tested), so do not insert raw ASCII.
+- The game font already contains space, `!`-`~`, kana and kanji; no new glyphs are needed for English.
+- 2.1 MB of zero fill at 0x5FC015-0x7FFFFF is free for relocated blocks.

@@ -1,0 +1,33 @@
+# Font
+
+## Glyph bank (verified in the emulator)
+
+- Text uses **8x8, 4bpp linear (GBA `gba4`) tiles**, copied to **OBJ VRAM** (font tiles at VRAM 0x16080-0x17BFF).
+- Source bank in ROM: **0x7B900-0x7D600**, 0x2400 bytes = **288 tiles**.
+- `vramfind.py work/qa/ppu1/ppu_001800.vram.bin rom/angeliclayer.gba --fmt gba4` matches 158 font tiles raw at
+  0x7B9E0-0x7D55F; the rest of the loaded tiles are from adjacent/compressed sources.
+- The bank rendered with the screen palette (`work/qa/font_atlas.png`, `work/qa/font_ascii.png`) shows, in order:
+  blank/arrows, then **space, !, ", #, ... through ~**, then Japanese punctuation, kana, and kanji.
+- **Verified mapping:** ASCII code `c` (0x20-0x7E) is tile `0x7BD80 + (c - 0x20) * 32`. Render of
+  0x7BD80-0x7C07F shows space, !, ", #, $, ..., 8 in exact order.
+- `fld_msg.fnt` (archive entry, 576 decompressed bytes) = 288 x 16-bit; probably a glyph index/width table. Not needed
+  to insert English (**guess**).
+
+## How Japanese and English map (verified)
+
+- Japanese text uses cp932 2-byte codes; the renderer maps them to these tiles.
+- **Full-width Latin cp932 codes draw the ASCII tiles**: `ＭＩＳＡＫＩ：ＰＨＥＷ！` rendered as `MISAKI: PHEW!`
+  in `work/qa/zen1/text.png`. So English is written in full-width cp932, no font edit required.
+- Single-byte ASCII inside a message is ignored (test A in `text.md`).
+
+## Metrics (verified from screenshots)
+
+- Cells are **8 px** wide and monospaced for Latin in the dialogue box; kana/kanji also 8 px.
+- Dialogue box usable width: about **29 cells** (240 px wide, 8 px per cell) with 2-3 visible lines.
+- No VWF needed for a first pass. If a line will not fit, prefer relocating the block or using the second/third line
+  (`%n`) over abbreviating (decision D4).
+
+## VRAM layout note
+
+- Font tiles sit above 0x16000 (OBJ VRAM). A tile-allocating English redraw must reuse or free these slots; do not
+  assume free VRAM.
