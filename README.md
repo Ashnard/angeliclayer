@@ -2,7 +2,7 @@
 
 Unofficial English fan translation of **Angelic Layer: Misaki and the Dream Angels** (Game Boy Advance, Epoch, 2001): the source text and tools that build the patch.
 
-**First beta build:** v0.9-beta (2026-12-15). This is a work-in-progress beta: all dialogue, tutorials, system text, move/item text and the main title/menu graphics are English, while some remaining tile-drawn graphics are still Japanese. See the status table and known issues below.
+**First beta build:** v0.9-beta (2026-12-15). This is a work-in-progress beta: all dialogue, tutorials, system text, move/item text, the main title/menu graphics, the field pause menu and the Angel/equipment/name-entry menus are English, while some remaining tile-drawn graphics (boot logo, opening narration, battle banners and credits) are still Japanese. See the status table and known issues below.
 
 **Just want to play?** Apply the BPS patch from the release zip to a clean dump of the Japanese game with any BPS patcher (for example RomPatcher.js, flips or beat). This repository holds no game data you can play; you need your own dump of the Japanese game. The patch contains no original ROM data, and no pre-patched ROM is distributed.
 
@@ -27,15 +27,16 @@ Unofficial English fan translation of **Angelic Layer: Misaki and the Dream Ange
 | Dialogue / story | Translated (all 3,248 Japanese-bearing script pages; per-batch review fixes applied; minor polish and full story pass pending) |
 | Tutorials | Translated (opening lesson, battle tutorial, Wizard's advanced tutorial and staff hints) |
 | Menus, items, skills, system messages | Translated in the script text (menus, items, moves, modules, points, save/config prompts, battle messages) |
+| Field pause menu and submenus | Translated graphics: `Angel`, `Save`, `Setup`, `Hints`; Angel command/status/parameter/module/design/switch screens; equipment screens; shared `Is this OK?` yes/no confirm dialog |
 | Title screen, logos, graphics with text | Partially translated: title logo, subtitle, copyright footer and main menu done; remaining tile-drawn graphics still Japanese |
-| Name entry | Prompts translated; kana keyboard graphics still Japanese |
+| Name entry | Prompts, mode labels (`KATAKANA`/`HIRAGANA`), `OK` and confirm dialog translated; kana keyboard keys remain as input characters (Latin keys are also available) |
 | Credits roll | Credits graphics still Japanese |
 
-**Graphics still Japanese (pending redraw):** boot logo; opening narration; field pause labels; Angel management, equipment and name-entry screens; battle/tutorial command banners, win/loss banners and round banners; staff credits and closing logos. The full survey is in `docs/re/graphics.md`.
+**Graphics still Japanese (pending redraw):** boot logo; opening narration; battle/tutorial command banners, win/loss banners and round banners; staff credits and closing logos. The kana keys on the name-entry keyboard are input characters rather than labels (see decision D9). The full survey is in `docs/re/graphics.md`.
 
 ## Known issues
 
-- Remaining tile-drawn graphics listed above are still Japanese; they are tracked in `docs/re/graphics.md`.
+- Remaining tile-drawn graphics listed above are still Japanese; they are tracked in `docs/re/graphics.md`. The name-entry kana keyboard keys remain kana input characters (Latin keys are available for English names).
 - Deferred Minor review notes have not yet been consolidated into a polish pass, and the full chapter story pass and visual-QA tour have not run yet.
 - Report bugs with an issue: untranslated text, typos, overflow, crashes. Attaching a savestate helps most.
 
@@ -67,7 +68,7 @@ python -X utf8 build.py          # -> build/angeliclayer_en.gba
 python -X utf8 tools/check.py    # tests + text lint
 ```
 
-The build produces `build/angeliclayer_en.gba` (8,388,608 bytes, CRC32 668A39AB, SHA-1 8e550de41c73ac6cb38f0bc71af4fcdc5ceb3e02) for the current beta.
+The build produces `build/angeliclayer_en.gba` (8,388,608 bytes, CRC32 2B05CD0D, SHA-1 3dca92ed5343d585164604fee3beb8a406076c4a) for the current beta.
 
 ## Emulator testing
 
