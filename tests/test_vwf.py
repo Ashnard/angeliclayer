@@ -31,8 +31,26 @@ class VWF(unittest.TestCase):
         self.assertNotEqual(out[vwf.CALL_SITE:vwf.CALL_SITE + 4], self.rom[vwf.CALL_SITE:vwf.CALL_SITE + 4])
         ho = vwf.HOOK_ADDR - 0x08000000
         self.assertTrue(any(out[ho:ho + 0x100]))
-        # hook bytes are the checked-in assembled artifact
-        self.assertEqual(out[ho:ho + len(vwf.HOOK_BIN.read_bytes())], vwf.HOOK_BIN.read_bytes())
+        # hook bytes are the checked-in assembled artifact and fit the code cave
+        code = vwf.HOOK_BIN.read_bytes()
+        self.assertLessEqual(len(code), vwf.MINX_ADDR - vwf.HOOK_ADDR)
+        self.assertEqual(out[ho:ho + len(code)], code)
+
+    def test_glyph_ink_rows_fit_three_line_box_interior(self):
+        # Hook shifts glyphs up 1 px and clears only interior rows 114..157; every glyph's ink must
+        # source-fit rows 3..14 (dest 2..13) so 3 lines land at 114..125, 130..141, 146..157.
+        lo, hi = 16, -1
+        for idx in range(512):
+            group, col = divmod(idx, 32)
+            p = vwf.FONT_BANK + group * 0x800 + col * 0x20
+            top, bot = self.rom[p:p + 32], self.rom[p + 0x400:p + 0x420]
+            for y in range(16):
+                t = top if y < 8 else bot
+                yy = y & 7
+                if any((t[yy * 4 + x // 2] >> (4 * (x & 1))) & 0xF for x in range(8)):
+                    lo, hi = min(lo, y), max(hi, y)
+        self.assertGreaterEqual(lo, 3)
+        self.assertLessEqual(hi, 14)
 
 
 if __name__ == "__main__":

@@ -37,11 +37,14 @@ Exclude this bank from graphics redraws.
 - **VWF (variable width) implemented:** `tools/vwf.py` + `tools/vwf_hook.bin` patch the dialogue renderer call at
   0x08012EE4 (Thumb BL to 0x08012C80) to a Thumb-1 hook at 0x0820B338, state at EWRAM 0x0203F300. Fullwidth
   ASCII/Latin/punctuation (cp932 0x8140-0x829A) use ink-tight advances from `tools/vwf.py:build_tables`; kana/kanji
-  stay 8px. New lines clear VRAM text tiles to the background colour (0x03000D41) and draw glyphs with halfword
-  read-modify-write (GBA VRAM byte stores mirror across the halfword). `build.py` applies it to normal,
-  marker and proof builds (not `--identity`). Verified in `work/qa/vwf_proof_run/zoom.png` and full build
-  `work/qa/vwf_fullsmoke/zoom.png` (`MISAKI: Phew...` renders proportionally). Regenerate hook bytes with
-  `python -X utf8 tools/vwf.py --rebuild` (needs keystone in `work/asm`).
+  stay 8px. New lines clear **only the box interior pixel rows y=114..157** (cols 1..22) to the background colour
+  (0x03000D41), preserving the border rows y=112..113 and 158..159, and draw glyphs shifted 1px up with halfword
+  read-modify-write (GBA VRAM byte stores mirror across the halfword). All glyph ink occupies source rows 3..14, so
+  shifted rows fit three lines at y=114..125, 130..141, 146..157 inside the 44px interior without touching either
+  border. `build.py` applies it to normal, marker and proof builds (not `--identity`). Verified in
+  `work/qa/vwf_proof_run/zoom.png`, full build `work/qa/vwf_fullsmoke/zoom.png` and border fix
+  `work/qa/final_border_check/zoom.png`. Regenerate hook bytes with `python -X utf8 tools/vwf.py --rebuild`
+  (needs keystone in `work/asm`).
 
 ## VRAM layout note
 

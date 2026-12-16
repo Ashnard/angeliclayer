@@ -5,10 +5,13 @@ Hook entry: 0x0820B338 (zero code cave, first 0xD00 bytes; no pointers target it
 Hook state: 0x0203F300 u16 pen_x, 0x0203F302 u16 last_y (unused EWRAM gap 0x0203F200-0x0203FDFF).
 
 For each glyph call (xcell, ycell, code):
-- new line when ycell changes or xcell == 1: zero the row's VRAM text tiles (cols 1..30, 2 tile rows), pen_x = xcell*8
+- new line when ycell changes or xcell == 1: clear only the box interior pixel rows (global y 114..157, cols 1..22)
+  to the background colour; the border rows y 112..113 and 158..159 stay untouched. pen_x = xcell*8.
 - locate the glyph with the game's own lookup 0x08012D50
-- draw the 8x16 glyph shifted to pen_x using a per-glyph (minx, maxx, advance) table generated from the original font bank:
-  fullwidth ASCII/punctuation (cp932 0x8140..0x829A) use ink-tight proportional advances; kana/kanji stay fixed 8px
+- draw the 8x16 glyph shifted to pen_x and 1 px up, using a per-glyph (minx, maxx, advance) table generated
+  from the original font bank: fullwidth ASCII/punctuation (cp932 0x8140..0x829A) use ink-tight proportional
+  advances; kana/kanji stay fixed 8px. Ink rows (3..14 in the glyph cell) become 114..125, 130..141, 146..157
+  on a 3-line page, fitting inside the box interior without touching either border.
 - advance pen_x by the table's advance
 Other callers of 0x08012C80 (menus etc.) are untouched.
 """
@@ -71,7 +74,7 @@ def make_asm() -> str:
 .thumb
 hook:
   push {{r4-r7,lr}}
-  sub sp, #64
+  sub sp, #80
   str r0, [sp, #0]       @ xcell
   str r1, [sp, #4]       @ ycell
   str r2, [sp, #8]       @ code
@@ -85,7 +88,7 @@ hook:
   beq new_line
   b cont_line
 new_line:
-  @ clear map rows y and y+1, cols 1..30 to the background colour (03000D41)
+  @ clear interior rows only (global y 114..157), preserving box border pixels
   ldr r4, =0x03000D41
   ldrb r4, [r4]
   lsls r5, r4, #4
@@ -94,14 +97,17 @@ new_line:
   orrs r4, r5
   lsls r5, r4, #16
   orrs r4, r5
-  str r4, [sp, #60]      @ fill word bg|bg<<4 repeated
+  str r4, [sp, #60]
   ldr r0, =0x{MAP_BASE:08x}
   ldr r1, =0x{VRAM_PTR:08x}
   ldr r1, [r1]           @ vram base
+  str r0, [sp, #64]      @ map base
+  str r1, [sp, #68]      @ vram base
   ldr r2, [sp, #4]       @ ycell
-  movs r7, #2            @ two rows
+  movs r7, #2
 clr_row:
   lsls r3, r2, #6
+  ldr r0, [sp, #64]
   adds r3, r0, r3
   adds r3, #2            @ col 1 entry
   movs r6, #22
@@ -110,16 +116,26 @@ clr_col:
   ldr r4, =0x3ff
   ands r5, r4
   lsls r5, r5, #5
-  adds r5, r1, r5
+  ldr r4, [sp, #68]
+  adds r5, r4, r5
   ldr r4, [sp, #60]
-  str r4, [r5, #0]
-  str r4, [r5, #4]
-  str r4, [r5, #8]
-  str r4, [r5, #12]
-  str r4, [r5, #16]
-  str r4, [r5, #20]
-  str r4, [r5, #24]
-  str r4, [r5, #28]
+  lsls r0, r2, #3        @ global y0 of this map row
+  movs r1, #0            @ pixel row within tile
+  str r3, [sp, #72]
+clr_rr:
+  adds r3, r0, r1
+  cmp r3, #114
+  blt clr_skip
+  cmp r3, #157
+  bgt clr_skip
+  lsls r3, r1, #2
+  adds r3, r5, r3
+  str r4, [r3]
+clr_skip:
+  adds r1, #1
+  cmp r1, #8
+  blt clr_rr
+  ldr r3, [sp, #72]
   adds r3, #2
   subs r6, #1
   bne clr_col
@@ -201,6 +217,10 @@ cont_line:
   str r0, [sp, #56]       @ ink colour offset
 row_loop:
   ldr r4, [sp, #52]
+  cmp r4, #0
+  beq row_inc
+  subs r0, r4, #1
+  str r0, [sp, #76]       @ dest row = source row - 1 (shift glyph up 1 px)
   ldr r5, [sp, #20]       @ col=minx
 col_loop:
   @ source row pointer
@@ -238,8 +258,9 @@ src_row:
   subs r0, r0, r1         @ dpx
   cmp r0, #240
   bhs skip_pixel
-  @ choose tile ptr: row >=8 -> bot else top; dest col == c0 -> 0 else 1
-  cmp r4, #8
+  @ choose tile ptr: dest row >=8 -> bot else top; dest col == c0 -> 0 else 1
+  ldr r6, [sp, #76]
+  cmp r6, #8
   blt use_top
   ldr r1, [sp, #44]       @ bot0
   ldr r2, [sp, #48]       @ bot1
@@ -254,8 +275,8 @@ picked_row:
   beq use_c0
   mov r1, r2
 use_c0:
-  @ halfword address = tile + (row&7)*4 + ((dpx&7)>=4 ? 2 : 0)
-  mov r6, r4
+  @ halfword address = tile + (destrow&7)*4 + ((dpx&7)>=4 ? 2 : 0)
+  ldr r6, [sp, #76]
   movs r2, #7
   ands r6, r2
   lsls r6, r6, #2
@@ -285,6 +306,7 @@ skip_pixel:
   cmp r5, r0
   ble col_loop
   ldr r4, [sp, #52]
+row_inc:
   adds r4, #1
   str r4, [sp, #52]
   cmp r4, #16
@@ -295,7 +317,7 @@ skip_pixel:
   adds r0, r0, r1
   ldr r3, =0x{STATE:08x}
   strh r0, [r3]
-  add sp, #64
+  add sp, #80
   pop {{r4-r7,pc}}
 """
 
