@@ -20,12 +20,13 @@ unless qualified. G1/G2/G3/G6 are redrawn in English by `tools/gfx_title.py` (st
 build.py patches `al_title.acg`, `al_title.asc`, `al_cc.asc`, `title_sp.fnt`, `title_sp.bin` with archive
 compaction). G7/G9/G10 and the mode/confirm labels of G11 are redrawn by `tools/gfx_pause.py` with the small pixel
 fonts in `tools/pixelfont.py`; changed map cells reuse only old label slots or free slots, and dynamic text cells keep
-their original entries. The other rows remain pending. Shared maps and duplicate tile copies need runtime checks
+their original entries. G12/G13/G14 are redrawn by `tools/gfx_battle.py` (texts in `script/battle_gfx.tsv`; the game picks
+one from the table at `0x0803F37C`, see `battle.md`). The other rows remain pending. Shared maps and duplicate tile copies need runtime checks
 before edits.
 
 | ID | Screen and element | Archive source / gallery key |
 |---|---|---|
-| G1 | Main 機動天使エンジェリックレイヤー logo — **done**: red `ANGELIC LAYER`, white `MOBILE ANGEL` line under it, crown band cleaned | al_title.acg and affine al_title.asc |
+| G1 | Main 機動天使エンジェリックレイヤー logo — **done**: red serif `ANGELIC LAYER` with sweeps under the wings, black `MOBILE ANGEL` on the crown (`tools/logo.py`, D10) | al_title.acg and affine al_title.asc |
 | G2 | みさきと夢の天使達 — **done**: `MISAKI AND THE DREAM ANGELS` | title_sp.fnt frame 72, palette bank 0 |
 | G3 | Title production committee and TV Tokyo copyright — **done**: `©CLAMP/Angelic Production Committee, TV Tokyo` + `©2001 EPOCH CO., LTD.` | al_cc.asc uses al_title.acg; palette loaded from al_op01.acl (identical unused al_title.acl copy) |
 | G4 | 株式会社エポック社 boot logo | epoch.acg + epoch.asc, 4bpp |
@@ -36,9 +37,9 @@ before edits.
 | G9 | Angel commands, design, switching, stats, modules and parameters — **done**: command menus, status, parameters, design, switching and module screens redrawn (compact `HAND`/`FOOT`/`DEF`/`ACC`/`EVA`/`POT`/`ATK`/`ATTR` labels for the tight stat/parameter cells); yes/no confirm box in al_kansp.acg + al_kansp.fnt is `Is this OK?` | al_kanri.acg with al_kanri, al_kanr2/3, al_type, al_chan, al_state, al_para, al_moju/2; al_kansp.acg + al_kansp.fnt |
 | G10 | Equipment prompts and stats — **done**: `Equip Items and Armor`, `What will you equip?`, `Which Armor?`, `Which Item?`, `Armor`/`Item`, compact stat labels | al_soubi.acg with al_soubi, al_bougu, al_item |
 | G11 | Kana keyboards, mode and confirm labels — **done** for labels: mode labels are compact `KATAKANA`/`HIRAGANA` with `OK`, and the confirm box in al_namsp.acg + al_namsp.fnt is `Is this OK?`. Kana keyboard keys stay kana input characters (D9); coordinate layout changes with input code | al_name.acg with al_name and al_name2; al_namsp.acg + al_namsp.fnt |
-| G12 | Fight, offense, rhythm combination and defense banners | btl_sp1–4.fnt |
-| G13 | Hikaru, player 1 and player 2 win/loss banners | btl_sp5–9 and btl_spa.fnt |
-| G14 | Game over and rounds 1–3 | btl_spb–e.fnt. f/g English, h blank |
+| G12 | Fight, offense, rhythm combination and defense banners — **done**: `ANGELIC FIGHT!!`, `OFFENSIVE TURN START!`, `RHYTHM COMBINATION!`, `DEFENSIVE TURN START!` | btl_sp1–4.fnt/.bin |
+| G13 | Hikaru, player 1 and player 2 win/loss banners — **done**: `HIKARU  WIN !!`, `PLAYER 1  LOSE…` and so on | btl_sp5–9 and btl_spa.fnt/.bin |
+| G14 | Game over and rounds 1–3 — **done**: `GAME OVER`, `ROUND 1`–`ROUND 3` | btl_spb–e.fnt/.bin. f/g English, h blank |
 | G15 | Cast, staff, special thanks, companies and copyright | al_stf01–13.acg and matching .asc, shared al_stf.acl. al_end already reads END |
 | G16 | Logo over Misaki | evtbg_33.acg, 8bpp |
 | G17 | Logo, subtitle, release date and publisher | show.acg, 8bpp, possibly unused |

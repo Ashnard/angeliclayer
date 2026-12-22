@@ -1,7 +1,8 @@
 """Redraw the English title screen graphics (title logo, footer, subtitle and menu sprites).
 
-Sources are the clean archive blocks in rom/angeliclayer.gba plus fonts/Jersey15-Regular.ttf and
-fonts/Jersey10-Regular.ttf (SIL OFL 1.1, licences in fonts/).  Strings live in script/title_gfx.tsv.
+Sources are the clean archive blocks in rom/angeliclayer.gba, the logo letters in tools/logo.py, and
+fonts/Jersey15-Regular.ttf and fonts/Jersey10-Regular.ttf (SIL OFL 1.1, licences in fonts/) for the rest.
+Strings live in script/title_gfx.tsv.
 
     python -X utf8 tools/gfx_title.py             # print sizes and write previews to work/gfx/title
 
@@ -19,6 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import logo  # noqa: E402
 import nsarchive  # noqa: E402
 
 ROM = ROOT / "rom" / "angeliclayer.gba"
@@ -28,14 +30,7 @@ FONT_15 = FONT_DIR / "Jersey15-Regular.ttf"
 FONT_10 = FONT_DIR / "Jersey10-Regular.ttf"
 PREVIEW = ROOT / "work" / "gfx" / "title"
 
-# Palette roles in al_op01.acl (loaded at title; identical to unused al_title.acl copy).
-P_LOGO_WHITE_OUT = 255
-P_LOGO_DARK_OUT = 253
-P_LOGO_RED = 247
-P_LOGO_RED_MID = 248
-P_LOGO_RED_HI = 249
-P_LOGO_CLEAR = 0
-
+# Palette roles in al_op01.acl (loaded at title; identical to unused al_title.acl copy). Logo colours: logo.py.
 P_FOOT_OUT = 233      # white halo
 P_FOOT_FILL = 239     # dark grey (ramp 233..239 is white -> dark)
 
@@ -396,112 +391,6 @@ def clear_text_pixels(img: list[list[int]]) -> None:
             img[y][x] = 0
 
 
-def clear_crown_band(img: list[list[int]]) -> None:
-    """Remove the four black kanji inside the crown band and repaint the gold band cleanly.
-
-    Row 23 above the text and row 33 below it hold the untouched top/bottom gold gradient;
-    blend them vertically across rows 24..32 inside each row's gold interior span.
-    """
-    def ord_at(y: int, x: int) -> int | None:
-        for dx in range(0, 8):
-            for nx in (x - dx, x + dx):
-                if 0 <= nx < 240 and 241 <= img[y][nx] <= 246:
-                    return img[y][nx] - 240
-        return None
-
-    top_ord = {x: ord_at(23, x) for x in range(88, 156)}
-    bot_ord = {x: ord_at(33, x) for x in range(88, 156)}
-    for y in range(24, 33):
-        gold_x = [x for x in range(88, 154) if img[y][x] in (241, 242, 243, 244, 245, 246)]
-        if not gold_x:
-            continue
-        lo, hi = min(gold_x), max(gold_x)
-        t = (y - 23) / 10.0
-        for x in range(lo, hi + 1):
-            v = img[y][x]
-            if v not in (241, 242, 243, 244, 245, 246, 252, 253, 254, 0):
-                continue
-            a = top_ord.get(x)
-            b = bot_ord.get(x)
-            if a is None and b is None:
-                val = 3
-            elif a is None:
-                val = b
-            elif b is None:
-                val = a
-            else:
-                val = a + (b - a) * t
-            img[y][x] = 240 + max(1, min(6, int(round(val))))
-
-
-def blit_logo_text(img: list[list[int]], text: str, font_size: int, style: str, center_x: int, top_y: int) -> None:
-    g = text_mask(text, FONT_15, font_size)
-    gh, gw = len(g), len(g[0])
-    fill = [[False] * gw for _ in range(gh)]
-    for y in range(gh):
-        for x in range(gw):
-            fill[y][x] = g[y][x]
-    # work on padded mask for dilation
-    if style == "red":
-        # outer white line, inner dark-grey line, pink highlight on top/left, red body
-        pad = 2
-        w, h = gw + 2 * pad, gh + 2 * pad
-        fpad = [[False] * w for _ in range(h)]
-        for y in range(gh):
-            for x in range(gw):
-                fpad[y + pad][x + pad] = fill[y][x]
-        d1 = dilate(fpad, 1)
-        d2 = dilate(d1, 1)
-        x0 = center_x - w // 2
-        y0 = top_y
-        for y in range(h):
-            for x in range(w):
-                col = 0
-                if fpad[y][x]:
-                    above = y > 0 and fpad[y - 1][x]
-                    left = x > 0 and fpad[y][x - 1]
-                    if not above or not left:
-                        col = P_LOGO_RED_HI
-                    else:
-                        # subtle lower-right darker red edge
-                        below = y + 1 < h and fpad[y + 1][x]
-                        right = x + 1 < w and fpad[y][x + 1]
-                        col = P_LOGO_RED_MID if (not below or not right) else P_LOGO_RED
-                elif d1[y][x]:
-                    col = P_LOGO_DARK_OUT
-                elif d2[y][x]:
-                    col = P_LOGO_WHITE_OUT
-                if col:
-                    px, py = x0 + x, y0 + y
-                    if 0 <= px < 240 and 0 <= py < 72:
-                        img[py][px] = col
-    elif style == "small":
-        pad = 1
-        w, h = gw + 2 * pad, gh + 2 * pad
-        fpad = [[False] * w for _ in range(h)]
-        for y in range(gh):
-            for x in range(gw):
-                fpad[y + pad][x + pad] = fill[y][x]
-        d1 = dilate(fpad, 1)
-        x0 = center_x - w // 2
-        y0 = top_y
-        for y in range(h):
-            for x in range(w):
-                col = 0
-                if fpad[y][x]:
-                    below = y + 1 < h and fpad[y + 1][x]
-                    right = x + 1 < w and fpad[y][x + 1]
-                    col = 253 if (not below or not right) else 255
-                elif d1[y][x]:
-                    col = 254
-                if col:
-                    px, py = x0 + x, y0 + y
-                    if 0 <= px < 240 and 0 <= py < 72:
-                        img[py][px] = col
-    else:
-        raise ValueError(style)
-
-
 def footer_line_bitmap(text: str, size: int = 12) -> tuple[list[list[int]], int, int]:
     """Returns indexed rows (0 transparent, 233 halo, 239 dark ink)."""
     g = text_mask(text, FONT_10, size)
@@ -528,9 +417,8 @@ def build_logo_and_footer(rom: bytes, strings: dict[str, str]) -> tuple[dict[str
     orig_cc = get_block(rom, "al_cc.asc")
     img = decode_logo(orig_acg, orig_asc)
     clear_text_pixels(img)
-    clear_crown_band(img)
-    blit_logo_text(img, strings["title_main"], 25, "red", 120, 37)
-    blit_logo_text(img, strings["title_sub"], 18, "small", 120, 59)
+    logo.draw_crown(img, strings["title_sub"])
+    logo.draw_title(img, strings["title_main"], 119, 38)
 
     # Footer bitmap in rows 16..19 (y=128..159) so lines at y=138 and y=149 fit
     footer = [[0] * 240 for _ in range(240)]  # only 20 rows visible; allocate 20 rows

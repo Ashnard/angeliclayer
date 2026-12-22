@@ -3,6 +3,7 @@
     python -X utf8 build.py              # full build -> build/angeliclayer_en.gba
     python -X utf8 build.py --identity   # unpack+repack with no edits -> build/identity.gba (must equal the ROM)
     python -X utf8 build.py --proof      # one English page -> build/proof.gba
+    python -X utf8 build.py --qol        # full build, plus build/angeliclayer_en_qol.gba with tools/qol.py applied
 
 Checks the dump against rom.sha1 first. Units whose English fits the original byte budget stay in place (zero-padded);
 longer ones are appended in free space (0x5FC018+) and every u32 pointer to the old address is rewritten.
@@ -26,6 +27,7 @@ import check_rom  # noqa: E402
 import nsarchive  # noqa: E402
 import vwf  # noqa: E402
 import menutext  # noqa: E402
+import qol  # noqa: E402
 
 KEEP_JP = ROOT / "script" / "keep_jp.txt"  # rows that must stay as in the ROM (lookup tables)
 ROM = ROOT / "rom" / "angeliclayer.gba"
@@ -66,6 +68,8 @@ def main(argv=None) -> int:
     mode.add_argument("--identity", action="store_true", help="repack with no edits for the byte-identical test")
     mode.add_argument("--markers", action="store_true", help="marker build: every Japanese page becomes 'ID <unit> <page>'")
     mode.add_argument("--proof", action="store_true", help="only Misaki's first page in English")
+    mode.add_argument("--qol", action="store_true",
+                      help="also write <output>_qol.gba: faster battle menus and fades, smooth walking, hold B to run")
     ap.add_argument("--out", type=Path, help="output ROM path")
     a = ap.parse_args(argv)
 
@@ -190,10 +194,12 @@ def main(argv=None) -> int:
     if not a.identity:
         d = bytearray(menutext.apply(vwf.apply(bytes(d))))
     if not (a.identity or a.proof or a.markers):
-        import gfx_title  # noqa: E402
+        import gfx_battle  # noqa: E402
         import gfx_pause  # noqa: E402
+        import gfx_title  # noqa: E402
         mods = gfx_title.replacements(orig)
         mods.update(gfx_pause.replacements(orig))
+        mods.update(gfx_battle.replacements(orig))
         d, gfx_stats = nsarchive.replace_entries(bytes(d), mods)
         d = bytearray(d)
         pack = ", ".join(f"{k}:{v[0]}/{v[1]}" for k, v in sorted(gfx_stats.items()))
@@ -202,6 +208,10 @@ def main(argv=None) -> int:
     (BUILD / "layout.json").write_text(json.dumps(layout, indent=1) + "\n", encoding="utf-8")
     (BUILD / "strings.tsv").write_text("\n".join(strings) + "\n", encoding="utf-8", newline="\n")
     print(f"built {out_path.relative_to(ROOT)}: {inplace} in place, {relocations} relocated, {missing_en} pages untranslated")
+    if a.qol:
+        qol_path = out_path.with_name(out_path.stem + "_qol.gba")
+        qol_path.write_bytes(qol.apply(bytes(d)))
+        print(f"built {qol_path}: the same ROM with the optional speed changes")
     return 0
 
 
