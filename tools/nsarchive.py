@@ -89,11 +89,12 @@ def decompress(data: bytes, decomp_size: int) -> bytes:
 
 def compress(data: bytes) -> bytes:
     """LZSS encoder for this codec: optimal parse (DP over bit cost), roundtrip-verified."""
+    data = bytes(data)
     n = len(data)
-    from collections import defaultdict
-    pos_by_key = defaultdict(list)
-    for k in range(n - 2):
-        pos_by_key[data[k:k + 3]].append(k)
+
+    def last_match(i: int, length: int, window: int) -> int:
+        """Nearest earlier start of data[i:i + length] within the window (it may run into i), or -1."""
+        return data.rfind(data[i:i + length], max(0, i - window), i + length - 1)
 
     INF = 10 ** 18
     cost = [INF] * (n + 1)
@@ -103,37 +104,22 @@ def compress(data: bytes) -> bytes:
         # literal
         best = 9 + cost[i + 1]  # 8 payload bits + 1 control bit
         ch = ("lit", 1, 0)
-        if i + 1 < n and data[i:i + 3] in pos_by_key:
-            cands = [p for p in pos_by_key[data[i:i + 3]] if p < i and p >= i - 4096]
-            # dedupe and prefer nearest distances up to 256; cap candidates per i
-            if len(cands) > 96:
-                cands = cands[-96:]
-            seen = set()
-            for j in cands:
-                dist = i - j
-                if dist in seen:
-                    continue
-                seen.add(dist)
-                l = 0
-                while l < 18 and i + l < n and data[j + l] == data[i + l]:
-                    l += 1
-                for L in range(3, l + 1):
-                    c = 18 + cost[i + L]  # 16 payload + 2 control
-                    if c < best:
-                        best, ch = c, ("long", L, dist)
+        # long matches (length 3..18, distance 1..4096)
+        for L in range(3, min(18, n - i) + 1):
+            j = last_match(i, L, 4096)
+            if j < 0:
+                break
+            c = 18 + cost[i + L]  # 16 payload + 2 control
+            if c < best:
+                best, ch = c, ("long", L, i - j)
         # short matches (length 2..5, distance 1..256)
-        for L in range(5, 1, -1):
-            if i + L > n:
-                continue
-            found = None
-            for j in range(i - 1, max(-1, i - 256) - 1, -1):
-                if data[j:j + L] == data[i:i + L]:
-                    found = i - j
-                    break
-            if found:
-                c = 12 + cost[i + L]  # 8 payload + 4 control
-                if c < best:
-                    best, ch = c, ("short", L, found)
+        for L in range(2, min(5, n - i) + 1):
+            j = last_match(i, L, 256)
+            if j < 0:
+                break
+            c = 12 + cost[i + L]  # 8 payload + 4 control
+            if c < best:
+                best, ch = c, ("short", L, i - j)
         cost[i] = best
         choice[i] = ch
 

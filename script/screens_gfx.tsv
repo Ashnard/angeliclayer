@@ -1,0 +1,92 @@
+screen	x	y	text	notes
+opfont1	c	81	It was an egg with a dream inside.	それは「夢」の入った卵でした。
+opfont2	c	73	Its name was	その名は
+opfont2	c	89	"Angel Egg".	「エンジェルエッグ」
+opfont3	c	73	With wisdom, love and courage,	その卵をそれぞれの知恵と愛と勇気で
+opfont3	c	89	people raise it into an "angel".	「天使」に育てていく
+opfont4	c	81	And that is...	それが・・・ (the title follows)
+errar	c	84	Link error!	つうしんエラー！
+errar	c	98	Returning to title	タイトルがめんに もどります
+al_stf01	32	6	Cast	キャスト
+al_stf01	32	30	Misaki Suzuhara	鈴原 みさき
+al_stf01	139	30	Atsuko Enomoto	榎本 温子
+al_stf01	32	44	Shuko Suzuhara	鈴原 萩子
+al_stf01	139	44	Kikuko Inoue	井上 喜久子
+al_stf01	32	68	Icchan	いっちゃん
+al_stf01	139	68	Masaya Onosaka	小野坂 昌也
+al_stf01	32	92	Hatoko Kobayashi	小林 鳩子
+al_stf01	139	92	Yuri Shiratori	白鳥 由里
+al_stf01	32	106	Ojiro Mihara	三原 王二郎
+al_stf01	139	106	Soichiro Hoshi	保志 総一朗
+al_stf02	32	30	Sai Jonouchi	城乃内 最
+al_stf02	139	30	Houko Kuwashima	桑島 法子
+al_stf02	32	45	Kaede Saito	斉藤 楓
+al_stf02	139	45	Ayako Kawasumi	川澄 綾子
+al_stf02	32	60	Ringo Seto	瀬戸 林子
+al_stf02	139	60	Kana Ueda	植田 佳奈
+al_stf02	32	75	Madoka Fujisaki	藤崎 円香
+al_stf02	139	75	Tomoko Kawakami	川上 とも子
+al_stf02	32	99	Shuji Inada	稲田 修二
+al_stf02	32	114	Host	司会者
+al_stf02	139	107	Yoshiyuki Kouno	幸野 善之 (both roles)
+al_stf03	32	30	Yuki Kasai	笠井 ゆうき
+al_stf03	139	30	Mami Kosuge	小菅 真美
+al_stf03	32	45	Kyoko Wakatsuki	若月 京子
+al_stf03	139	45	Chieko Atarashi	新 千恵子
+al_stf03	32	60	Yuko Hikawa	氷川 優子
+al_stf03	139	60	Sayaka Ohara	大原 さやか
+al_stf03	32	75	Tomoko Yamada	山田 知子
+al_stf03	139	75	Mayumi Asano	浅野 まゆみ
+al_stf03	32	90	Maria Shibata	柴田 まりあ
+al_stf03	139	90	Kazusa Murai	村井 かずさ
+al_stf03	32	105	Chitose Tanaka	田中 千歳
+al_stf03	139	105	Tomoko Miura	三浦 智子
+al_stf04	80	14	Producers	プロデューサー
+al_stf04	120	29	Hiroshi Kasagawa	笠川 弘史 (reading of the name not confirmed)
+al_stf04	120	44	Matsuhiro Ohno	大野 松弘 (reading not confirmed)
+al_stf04	80	68	Director	ディレクター
+al_stf04	120	83	Toshiyuki Nagahara	長原 俊之
+al_stf05	80	7	Chief Designer	チーフデザイナー
+al_stf05	120	22	Naomi Sanada	真田 直美
+al_stf05	80	36	Designers	デザイナー
+al_stf05	120	49	Akiko Tsutsumi	堤 昭子
+al_stf05	120	64	Emi Arai	荒井 恵美 (Emi or Megumi, not confirmed)
+al_stf05	120	79	Junichi Oya	大宅 淳一 (reading not confirmed)
+al_stf05	80	106	Event Script	イベントスクリプト
+al_stf05	120	121	Mitsuo Matsuyama	松山 光雄
+al_stf06	80	7	Main Programmer	メインプログラマー
+al_stf06	120	22	A.O	Ａ.Ｏ
+al_stf06	80	38	Program Support	プログラムサポーター
+al_stf06	120	53	Hiroto Nakamura	中村 浩人 (reading not confirmed)
+al_stf06	80	83	Sound Director	サウンドディレクター
+al_stf06	120	98	Kenji Yamazaki	山崎 憲司
+al_stf07	80	19	Special Thanks	スペシャルサンクス
+al_stf07	120	34	Junichi Suzuki	鈴木 惇壱 (reading not confirmed)
+al_stf07	120	49	Takahisa Hirano	平野 敬久 (reading not confirmed)
+al_stf07	120	64	Ryo Namiki	並木 亮
+al_stf07	120	79	Shoichi Sakamoto	酒本 将一 (reading not confirmed)
+al_stf07	120	94	Mayumi Tominaga	富永 真由美
+al_stf07	120	109	Daisuke Hirano	平野 大輔
+al_stf08	80	19	Special Thanks	スペシャルサンクス
+al_stf08	120	34	Hiroshi Nakamura	中村 寛 (reading not confirmed)
+al_stf08	120	49	Yoshikazu Yao	八尾 吉一 (reading not confirmed)
+al_stf08	120	64	Junji Iguchi	井口 純之 (reading not confirmed)
+al_stf08	120	79	Katsuhiko Sadamoto	定本 克彦
+al_stf08	120	94	Mitsutane Wakisaka	脇坂 充胤 (reading not confirmed)
+al_stf09	80	41	Supervisors	スーパーバイザー
+al_stf09	120	56	Hideaki Hebitani	蛇谷 秀明 (reading not confirmed)
+al_stf09	120	71	Shinji Oda	小田 真治
+al_stf10	75	54	Executive Producer	エグゼクティブ・プロデューサー
+al_stf10	120	69	Michihiro Maeda	前田 道裕
+al_stf11	80	26	Production Support	製作協力
+al_stf11	120	41	Avex	エイベックス
+al_stf11	120	56	Kadokawa Shoten	角川書店
+al_stf11	120	71	Bones	ボンズ
+al_stf11	120	86	TV Tokyo	テレビ東京
+al_stf11	120	101	Dentsu	電通
+al_stf12	64	54	Supervision Support	監修協力
+al_stf12	112	69	Howdy International	ハウディ インターナショナル
+al_stf13	c	62	©CLAMP/Angelic Production	©CLAMP/エンジェリック製作委員会・テレビ東京
+al_stf13	c	77	Committee, TV Tokyo	(same line)
+al_stf13	c	95	©2001 EPOCH CO., LTD.	©2001 EPOCH CO., LTD.
+show	c	108	ON SALE DEC. 14, 2001	2001年12月14日発売予定です
