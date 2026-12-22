@@ -23,6 +23,7 @@ import textcodec as tc  # noqa: E402
 ROM = ROOT / "rom" / "angeliclayer.gba"
 OUT = ROOT / "script" / "pages.tsv"
 LO, HI = 0x3C000, 0x7C000
+EXTRA = (0x443EC, 0x449AC)  # drawn strings that follow binary data, not a NUL, so the scan steps over them
 FIELDS = ["id", "unit", "page", "speaker", "box", "max", "jp", "en"]
 JP = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
 SPEAKER = re.compile(r"^\s*([^\s：:]{1,10})：")
@@ -55,7 +56,10 @@ def scan_units(d: bytes) -> list[tuple[int, bytes, str]]:
             if t and (JP.search(t) or t.startswith("%")) and not any(ord(c) < 0x20 for c in t):
                 units.append((pos, raw, t))
         pos = z + 1
-    return units
+    for off in EXTRA:
+        raw = d[off:d.index(b"\x00", off)]
+        units.append((off, raw, raw.decode("cp932")))
+    return sorted(units)
 
 
 def speak(page: str) -> str:
@@ -86,10 +90,12 @@ def main(argv=None) -> int:
             rows.append({"id": pid, "unit": uid, "page": str(i), "speaker": speak(jp),
                          "box": "story", "max": "22", "jp": jp, "en": old_en.get(pid, "")})
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    with open(OUT, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, FIELDS, delimiter="\t", quoting=csv.QUOTE_NONE, lineterminator="\n")
+    tmp = OUT.with_suffix(".tmp")  # a crash part-way must not truncate the translated script
+    with open(tmp, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, FIELDS, delimiter="\t", quoting=csv.QUOTE_NONE, quotechar=None, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
+    tmp.replace(OUT)
     print(f"{len(units)} units, {len(rows)} pages -> {OUT.relative_to(ROOT)} ({sum(len(r['jp'].encode('cp932')) for r in rows):,} jp bytes)")
     return 0
 

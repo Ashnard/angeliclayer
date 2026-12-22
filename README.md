@@ -68,7 +68,7 @@ python -X utf8 build.py          # -> build/angeliclayer_en.gba
 python -X utf8 tools/check.py    # tests + text lint
 ```
 
-The build produces `build/angeliclayer_en.gba` (8,388,608 bytes, CRC32 2B05CD0D, SHA-1 3dca92ed5343d585164604fee3beb8a406076c4a) for the current beta.
+The build produces `build/angeliclayer_en.gba` (8,388,608 bytes, CRC32 6143D70E, SHA-1 34c8ec4fa70bad5f22dffcfa8fd1ac6c9730ea09). The published v0.9-beta was CRC32 2B05CD0D, SHA-1 3dca92ed5343d585164604fee3beb8a406076c4a.
 
 ## Emulator testing
 

@@ -17,6 +17,7 @@ tools/*/
 *.iso
 *.bin
 !tools/vwf_hook.bin
+!tools/menutext_hook.bin
 *.cue
 *.sav
 *.srm

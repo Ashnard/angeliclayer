@@ -25,7 +25,9 @@ import textcodec as tc  # noqa: E402
 import check_rom  # noqa: E402
 import nsarchive  # noqa: E402
 import vwf  # noqa: E402
+import menutext  # noqa: E402
 
+KEEP_JP = ROOT / "script" / "keep_jp.txt"  # rows that must stay as in the ROM (lookup tables)
 ROM = ROOT / "rom" / "angeliclayer.gba"
 SCRIPT = ROOT / "script" / "pages.tsv"
 BUILD = ROOT / "build"
@@ -96,6 +98,8 @@ def main(argv=None) -> int:
     inplace = 0
     strings = []
     missing_en = 0
+    keep = {line.split()[0] for line in KEEP_JP.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.startswith("#")}
 
     for uid, (off, raw, text) in sorted(by_addr.items()):
         orig_pages = [tc.to_script(p) for p in tc.split_pages(text)]
@@ -106,6 +110,12 @@ def main(argv=None) -> int:
             rows[0]["en"] = PROOF_PAGE
         if [r["jp"] for r in rows] != orig_pages:
             sys.exit(f"{uid}: script/pages.tsv JP differs from the ROM (re-run tools/extract.py?): {rows[0]['jp']!r}")
+        for r in rows:
+            if r["id"] in keep:
+                if r.get("en"):
+                    sys.exit(f"{r['id']}: listed in script/keep_jp.txt, must have no English")
+            elif not r.get("en") and JP_DISPLAY.search(tc.SCRIPT_TOKEN.sub("", r["jp"])):
+                missing_en += 1
         translated = any(r.get("en") for r in rows)
         if a.identity:
             translated = False
@@ -114,7 +124,7 @@ def main(argv=None) -> int:
             parts = []
             for r in rows:
                 en = r.get("en")
-                if a.markers and JP_DISPLAY.search(tc.SCRIPT_TOKEN.sub("", r["jp"])):
+                if a.markers and r["id"] not in keep and JP_DISPLAY.search(tc.SCRIPT_TOKEN.sub("", r["jp"])):
                     en = f"ID {uid[1:]} {int(r['page']):02d}"
                 if not en and a.markers:
                     en = ""
@@ -178,7 +188,7 @@ def main(argv=None) -> int:
         return 0
 
     if not a.identity:
-        d = bytearray(vwf.apply(bytes(d)))
+        d = bytearray(menutext.apply(vwf.apply(bytes(d))))
     if not (a.identity or a.proof or a.markers):
         import gfx_title  # noqa: E402
         import gfx_pause  # noqa: E402

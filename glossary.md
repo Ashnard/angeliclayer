@@ -162,6 +162,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | キャッチアンドスロー | Catch and Throw | | move | |
 | マジックガード | Magic Guard | | Wizard's move | |
 | レッグロックスロー | Leg Lock Throw | | move (CTR Leg Lock Throw) | |
+| バックてん | Backflip | | move and tutorial term | Back Turn |
+| むごんのふくじゅう | Silent Obedience | | move | Silent Revenge |
 
 ## Decisions from earlier batches
 - (none yet; batches b001-b024 split into work/tl, unassigned)

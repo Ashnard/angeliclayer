@@ -84,8 +84,9 @@ class ExtractorRoundtrip(unittest.TestCase):
                     textlike.append(pos)
             pos = z + 1
         scanned = {off for off, _, _ in extract.scan_units(d)}
-        self.assertEqual(len(textlike), len(scanned))
-        self.assertEqual(set(textlike), scanned)
+        self.assertFalse(set(textlike) & set(extract.EXTRA))  # listed only because this scan cannot see them
+        self.assertEqual(len(textlike) + len(extract.EXTRA), len(scanned))
+        self.assertEqual(set(textlike) | set(extract.EXTRA), scanned)
 
 
 class NSArchive(unittest.TestCase):

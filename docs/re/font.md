@@ -35,7 +35,8 @@ Exclude this bank from graphics redraws.
   width is ~178 px. 22 full-width Japanese cells (the widest JP line) is the safe budget used for `max=22` until
   `boxes.py` measures per-group limits in phase 5. (Earlier note claiming 29 monospaced 8 px cells was wrong.)
 - **VWF (variable width) implemented:** `tools/vwf.py` + `tools/vwf_hook.bin` patch the dialogue renderer call at
-  0x08012EE4 (Thumb BL to 0x08012C80) to a Thumb-1 hook at 0x0820B338, state at EWRAM 0x0203F300. Fullwidth
+  0x08012EE4 (Thumb BL to 0x08012C80) to a Thumb-1 hook at 0x0820B338, state at EWRAM 0x0203F500 (0x0203F200-0x0203F3FF is the
+  palette backup that menus, shop and name entry DMA into; the state used to sit inside it). Fullwidth
   ASCII/Latin/punctuation (cp932 0x8140-0x829A) use ink-tight advances from `tools/vwf.py:build_tables`; kana/kanji
   stay 8px. New lines clear **only the box interior pixel rows y=114..157** (cols 1..22) to the background colour
   (0x03000D41), preserving the border rows y=112..113 and 158..159, and draw glyphs shifted 1px up with halfword
@@ -45,6 +46,15 @@ Exclude this bank from graphics redraws.
   `work/qa/vwf_proof_run/zoom.png`, full build `work/qa/vwf_fullsmoke/zoom.png` and border fix
   `work/qa/final_border_check/zoom.png`. Regenerate hook bytes with `python -X utf8 tools/vwf.py --rebuild`
   (needs keystone in `work/asm`).
+
+- **Menu text (`tools/menutext.py` + `tools/menutext_hook.bin` at 0x0820BF40, `tools/narrowfont.py` at 0x0820C400):**
+  the original menu code cuts each string to N characters (0x0800E410) and draws 8 px cells. The hook replaces the cut
+  copy with a pointer and draws proportionally, clipped to the slot and erasing all of it. A string with a line wider
+  than its slot is drawn in 4 px letters. Slots: names 96 px in lists and 88 px in the shop (limit 88), module help
+  3 x 112 px, shop and item descriptions 2 x 176 px. `batches.py check` and `tests/test_menutext.py` enforce them.
+  Shop: 0x0800DDC8(r0 = shop number), record 0x03003AE0 + 96 * n (three lists of count + ids at +0, +0x20, +0x40),
+  points u32 0x03003AD8; owned armor 0x03003C3D and items 0x03003C5E, each count + ids. Keystone encoded one
+  far `bl` wrongly: long calls from the hook go through a register.
 
 ## VRAM layout note
 

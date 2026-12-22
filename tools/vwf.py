@@ -2,7 +2,7 @@
 
 Hooked call site: 0x08012EE4 (Thumb BL to glyph renderer 0x08012C80 inside the dialogue text loop 0x08012DA0).
 Hook entry: 0x0820B338 (zero code cave, first 0xD00 bytes; no pointers target it).
-Hook state: 0x0203F300 u16 pen_x, 0x0203F302 u16 last_y (unused EWRAM gap 0x0203F200-0x0203FDFF).
+Hook state: 0x0203F500 u16 pen_x, 0x0203F502 u16 last_y (free EWRAM 0x0203F400-0x0203FAFF).
 
 For each glyph call (xcell, ycell, code):
 - new line when ycell changes or xcell == 1: clear only the box interior pixel rows (global y 114..157, cols 1..22)
@@ -30,7 +30,7 @@ ADV_ADDR = 0x0820BD38
 CALL_SITE = 0x12EE4  # file offset of the BL inside the dialogue renderer
 CHART = 0x44A8C
 FONT_BANK = 0x3AA240
-STATE = 0x0203F300
+STATE = 0x0203F500  # between the 0x200-byte palette backup at 0x0203F200 and the buffer at 0x0203FB00
 MAP_BASE = 0x03003EF0
 VRAM_PTR = 0x03000D38
 LOOKUP = 0x08012D50
@@ -325,13 +325,13 @@ row_inc:
 HOOK_BIN = Path(__file__).resolve().with_name("vwf_hook.bin")
 
 
-def assemble(asm_text: str) -> bytes:
+def assemble(asm_text: str, addr: int = HOOK_ADDR) -> bytes:
     """Assemble the hook with keystone (development only: pip package under work/asm)."""
     asm_dir = ROOT / "work" / "asm"
     sys.path.insert(0, str(asm_dir))
     from keystone import Ks, KS_ARCH_ARM, KS_MODE_THUMB
     ks = Ks(KS_ARCH_ARM, KS_MODE_THUMB)
-    enc, _ = ks.asm(asm_text, addr=HOOK_ADDR)
+    enc, _ = ks.asm(asm_text, addr=addr)
     return bytes(enc)
 
 

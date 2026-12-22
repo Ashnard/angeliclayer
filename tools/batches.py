@@ -141,8 +141,28 @@ def width(line, entry):
     return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
 
 
+_MENU = []  # [slots by row id, Metrics], loaded once; empty dict without the ROM
+
+
+def menu_problem(entry, en):
+    """Menu, shop and list strings: "" if they fit the slot they are drawn in (tools/menutext.py); None for other text."""
+    if not _MENU:
+        sys.path.insert(0, str(ROOT / "tools"))
+        import menutext
+        rom = ROOT / "rom/angeliclayer.gba"
+        if rom.exists():
+            data = rom.read_bytes()
+            _MENU.extend([{f"u{o:06x}_00": s for o, s in menutext.slots(data).items()}, menutext.Metrics(data)])
+        else:
+            _MENU.extend([{}, None])
+    slot = _MENU[0].get(entry["id"])
+    return (_MENU[1].problem(en, slot) or "") if slot else None
+
+
 def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
+    if (found := menu_problem(entry, en)) is not None:  # pixels decide; the cell limit is for dialogue
+        return [found] if found else []
     if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
         return [f"over the {entry['max']} limit"]
     return []

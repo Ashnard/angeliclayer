@@ -1,0 +1,3 @@
+# Rows that must stay exactly as in the ROM: build.py refuses English for them. "id reason"
+u0445a4_00 name-entry keyboard lookup table (hiragana), read as table[row * 25 + column], not text
+u0446d4_00 name-entry keyboard lookup table (katakana), read as table[row * 25 + column], not text
