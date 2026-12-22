@@ -1,4 +1,4 @@
-"""Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
+"""Translation batches: split untranslated text, check translator output, merge it back.
 
     python -X utf8 tools/batches.py split [--size 3500]   work/tl/bNNN.tsv and build/terms_bNNN.txt for untranslated JP
     python -X utf8 tools/batches.py check [bNNN ...]      a batch's output; with no batch, all shipped English
@@ -15,7 +15,7 @@
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
-Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
+The ADAPTER section fits this game's text format; the rest comes from a shared toolkit (see LICENSE).
 --selftest exercises the shipped ADAPTER's format ([n], [var], max): refit its fixture or drop it once you fit yours.
 Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order
 (or bNNN.out.json, one {"id": "English"} object in the same order).

@@ -1,92 +1,92 @@
-# Angelic Layer: Misaki and the Dream Angels English translation
+# Angelic Layer: Misaki and the Dream Angels – English translation
 
-Unofficial English fan translation of **Angelic Layer: Misaki and the Dream Angels** (Game Boy Advance, Epoch, 2001): the source text and tools that build the patch.
+An unofficial English fan translation of **Angelic Layer: Misaki and the Dream Angels** (Game Boy Advance, Epoch, 2001).
+The story, menus, battles and artwork are all in English, and an optional version speeds up battles and walking.
 
-**First beta build:** v0.9-beta (2026-12-15). This is a work-in-progress beta: all dialogue, tutorials, system text, move/item text, the main title/menu graphics, the field pause menu and the Angel/equipment/name-entry menus are English. In the published beta the boot logo, opening narration, battle banners and credits are still Japanese; builds from this repo have them in English too. See the status table and known issues below.
+![Nine screenshots: title screen, opening narration, event art, story dialogue, battle banner, battle dialogue, Angel menu, status screen and module list](docs/screenshots/showcase.png)
 
-**Just want to play?** Apply the BPS patch from the release zip to a clean dump of the Japanese game with any BPS patcher (for example RomPatcher.js, flips or beat). This repository holds no game data you can play; you need your own dump of the Japanese game. The patch contains no original ROM data, and no pre-patched ROM is distributed.
+## How to patch
 
-## Screenshots
+You need your own dump of the Japanese game. No ROM is included here, and patched ROMs must not be shared.
 
-![Title screen](docs/screenshots/01-title.png)
+1. **Check your dump.** It must match exactly:
 
-*Title screen*
+   | Size | CRC32 | SHA-1 |
+   |---|---|---|
+   | 8,388,608 bytes | `B21EE600` | `1a93edf81ca484201c97e365777186714694c077` |
 
-![Main menu](docs/screenshots/02-main-menu.png)
+2. **Get a patch.** Download a `.bps` file from this repository's Releases page: the normal version or the
+   [QoL version](#normal-or-qol). If there is no release yet, [build it yourself](#build-it-yourself).
+3. **Apply it** to the Japanese ROM with any BPS patcher, such as [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/)
+   (runs in the browser) or Flips.
+4. **Play** the patched `.gba` file in a GBA emulator.
 
-*Main menu*
+Patch the original Japanese ROM each time you update, not an already patched one.
 
-![Opening story dialogue](docs/screenshots/03-opening.png)
+## Normal or QoL?
 
-*Opening story dialogue*
+Both versions have the same translation. The QoL version only changes the pace.
 
-## Translation status
+| | Normal | QoL |
+|---|---|---|
+| Battle round, same inputs | about 10 seconds | about 6 seconds |
+| Turn banners stay up | 64 frames | 32 frames |
+| Pause after a yes/no answer in battle | 32 frames | 16 frames |
+| Hits and damage | original speed | original speed, faster while holding B |
+| Timing bar in a clash | original speed | original speed |
+| Menu and map fades | 32 frames | 9 frames |
+| Walking | short stall on every tile | smooth |
+| Running | – | hold B for double speed |
+| Link battles | not tested | not tested; both players should use the same version |
+| In-game saves | work in both | work in both |
+
+The game runs at about 60 frames per second. Emulator savestates may not carry over between versions, so load an in-game
+save when you switch.
+
+## Project status
+
+**Beta.** Everything we know of is translated, but nobody has played the whole game through in English yet.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Translated (all 3,248 Japanese-bearing script pages; per-batch review fixes applied; minor polish and full story pass pending) |
-| Tutorials | Translated (opening lesson, battle tutorial, Wizard's advanced tutorial and staff hints) |
-| Menus, items, skills, system messages | Translated in the script text (menus, items, moves, modules, points, save/config prompts, battle messages) |
-| Field pause menu and submenus | Translated graphics: `Angel`, `Save`, `Setup`, `Hints`; Angel command/status/parameter/module/design/switch screens; equipment screens; shared `Is this OK?` yes/no confirm dialog |
-| Title screen, logos, graphics with text | Translated: boot logo, opening narration, title logo, subtitle, copyright footer, main menu, battle banners, link error and the logos on event pictures |
-| Name entry | Prompts, mode labels (`KATAKANA`/`HIRAGANA`), `OK` and confirm dialog translated; kana keyboard keys remain as input characters (Latin keys are also available) |
-| Credits roll | Translated; the readings of some staff names are not confirmed (marked in `script/screens_gfx.tsv`) |
+| Story and tutorials | Done, and reviewed against the Japanese |
+| Menus, items, moves and messages | Done |
+| Title screen, narration, battle banners and event art | Done |
+| Credits | Done; some staff name readings are unconfirmed |
+| Name entry | Prompts done; the kana keys stay, next to the A-Z keys |
+| Full playthrough | Not done |
+| Real hardware | Not tested (checked in the Mesen emulator only) |
 
-**Graphics still Japanese:** none that we know of. The kana keys on the name-entry keyboard are input characters rather than labels (see decision D9). The full survey is in `docs/re/graphics.md`.
+Honorifics such as -san and -chan are kept, and names are in Western order.
 
-## Known issues
+Found a typo, cut-off text or a crash? Please open an issue and attach a save if you can.
 
-- The name-entry kana keyboard keys remain kana input characters (Latin keys are available for English names).
-- Deferred Minor review notes have not yet been consolidated into a polish pass, and the full chapter story pass and visual-QA tour have not run yet.
-- Report bugs with an issue: untranslated text, typos, overflow, crashes. Attaching a savestate helps most.
+## Build it yourself
 
-## What's here
-
-| Path | What it is |
-|---|---|
-| `script/` | Every text block: original Japanese and English. Translation fixes go here. |
-| `glossary.md` | Binding names, terms and style rules. |
-| `build.py` | One-command patched ROM builder. |
-| `tools/` | Python build chain: extract, insert, lint, patch, release. |
-| `tests/` | Test suite (ROM-dependent tests skip when the ROM is absent). |
-| `docs/re/` | Reverse-engineering notes. |
-| `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
-| `docs/fonts.md` | Fonts used and their licences. |
-
-## Build your own patched ROM
-
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12 or newer with Pillow (`pip install pillow`). Copy your dump to `rom/angeliclayer.gba`, then run:
 
 ```sh
-git clone <this repository>
-cd angeliclayer
-# copy your dump to: rom/angeliclayer.gba
-#   8,388,608 bytes, CRC32 B21EE600, MD5 1950bec3827a706bcf603bf27794c270,
-#   SHA-1 1a93edf81ca484201c97e365777186714694c077
-#   (the build refuses any other dump, see rom.sha1)
-python -X utf8 build.py          # -> build/angeliclayer_en.gba
-python -X utf8 tools/check.py    # tests + text lint
+python -X utf8 build.py --qol
+python -X utf8 tools/bps.py make rom/angeliclayer.gba build/angeliclayer_en.gba build/angeliclayer_en.bps
+python -X utf8 tools/bps.py make rom/angeliclayer.gba build/angeliclayer_en_qol.gba build/angeliclayer_en_qol.bps
 ```
 
-The build produces `build/angeliclayer_en.gba` (8,388,608 bytes, CRC32 51296E23, SHA-1 fd8a90caa4a868c00758c2111bc91197396ef1a5). The published v0.9-beta was CRC32 2B05CD0D, SHA-1 3dca92ed5343d585164604fee3beb8a406076c4a.
+The first command writes both playable ROMs to `build/`; the other two make patches from them. Leave out `--qol` to build
+only the normal version. `python -X utf8 tools/check.py` runs the tests and the script check.
 
-### Optional: faster battles and running
+| Path | Contents |
+|---|---|
+| `script/` | The Japanese and English text; fix translations here |
+| `glossary.md` | Names, terms and style rules |
+| `build.py`, `tools/`, `tests/` | The build, its tools and tests |
+| `docs/` | Decisions, script review, font licences and reverse-engineering notes (`docs/re/`) |
 
-`python -X utf8 build.py --qol` also writes `build/angeliclayer_en_qol.gba`, the same translation with these changes:
+## Credits and licence
 
-- Battle menus, camera moves and turn banners take about half the time. The timing bar in a clash keeps its original speed.
-- Hold B to speed up hits and damage.
-- Menu and map fades take 9 frames instead of 32.
-- Walking no longer stalls for a frame on every tile, and holding B runs at double speed.
+Translation project by [Ashnard](https://github.com/Ashnard), made with AI assistance. Some build tools come from an
+MIT-licensed toolkit by minhnhattonthat.
 
-Saves work in both versions. Emulator savestates may not: load a normal save when you switch.
-
-## Emulator testing
-
-Cold-boot smoke tests were run in the bundled Mesen CE build (`tools/mesen/`, see `tools/mesen/SOURCE.txt`) with the GBA BIOS in `tools/mesen/Firmware/gba_bios.bin`.
-
-## Licence
-
-Tools and English translation: MIT. The original Japanese text in `script/` is Epoch's and is included only so the translation can be checked against it. Angelic Layer: Misaki and the Dream Angels is (c) Epoch; this project is not affiliated with them. Do not share patched ROMs.
-
-The translation was made with extensive AI assistance. Corrections are very welcome.
+The tools and the English translation are under the [MIT licence](LICENSE). The fonts have their own licences, listed in
+[docs/fonts.md](docs/fonts.md). The game and its Japanese text belong to their owners (© CLAMP / Angelic Production Committee, TV Tokyo;
+© 2001 Epoch Co., Ltd.); the Japanese text is here only so the translation can be checked. This project is not affiliated
+with them.

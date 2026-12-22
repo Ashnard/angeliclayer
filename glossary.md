@@ -1,6 +1,6 @@
 # Glossary - Angelic Layer: Misaki and the Dream Angels
 
-Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+Binding for the whole script: use these names, terms and style rules everywhere.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
 - Honorifics (D12): kept exactly where the Japanese has one on a name: -chan, -san, -kun, -sama ("Icchan-san",
@@ -171,6 +171,3 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | バックてん | Backflip | | move and tutorial term | Back Turn |
 | バックフリップ | Back Toss | | throws the enemy behind you; not the backflip move above | Back Flip |
 | むごんのふくじゅう | Silent Obedience | | move | Silent Revenge |
-
-## Decisions from earlier batches
-- (none yet; batches b001-b024 split into work/tl, unassigned)

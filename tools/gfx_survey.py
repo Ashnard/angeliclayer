@@ -198,8 +198,6 @@ def main():
     parser.add_argument("--sweep", action="store_true", help="also index the ROM and every block in 4 and 8 bpp")
     args = parser.parse_args()
     check_rom.check()
-    from skill import SCRIPTS
-    sys.path.append(SCRIPTS)
     import tiles
 
     blocks, index = unpack(nsarchive.ROM.read_bytes())

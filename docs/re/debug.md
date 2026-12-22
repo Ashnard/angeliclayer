@@ -22,7 +22,7 @@ not mapped yet.
 
 - `tools/debug/warp.lua` + `tools/debug/scenes.tsv` — scene list. Currently:
   - `story_open` (input schedule; flag `0x03000D3C == 0x080452A8`, frame 1800).
-  - Run: `python -X utf8 .agents/skills/translate-retro-game/scripts/scene_states.py regen tools/debug/scenes.tsv --rom build/angeliclayer_en.gba --warp tools/debug/warp.lua --out work/states` (passes for `story_open`; state in `work/states/story_open.mss`).
+  - Run: `scene_states.py regen tools/debug/scenes.tsv --rom build/angeliclayer_en.gba --warp tools/debug/warp.lua --out work/states` (local emulator runner, not in this repo; passes for `story_open`; state in `work/states/story_open.mss`).
 - `tools/debug/strview.lua` — **string viewer**: once the story box opens (base pointer `START`, default `0x080452A8`),
   every ROM read of the current unit is redirected to another NUL-terminated unit `TARGET` (default `0x0804BD68`), so
   the game's own dialogue box draws it. Verified: `work/qa/force7/crop.png` shows `女：ここではモジュールやアイテムを買うことができるのよ`

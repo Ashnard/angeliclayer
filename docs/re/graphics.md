@@ -1,7 +1,7 @@
 # Graphics text survey
 
 Run `python -X utf8 tools/gfx_survey.py` from the root and open `work/survey/index.html`.
-This reads the checked original dump and uses the skill's tiles.py. No save or prior extraction needed.
+This reads the checked original dump and uses `tools/tiles.py`. No save or prior extraction needed.
 Add `--sweep` for the complete raw ROM and archive scan. Generated files stay under work/.
 
 - `archive.tsv` lists all 1,509 contiguous headers, compressed slot sizes and decoded lengths. Raw blocks are in `all/`.
@@ -49,9 +49,9 @@ before edits.
 
 ## Runtime evidence and gaps
 
-After `python -X utf8 build.py --markers` run
+After `python -X utf8 build.py --markers` run (`emu.py` is a local emulator runner, not in this repo)
 
-    python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/angeliclayer_markers.gba --out work/qa/survey --route tools/routes/boot.txt --script tools/debug/nslog.lua --shots 420,540,600,780,1800 --sheet --smoke
+    emu.py build/angeliclayer_markers.gba --out work/qa/survey --route tools/routes/boot.txt --script tools/debug/nslog.lua --shots 420,540,600,780,1800 --sheet --smoke
 
 The sheet and log confirm the Epoch, title and menu sequence and the opening story marker (story_open).
 Title loads title_sp.bin/fnt/acl, al_title.acg/asc and al_cc.asc. The logo is separate from the menu sprites.
