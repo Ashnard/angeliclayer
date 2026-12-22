@@ -21,6 +21,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lang  # noqa: E402
 import narrowfont  # noqa: E402
 import textcodec as tc  # noqa: E402
 import vwf  # noqa: E402
@@ -50,6 +51,12 @@ DRAW_SITES = {
 # two list-name routines copy by hand: (file offset, name table)
 NAME_FUNCS = ((0x116B8, 0x083A20B4), (0x11718, 0x083A1EBC))
 SHOP_NAME_N = 0xE872  # length operand of the shop list copy at 0xE874
+# The battle module list is first drawn by a third hand copy (row, module), cut at 12 characters; scrolling uses the
+# hooked routine at 0xD120 (row, first tile, module). BATTLE_JUMP sends the first one there too: movs r2, r1;
+# movs r1, #0xc0; lsls r1, r1, #2 (tile 0x300, as before); b 0xd120. Only in the Spanish build so far: the published
+# English ROM still has the cut.
+BATTLE_LIST = 0xD0B0
+BATTLE_JUMP = struct.pack("<4H", 0x1C0A, 0x21C0, 0x0089, 0xE033)
 
 # record tables: (file offset, record size, records); each record starts with a name and a description pointer
 MODULES = (0x39F900, 0x54, 115)
@@ -78,6 +85,8 @@ class Metrics:
     """Text widths in pixels, as the hook computes them."""
 
     def __init__(self, rom: bytes):
+        if lang.spanish():
+            rom = vwf.add_letters(rom)
         adv = vwf.build_tables(rom)[2]
         self.wide = {}
         for i, code in enumerate(struct.unpack_from("<512H", rom, vwf.CHART)):
@@ -85,12 +94,12 @@ class Metrics:
 
     def widths(self, text: str, narrow: bool = False) -> list[int]:
         """Per line of script text, without the last glyph's gap."""
-        out = []
+        out, small = [], narrowfont.glyphs()
         for line in text.split("[n]"):
             line = tc.SCRIPT_TOKEN.sub("", line)
             total = 0
             for ch, code in zip(line, tc._convert_plain(line, {"quote": False})):
-                if narrow and (ch == " " or ch in narrowfont.GLYPHS):
+                if narrow and (ch == " " or ch in small):
                     total += narrowfont.advance(ch)
                 else:
                     total += self.wide.get(code.encode("cp932"), 8)
@@ -110,7 +119,9 @@ class Metrics:
 
 
 def narrow_tables(rom: bytes) -> bytes:
-    chars = " " + "".join(narrowfont.GLYPHS)
+    chars = " " + "".join(narrowfont.glyphs())
+    if len(chars) > NARROW_DATA - NARROW_ADV:
+        raise ValueError("too many narrow letters")
     index = bytearray(512)
     chart = struct.unpack_from("<512H", rom, vwf.CHART)
     for n, ch in enumerate(chars):
@@ -689,6 +700,10 @@ def apply(rom: bytes) -> bytes:
             raise ValueError(f"unexpected list-name routine at 0x{at:x}")
         code = name_func(at, table)
         out[at:at + len(code)] = code
+    if lang.spanish():
+        if out[BATTLE_LIST:BATTLE_LIST + 8] != bytes.fromhex("30b588b0051c6a46"):
+            raise ValueError("unexpected battle list code")
+        out[BATTLE_LIST:BATTLE_LIST + 8] = BATTLE_JUMP
     return bytes(out)
 
 

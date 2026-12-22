@@ -18,6 +18,7 @@ original tile with the same pixels or get a fresh tile id in a free slot.
 from __future__ import annotations
 
 import argparse
+import csv
 import struct
 import sys
 from collections import Counter
@@ -27,6 +28,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import lang  # noqa: E402
 import nsarchive  # noqa: E402
 import pixelfont  # noqa: E402
 
@@ -157,6 +159,19 @@ CONFIRM_BANKS = [
 # Until Misaki has an Angel, the pause menu starts at "Save" and the game takes its top row from fld_win row 8.
 HALF_EDITS = [("fld_win", 8, 16, 15, 40, 45, "Save")]
 CONFIRM_TEXT = "Is this OK?"
+# Spanish labels: the English text above -> the Spanish one, and "narrow" where only 4 px letters fit
+SPANISH = ROOT / "script" / "es" / "pause_gfx.tsv"
+
+
+def labels() -> dict[str, tuple[str, bool]]:
+    """English label -> (label in the current language, drawn in narrow letters)."""
+    if not lang.spanish():
+        return {}
+    with open(SPANISH, encoding="utf-8", newline="") as f:
+        return {r["en"]: (r["es"], r["style"] == "narrow")
+                for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
+
+
 # The same box is also an OBJ sprite in the matching .fnt tile sheet: the
 # frame stores 11x2 cells as 16px-high strips (top row then bottom row per
 # object), with this cell order for 22 tiles starting at CONFIRM_FNT_START.
@@ -231,9 +246,9 @@ class Screen:
         return self.cells[y // 8][x // 8]
 
     def edit(self, r: int, x0: int, cx0: int, cx1: int, max_x: int, text: str, compact: bool,
-             half: bool = False):
+             half: bool = False, narrow: bool = False):
         """Replace one label; half: only its top 8 px, which is all that map row r shows."""
-        rows, width = pixelfont.text_bitmap(text, compact)
+        rows, width = pixelfont.narrow_bitmap(text) if narrow else pixelfont.text_bitmap(text, compact)
         if x0 + width > max_x:
             raise ValueError(f"{self.name}: {text!r} width {width} exceeds {max_x - x0} (x0={x0})")
         y_band0, y_band1 = r * 8 + 3, r * 8 + (7 if half else 12)
@@ -257,7 +272,7 @@ class Screen:
                     cell.px[off] = bg
                     cell.dirty = True
         # draw new text
-        top = r * 8 + (5 if compact else 4)
+        top = r * 8 + (3 if narrow else 10 - len(rows) if compact else 12 - len(rows))  # taller with an accent
         for yy, row in enumerate(rows):
             for xx, bit in enumerate(row):
                 if not bit:
@@ -301,6 +316,9 @@ def build(rom: bytes, verbose: bool = True):
     """Return (modified blocks dict, list of Screen previews)."""
     mods = {}
     previews = []
+    local = labels()
+    if local and (missing := ({e[6] for e in EDITS} | {CONFIRM_TEXT}) ^ local.keys()):
+        raise ValueError(f"{SPANISH.name}: labels do not match: {sorted(missing)}")
     for gname, g in GROUPS.items():
         acg = get_block(rom, g["acg"])
         maps = {}
@@ -311,12 +329,14 @@ def build(rom: bytes, verbose: bool = True):
         for (m, r, x0, cx0, cx1, max_x, text, compact) in EDITS:
             if m not in maps:
                 continue
-            width, ink, bg = maps[m].edit(r, x0, cx0, cx1, max_x, text, compact)
+            text, narrow = local.get(text, (text, False))
+            width, ink, bg = maps[m].edit(r, x0, cx0, cx1, max_x, text, compact, narrow=narrow)
             if verbose:
                 print(f"{m:9s} r{r:<2d} x{x0:<3d} {width:3d}px ink{ink} bg{bg}  {text!r}")
         for (m, r, x0, cx0, cx1, max_x, text) in HALF_EDITS:
             if m in maps:
-                maps[m].edit(r, x0, cx0, cx1, max_x, text, False, half=True)
+                text, narrow = local.get(text, (text, False))
+                maps[m].edit(r, x0, cx0, cx1, max_x, text, False, half=True, narrow=narrow)
         # Keep the original tile bank intact.  Unchanged cells keep their original
         # entries (including dynamic placeholder cells >= dynamic_min).  Changed
         # cells reuse an original tile with identical pixels, or take a free id.
@@ -396,7 +416,7 @@ def build(rom: bytes, verbose: bool = True):
         for m in g["maps"]:
             previews.append((m, maps[m], pal))
     # Redraw the standalone confirmation dialog tile strip in place.
-    rows, width = pixelfont.text_bitmap(CONFIRM_TEXT, False)
+    rows, width = pixelfont.text_bitmap(local.get(CONFIRM_TEXT, (CONFIRM_TEXT, False))[0], False)
     if width > 84:
         raise ValueError(f"confirm text too wide: {width}")
     x0 = (88 - width) // 2
@@ -415,7 +435,7 @@ def build(rom: bytes, verbose: bool = True):
                         px[y * 8 + x] = 15
                 bank[t * 32:(t + 1) * 32] = encode_gba4(bytes(px))
         for yy, row in enumerate(rows):
-            gy = 4 + yy
+            gy = 12 - len(rows) + yy
             for xx, bit in enumerate(row):
                 if not bit:
                     continue

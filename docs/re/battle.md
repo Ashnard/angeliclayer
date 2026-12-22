@@ -1,7 +1,7 @@
 # Battle loop, waits, fades and walking
 
 Everything here is **verified** in the emulator (logged calls and RAM per frame) unless marked guess. File offsets; bus
-address = `0x08000000 | offset`. Used by `tools/qol.py`.
+address = `0x08000000 | offset`. Used by `tools/qol.py` and `tools/menutext.py`.
 
 ## Modes and starting a battle
 
@@ -42,6 +42,9 @@ Per side (0 = player): phase `0x030009F8 + 4*side`, step `0x03000A00 + 4*side`; 
   holds 64 frames, fades 34 and waits 16 more. The table at `0x0803F37C` has 17 pairs of archive names (`btl_sp1`..`btl_sph`:
   `.bin` layout to `0x02002000`, `.fnt` tiles to `0x06012000`). To see any banner, point entry 0 or 1 at it in a scratch ROM:
   they show first in every battle. Colour 15 is the letter, 14 the outline; the largest original has 50 tiles (200 px wide).
+- Module list (phase 4): 0xD0B0(row, module) draws the five rows when it opens, with its own copy loop cut at 12 characters;
+  0xD120(row, first tile, module) redraws a row when it scrolls, through the copy that `tools/menutext.py` hooks. The
+  Spanish build sends the first to the second (`BATTLE_JUMP`); the English build still shows "Straight Pun" on opening.
 - Side to move `0x03002BDC`, half-turns played `0x03003A98`. Side data `0x03002DC0 + 0x10C*side`: HP at +0xB6.
 
 ## Fades

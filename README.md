@@ -59,6 +59,9 @@ save when you switch.
 
 Honorifics such as -san and -chan are kept, and names are in Western order.
 
+**Latin American Spanish** is in testing: the story, menus and artwork are translated, but no patch is released yet. You
+can [build it yourself](#build-it-yourself).
+
 Found a typo, cut-off text or a crash? Please open an issue and attach a save if you can.
 
 ## Build it yourself
@@ -72,12 +75,14 @@ python -X utf8 tools/bps.py make rom/angeliclayer.gba build/angeliclayer_en_qol.
 ```
 
 The first command writes both playable ROMs to `build/`; the other two make patches from them. Leave out `--qol` to build
-only the normal version. `python -X utf8 tools/check.py` runs the tests and the script check.
+only the normal version. Add `--lang es` for the Spanish version (`build/angeliclayer_es.gba`).
+`python -X utf8 tools/check.py` runs the tests and the script check.
 
 | Path | Contents |
 |---|---|
 | `script/` | The Japanese and English text; fix translations here |
-| `glossary.md` | Names, terms and style rules |
+| `script/es/` | The Spanish text; `python -X utf8 tools/spanish.py` checks it |
+| `glossary.md`, `glossary_es.md` | Names, terms and style rules for each language |
 | `build.py`, `tools/`, `tests/` | The build, its tools and tests |
 | `docs/` | Decisions, script review, font licences and reverse-engineering notes (`docs/re/`) |
 

@@ -1,4 +1,5 @@
 """Small bitmap fonts used to redraw menu text (5x8 mixed case and 3x5 compact caps)."""
+import narrowfont
 
 FONT = {
     ' ': None,
@@ -126,10 +127,35 @@ COMPACT = {
 }
 
 
+# Spanish letters reach above the others: 9 rows, or 7 in the compact font. A text with one is that much taller.
+FONT_TALL = {
+    'á': ("...#.", "..#..", ".....", ".###.", "....#", ".####", "#...#", ".####", "....."),
+    'é': ("...#.", "..#..", ".....", ".###.", "#...#", "#####", "#....", ".###.", "....."),
+    'í': (".#", "#.", "..", "#.", "#.", "#.", "#.", "#.", ".."),
+    'ó': ("...#.", "..#..", ".....", ".###.", "#...#", "#...#", "#...#", ".###.", "....."),
+    'ú': ("...#.", "..#..", ".....", "#...#", "#...#", "#...#", "#...#", ".####", "....."),
+    'ñ': (".##.#", "#.##.", ".....", "####.", "#...#", "#...#", "#...#", "#...#", "....."),
+    'Á': ("...#.", "..#..", ".....", ".###.", "#...#", "#####", "#...#", "#...#", "....."),
+    '¿': (".....", "..#..", ".....", "..#..", ".#...", "#....", "#...#", ".###.", "....."),
+    '¡': (".", "#", ".", "#", "#", "#", "#", "#", "."),
+}
+COMPACT_TALL = {
+    'Á': ("001", "010", "000", "010", "101", "111", "101"),
+    'Ó': ("001", "010", "000", "111", "101", "101", "111"),
+}
+
+
 def text_bitmap(text, compact=False):
-    """Return (rows, width): rows of 0/1 ints, height 8 normal or 5 compact."""
-    table = COMPACT if compact else FONT
-    height = 5 if compact else 8
+    """Return (rows, width): rows of 0/1 ints, height 8 normal or 5 compact, or 9 and 7 with a Spanish letter."""
+    tall = COMPACT_TALL if compact else FONT_TALL
+    table = (COMPACT if compact else FONT) | tall
+    extra = 2 if compact else 1
+    if any(ch in tall for ch in text):
+        blank = {ch: ("." * len(g[0]),) * extra + tuple(g) for ch, g in table.items() if g and ch not in tall}
+        table = table | blank
+        height = 7 if compact else 9
+    else:
+        height = 5 if compact else 8
     glyphs = []
     for ch in text:
         if ch == ' ':
@@ -140,7 +166,7 @@ def text_bitmap(text, compact=False):
         if not compact:
             w = max(len(r) for r in rows)
             rows = [r + [0] * (5 - w) for r in rows] if w < 5 else rows
-            rows += [[0] * 5] * (8 - len(rows))
+            rows += [[0] * 5] * (height - len(rows))
         maxlen = max(len(r) for r in rows)
         rows = [r + [0] * (maxlen - len(r)) for r in rows]
         used = [x for x in range(maxlen) if any(r[x] for r in rows)]
@@ -161,6 +187,17 @@ def text_bitmap(text, compact=False):
                         out[y][x + dx] = 1
         x += w + 1
     return out, width
+
+
+def narrow_bitmap(text):
+    """The same in the 4 px wide menu letters of narrowfont.py: 11 rows, capitals on the first 9."""
+    rows = [[] for _ in range(11)]
+    for ch in text:
+        glyph = narrowfont.bitmap(ch) if ch != " " else ["." * (narrowfont.SPACE - 1)]
+        for y, row in enumerate(rows):
+            row += [int(c == "#") for c in (glyph[y] if y < len(glyph) else "." * len(glyph[0]))] + [0]
+    rows = [r[:-1] for r in rows]
+    return rows, len(rows[0])
 
 
 def text_width(text, compact=False):

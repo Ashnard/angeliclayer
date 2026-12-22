@@ -74,6 +74,9 @@ TINY = {  # 6 px high, for the crown
     "A": ".#.|#.#|#.#|###|#.#|#.#", "B": "##.|#.#|##.|#.#|#.#|##.", "E": "###|#..|##.|#..|#..|###",
     "G": ".##|#..|#..|#.#|#.#|.##", "I": "#|#|#|#|#|#", "L": "#..|#..|#..|#..|#..|###",
     "M": "#...#|##.##|#.#.#|#...#|#...#|#...#", "N": "#..#|##.#|##.#|#.##|#.##|#..#", "O": ".#.|#.#|#.#|#.#|#.#|.#.",
+    "V": "#.#|#.#|#.#|#.#|#.#|.#.",
+    # with accent: 8 rows, two of them above the other letters
+    "Á": "..#|.#.|...|.#.|#.#|###|#.#|#.#", "Ó": "..#|.#.|...|.#.|#.#|#.#|#.#|.#.",
 }
 
 
@@ -137,12 +140,13 @@ def draw_crown(img: list[list[int]], text: str) -> None:
         for x in range(100, 140):
             # nothing darker than orange, or the black text is lost
             img[y][x] = max(243, above.get(x + (y - 22) * 2 // 3, 243))
-    rows = [""] * 6
+    rows = [""] * 8
     for ch in text:
         glyph = TINY[ch].split("|") if ch != " " else ["."] * 6
+        glyph = ["." * len(glyph[0])] * (8 - len(glyph)) + glyph
         rows = [r + g + "." for r, g in zip(rows, glyph)]
     left = 121 - len(rows[0]) // 2
     for y, row in enumerate(rows):
         for x, c in enumerate(row):
             if c == "#":
-                img[25 + y][left + x] = BLACK
+                img[23 + y][left + x] = BLACK

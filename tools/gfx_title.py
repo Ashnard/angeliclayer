@@ -20,6 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import lang  # noqa: E402
 import logo  # noqa: E402
 import nsarchive  # noqa: E402
 
@@ -37,7 +38,7 @@ P_FOOT_FILL = 239     # dark grey (ramp 233..239 is white -> dark)
 
 def load_strings() -> dict[str, str]:
     out = {}
-    with open(STRINGS, encoding="utf-8", newline="") as f:
+    with open(lang.text_file(STRINGS), encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             if row.get("id"):
                 out[row["id"]] = row["text"]
@@ -65,6 +66,33 @@ def text_mask(text: str, font_path: Path, size: int) -> list[list[bool]]:
     px = im.load()
     x0, y0, x1, y1 = bb
     return [[px[x, y] > 128 for x in range(x0, x1)] for y in range(y0, y1)]
+
+
+def squeeze(mask: list[list[bool]], width: int, height: int) -> list[list[bool]]:
+    """Fit a mask that is a little too big (Spanish accents and longer words).
+
+    Rows: drop the inked row most like the one above it. Columns: take one from the widest gap between words.
+    """
+    mask = [list(r) for r in mask]
+    while len(mask) > height:
+        drop = min((y for y in range(1, len(mask)) if any(mask[y]) and any(mask[y - 1])),
+                   key=lambda y: sum(a != b for a, b in zip(mask[y], mask[y - 1])))
+        del mask[drop]
+    while len(mask[0]) > width:
+        gaps, start = [], None
+        for x in range(len(mask[0])):
+            if any(r[x] for r in mask):
+                if start is not None:
+                    gaps.append((x - start, start))
+                start = None
+            elif start is None:
+                start = x
+        size, at = max(gaps)
+        if size < 3:
+            break  # the caller reports it
+        for r in mask:
+            del r[at]
+    return mask
 
 
 def dilate(mask: list[list[bool]], r: int = 1) -> list[list[bool]]:
@@ -111,7 +139,7 @@ def menu_sprite(text: str, width_px: int, dark_idx: int) -> list[list[int]]:
 
     Original look: blue fill with a white outer line and dark inner outline.
     """
-    g = text_mask(text, FONT_15, 18)
+    g = squeeze(text_mask(text, FONT_15, 18), width_px - 4, 12)
     gh, gw = len(g), len(g[0])
     total_w, total_h = gw + 4, gh + 4
     if total_w > width_px:
@@ -144,7 +172,7 @@ def menu_sprite(text: str, width_px: int, dark_idx: int) -> list[list[int]]:
 
 def subtitle_sprite(text: str, width_px: int) -> list[list[int]]:
     """16 px high subtitle sprite using palette bank 0 (white -> blue gradient, dark navy outline)."""
-    g = text_mask(text, FONT_15, 16)
+    g = squeeze(text_mask(text, FONT_15, 16), width_px - 2, 14)
     gh, gw = len(g), len(g[0])
     total_w, total_h = gw + 2, gh + 2
     if total_w > width_px:
@@ -269,6 +297,8 @@ def build_title_sp(rom: bytes, strings: dict[str, str]) -> tuple[bytes, bytes, d
         elif kind == "blank":
             objs, widths = [], []
         else:
+            if kind == "menu" and lang.spanish():  # longer words get a wider frame, in whole 16 px objects
+                width_px = max(width_px, (len(text_mask(text, FONT_15, 18)[0]) + 4 + 15) & ~15)
             objs, widths = make_frame(text, width_px, kind, dark)
         built[fr] = (objs, widths, pal, templ)
 

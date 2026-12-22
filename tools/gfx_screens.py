@@ -17,7 +17,9 @@ from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import accents  # noqa: E402
 import gfx_title  # noqa: E402
+import lang  # noqa: E402
 import logo  # noqa: E402
 import nsarchive  # noqa: E402
 import vwf  # noqa: E402
@@ -32,7 +34,7 @@ Canvas = list[list[int]]
 
 def load_lines() -> dict[str, list[tuple[str, int, str]]]:
     out: dict[str, list[tuple[str, int, str]]] = {}
-    with open(STRINGS, encoding="utf-8", newline="") as f:
+    with open(lang.text_file(STRINGS), encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             out.setdefault(r["screen"], []).append((r["x"], int(r["y"]), r["text"]))
     return out
@@ -104,7 +106,7 @@ SPACE = 4
 
 class Font:
     def __init__(self, rom: bytes):
-        self.rom = rom
+        self.rom = accents.add(rom, vwf.CHART, vwf.FONT_BANK) if lang.spanish() else rom
         self.chart = struct.unpack_from("<1024H", rom, vwf.CHART)
 
     def glyph(self, ch: str) -> tuple[set[tuple[int, int]], int]:
@@ -112,7 +114,8 @@ class Font:
         if ch in EXTRA:
             rows = EXTRA[ch].split("|")
             return {(x, y) for y, r in enumerate(rows) for x, c in enumerate(r) if c == "#"}, len(rows[0])
-        code = int.from_bytes(chr(ord(ch) + 0xFEE0).encode("cp932"), "little")
+        cell = accents.KANJI[ch] if lang.spanish() and ch in accents.KANJI else chr(ord(ch) + 0xFEE0)
+        code = int.from_bytes(cell.encode("cp932"), "little")
         i = self.chart.index(code)
         at = vwf.FONT_BANK + i // 32 * 0x800 + i % 32 * 32
         ink = set()

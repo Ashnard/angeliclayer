@@ -18,6 +18,9 @@ from __future__ import annotations
 
 import re
 
+import accents
+import lang
+
 ROM_TOKEN = re.compile(r"%([^\s%\x00-\x1f\x7f-\uffff]+)")
 SCRIPT_TOKEN = re.compile(r"\[([^\s\[\]]+)\]")
 ASCII_PRINT = range(0x20, 0x7F)
@@ -87,6 +90,8 @@ def _convert_plain(plain: str, state: dict) -> str:
             state["quote"] = not state["quote"]
         elif 0x21 <= ord(ch) <= 0x7E:
             out.append(chr(0xFF01 + ord(ch) - 0x21))
+        elif lang.spanish() and ch in accents.KANJI:
+            out.append(accents.KANJI[ch])  # accents.add draws the letter in this kanji's slot
         else:
             out.append(ch)
     return "".join(out)
@@ -108,9 +113,10 @@ def encode_jp_rom(rom_text: str) -> bytes:
 
 
 def page_problem(en: str) -> str | None:
-    """Static check on a script English page: only safe ASCII display characters and [tokens]."""
+    """Static check on a translated page: only safe ASCII display characters (plus accents in Spanish) and [tokens]."""
     plain = SCRIPT_TOKEN.sub("", en)
-    bad = sorted({c for c in plain if not (0x20 <= ord(c) <= 0x7E or c == HEART)})
+    extra = {HEART, *(accents.KANJI if lang.spanish() else ())}
+    bad = sorted({c for c in plain if not (0x20 <= ord(c) <= 0x7E or c in extra)})
     if bad:
         return f"non-ASCII characters {bad!r} (write plain ASCII; the build makes it full-width)"
     if "[" in plain or "]" in plain:

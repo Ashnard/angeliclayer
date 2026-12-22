@@ -23,6 +23,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import accents  # noqa: E402
+import lang  # noqa: E402
+
 ROM = ROOT / "rom" / "angeliclayer.gba"
 HOOK_ADDR = 0x0820B338
 MINX_ADDR = 0x0820B938
@@ -56,8 +60,20 @@ def add_apostrophe(rom: bytes) -> bytes:
     return bytes(out)
 
 
+def add_letters(rom: bytes) -> bytes:
+    """The game font with every letter this language adds."""
+    rom = add_apostrophe(rom)
+    return accents.add(rom, CHART, FONT_BANK) if lang.spanish() else rom
+
+
+# The dialogue loop also starts a new line after 22 letters (cmp r0, #0x16). Spanish lines are fitted by their pixel
+# width (tools/spanish.py) and can hold more narrow letters, so that build raises the count out of the way.
+LINE_CELLS = 0x12E9A
+
+
 def build_tables(rom: bytes):
     vals = struct.unpack_from("<512H", rom, CHART)
+    letters = accents.codes() if lang.spanish() else set()
     minx_t = bytearray(512)
     maxx_t = bytearray(512)
     adv_t = bytearray(512)
@@ -75,7 +91,7 @@ def build_tables(rom: bytes):
                 if (b >> (4 * (x & 1))) & 0xF:
                     xs.append(x)
         swapped = ((code & 0xFF) << 8) | (code >> 8)
-        if 0x8140 <= swapped <= 0x829A:
+        if 0x8140 <= swapped <= 0x829A or swapped in letters:
             if not xs:
                 minx, maxx, adv = 0, 0, 4
             else:
@@ -367,7 +383,7 @@ def apply(rom: bytes) -> bytes:
         raise ValueError("unexpected ROM size")
     if any(rom[HOOK_ADDR - 0x08000000:HOOK_ADDR - 0x08000000 + 0x1000]):
         raise ValueError("VWF code cave is not zero")
-    rom = add_apostrophe(rom)
+    rom = add_letters(rom)
     minx_t, maxx_t, adv_t = build_tables(rom)
     code = hook_code()
     if len(code) > MINX_ADDR - HOOK_ADDR:
@@ -383,6 +399,10 @@ def apply(rom: bytes) -> bytes:
     hi = 0xF000 | ((offset >> 11) & 0x7FF)
     lo = 0xF800 | (offset & 0x7FF)
     struct.pack_into("<HH", out, CALL_SITE, hi, lo)
+    if lang.spanish():
+        if out[LINE_CELLS:LINE_CELLS + 2] != b"\x16\x28":
+            raise ValueError("unexpected line length code")
+        out[LINE_CELLS] = 0x60
     return bytes(out)
 
 

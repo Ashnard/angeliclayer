@@ -4,6 +4,7 @@
     python -X utf8 build.py --identity   # unpack+repack with no edits -> build/identity.gba (must equal the ROM)
     python -X utf8 build.py --proof      # one English page -> build/proof.gba
     python -X utf8 build.py --qol        # full build, plus build/angeliclayer_en_qol.gba with tools/qol.py applied
+    python -X utf8 build.py --lang es    # Latin American Spanish, script/es/ -> build/angeliclayer_es.gba (--qol works too)
 
 Checks the dump against rom.sha1 first. Units whose English fits the original byte budget stay in place (zero-padded);
 longer ones are appended in free space (0x5FC018+) and every u32 pointer to the old address is rewritten.
@@ -23,6 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import textcodec as tc  # noqa: E402
+import lang  # noqa: E402
 import check_rom  # noqa: E402
 import nsarchive  # noqa: E402
 import vwf  # noqa: E402
@@ -59,6 +61,13 @@ def load_pages() -> dict[str, list[dict]]:
     with open(SCRIPT, encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             units.setdefault(row["unit"], []).append(row)
+    if lang.spanish():
+        with open(lang.text_file(SCRIPT), encoding="utf-8", newline="") as f:
+            spanish = {r["id"]: r["es"] for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
+        for row in (r for rows in units.values() for r in rows):
+            row["en"] = spanish.pop(row["id"], "")  # a missing page counts as untranslated
+        if spanish:
+            sys.exit(f"{lang.text_file(SCRIPT)}: unknown pages {sorted(spanish)[:5]}")
     return units
 
 
@@ -71,7 +80,11 @@ def main(argv=None) -> int:
     mode.add_argument("--qol", action="store_true",
                       help="also write <output>_qol.gba: faster battle menus and fades, smooth walking, hold B to run")
     ap.add_argument("--out", type=Path, help="output ROM path")
+    ap.add_argument("--lang", choices=("en", "es"), default="en", help="es: Latin American Spanish, from script/es/")
     a = ap.parse_args(argv)
+    lang.LANG = a.lang
+    if a.proof and lang.spanish():
+        ap.error("--proof is English only")
 
     check_rom.check()
     orig = ROM.read_bytes()
@@ -87,7 +100,7 @@ def main(argv=None) -> int:
     elif a.proof:
         out_path = BUILD / "proof.gba"
     else:
-        out_path = OUT
+        out_path = OUT.with_name("angeliclayer_es.gba") if lang.spanish() else OUT
     JP_DISPLAY = re.compile(r"[\u3001-\u30ff\u3400-\u9fff\uff01-\uff60]")
 
     # discover units from the original ROM
@@ -207,8 +220,9 @@ def main(argv=None) -> int:
         pack = ", ".join(f"{k}:{v[0]}/{v[1]}" for k, v in sorted(gfx_stats.items()))
         print(f"graphics: {pack}")
     out_path.write_bytes(d)
-    (BUILD / "layout.json").write_text(json.dumps(layout, indent=1) + "\n", encoding="utf-8")
-    (BUILD / "strings.tsv").write_text("\n".join(strings) + "\n", encoding="utf-8", newline="\n")
+    tag = "_es" if lang.spanish() else ""
+    (BUILD / f"layout{tag}.json").write_text(json.dumps(layout, indent=1) + "\n", encoding="utf-8")
+    (BUILD / f"strings{tag}.tsv").write_text("\n".join(strings) + "\n", encoding="utf-8", newline="\n")
     print(f"built {out_path.relative_to(ROOT)}: {inplace} in place, {relocations} relocated, {missing_en} pages untranslated")
     if a.qol:
         qol_path = out_path.with_name(out_path.stem + "_qol.gba")

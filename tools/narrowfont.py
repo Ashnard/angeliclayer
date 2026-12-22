@@ -5,6 +5,8 @@ lower case rows 7..12, descenders rows 13..14. Each glyph is up to 11 rows from 
 tools/menutext.py packs these as 4bpp rows; a character missing here keeps its normal glyph.
 """
 
+import lang
+
 SPACE = 3  # advance of a space in narrow text
 TOP = 4  # cell row of a glyph's first row
 INK = 3  # palette nibble the game font uses for solid ink
@@ -80,9 +82,33 @@ GLYPHS = {
 }
 
 
+SPANISH = {
+    "á": "..#./.#..//.##./...#/.###/#..#/#..#/.###",
+    "é": "..#./.#..//.##./#..#/####/#.../#..#/.##.",
+    "í": ".#/#.//#/#/#/#/#/#",
+    "ó": "..#./.#..//.##./#..#/#..#/#..#/#..#/.##.",
+    "ú": "..#./.#..//#..#/#..#/#..#/#..#/#..#/.###",
+    "ü": ".#.#///#..#/#..#/#..#/#..#/#..#/.###",
+    "ñ": ".#.#/#.#.//###./#..#/#..#/#..#/#..#/#..#",
+    "¿": "..#.//..#./..#./.#../#.../#.../#..#/.##.",
+    "¡": "#//#/#/#/#/#/#/#",
+    "Á": "..#//.##./#..#/#..#/####/#..#/#..#/#..#",
+    "É": "..#//####/#.../#.../###./#.../#.../####",
+    "Í": "..#//###/.#./.#./.#./.#./.#./###",
+    "Ó": "..#//.##./#..#/#..#/#..#/#..#/#..#/.##.",
+    "Ú": "..#//#..#/#..#/#..#/#..#/#..#/#..#/.##.",
+    "Ñ": ".##//#..#/##.#/##.#/#.##/#.##/#..#/#..#",
+}
+
+
+def glyphs() -> dict[str, str]:
+    """The narrow letters of the language being built."""
+    return GLYPHS | SPANISH if lang.spanish() else GLYPHS
+
+
 def bitmap(ch: str) -> list[str]:
     """Rows of one glyph from TOP, right-padded to equal width."""
-    rows = GLYPHS[ch].split("/")
+    rows = glyphs()[ch].split("/")
     width = max(map(len, rows))
     return [r.ljust(width, ".") for r in rows]
 

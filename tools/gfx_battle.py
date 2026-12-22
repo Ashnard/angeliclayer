@@ -16,6 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import lang  # noqa: E402
 import nsarchive  # noqa: E402
 
 ROM = ROOT / "rom" / "angeliclayer.gba"
@@ -58,11 +59,16 @@ GLYPHS = {
     "3": ".######.|########|##...###|.....###|..#####.|..#####.|.....###|.....###|##...###|########|.######.",
     "!": "###|###|###|###|###|###|##.|##.|...|##.|##.",
     "…": "........|........|........|........|........|........|........|........|........|##.##.##|##.##.##",
+    # Spanish: accented capitals are shorter, so that the accent fits the 16 px objects
+    "J": "...#####|...#####|.....###|.....###|.....###|.....###|.....###|###..###|########|.######.|..####..",
+    "Í": ".##|##.|...|###|###|###|###|###|###|###|###",
+    "Ó": "....##..|...##...|........|..####..|.######.|###..###|###..###|###..###|###..###|.######.|..####..",
+    "¡": ".##|.##|...|.##|.##|###|###|###|###|###|###",
 }
 
 
 def load_strings() -> dict[str, str]:
-    with open(STRINGS, encoding="utf-8", newline="") as f:
+    with open(lang.text_file(STRINGS), encoding="utf-8", newline="") as f:
         return {r["id"]: r["text"] for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)}
 
 
