@@ -53,8 +53,7 @@ NAME_FUNCS = ((0x116B8, 0x083A20B4), (0x11718, 0x083A1EBC))
 SHOP_NAME_N = 0xE872  # length operand of the shop list copy at 0xE874
 # The battle module list is first drawn by a third hand copy (row, module), cut at 12 characters; scrolling uses the
 # hooked routine at 0xD120 (row, first tile, module). BATTLE_JUMP sends the first one there too: movs r2, r1;
-# movs r1, #0xc0; lsls r1, r1, #2 (tile 0x300, as before); b 0xd120. Only in the Spanish build so far: the published
-# English ROM still has the cut.
+# movs r1, #0xc0; lsls r1, r1, #2 (tile 0x300, as before); b 0xd120.
 BATTLE_LIST = 0xD0B0
 BATTLE_JUMP = struct.pack("<4H", 0x1C0A, 0x21C0, 0x0089, 0xE033)
 
@@ -700,10 +699,9 @@ def apply(rom: bytes) -> bytes:
             raise ValueError(f"unexpected list-name routine at 0x{at:x}")
         code = name_func(at, table)
         out[at:at + len(code)] = code
-    if lang.spanish():
-        if out[BATTLE_LIST:BATTLE_LIST + 8] != bytes.fromhex("30b588b0051c6a46"):
-            raise ValueError("unexpected battle list code")
-        out[BATTLE_LIST:BATTLE_LIST + 8] = BATTLE_JUMP
+    if out[BATTLE_LIST:BATTLE_LIST + 8] != bytes.fromhex("30b588b0051c6a46"):
+        raise ValueError("unexpected battle list code")
+    out[BATTLE_LIST:BATTLE_LIST + 8] = BATTLE_JUMP
     return bytes(out)
 
 

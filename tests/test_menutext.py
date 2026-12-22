@@ -83,7 +83,7 @@ class MenuText(unittest.TestCase):
 
     def test_only_expected_bytes_change(self):
         base, cave = vwf.apply(ROM), range(menutext.HOOK_ADDR - 0x08000000, menutext.CAVE_END - 0x08000000)
-        allowed = {menutext.SHOP_NAME_N}
+        allowed = {menutext.SHOP_NAME_N, *range(menutext.BATTLE_LIST, menutext.BATTLE_LIST + 8)}
         for at in menutext.REF_SITES + tuple(s for _, sites in menutext.DRAW_SITES.values() for s in sites):
             allowed.update(range(at, at + 4))
         for at, _ in menutext.NAME_FUNCS:

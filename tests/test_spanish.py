@@ -62,9 +62,10 @@ class Spanish(unittest.TestCase):
         self.assertTrue(gfx_pause.labels())
 
     def test_battle_list_uses_the_hooked_routine(self):
-        out = menutext.apply(vwf.apply(ROM))
         at = menutext.BATTLE_LIST
-        self.assertEqual(out[at:at + 8], menutext.BATTLE_JUMP)
+        for lang.LANG in ("en", "es"):
+            out = menutext.apply(vwf.apply(ROM))
+            self.assertEqual(out[at:at + 8], menutext.BATTLE_JUMP, lang.LANG)
         branch = struct.unpack_from("<H", out, at + 6)[0]
         self.assertEqual(branch >> 11, 0b11100)
         self.assertEqual(at + 6 + 4 + (branch & 0x3FF) * 2, 0xD120)
@@ -77,8 +78,6 @@ class Spanish(unittest.TestCase):
         self.assertNotEqual(menutext.apply(vwf.apply(ROM)), before)
         lang.LANG = "en"
         self.assertEqual(menutext.apply(vwf.apply(ROM)), before)
-        at = menutext.BATTLE_LIST
-        self.assertEqual(before[at:at + 8], ROM[at:at + 8])
 
 
 if __name__ == "__main__":
