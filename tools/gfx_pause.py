@@ -153,6 +153,9 @@ CONFIRM_BANKS = [
     ("al_kansp.acg", 193, 225),
     ("al_namsp.acg", 169, 201),
 ]
+# (map, row, draw_x, clear_x0, clear_x1, max_x, text): spare map rows holding only the top 8 px of a label.
+# Until Misaki has an Angel, the pause menu starts at "Save" and the game takes its top row from fld_win row 8.
+HALF_EDITS = [("fld_win", 8, 16, 15, 40, 45, "Save")]
 CONFIRM_TEXT = "Is this OK?"
 # The same box is also an OBJ sprite in the matching .fnt tile sheet: the
 # frame stores 11x2 cells as 16px-high strips (top row then bottom row per
@@ -227,11 +230,13 @@ class Screen:
     def cell_at(self, x: int, y: int) -> Cell:
         return self.cells[y // 8][x // 8]
 
-    def edit(self, r: int, x0: int, cx0: int, cx1: int, max_x: int, text: str, compact: bool):
+    def edit(self, r: int, x0: int, cx0: int, cx1: int, max_x: int, text: str, compact: bool,
+             half: bool = False):
+        """Replace one label; half: only its top 8 px, which is all that map row r shows."""
         rows, width = pixelfont.text_bitmap(text, compact)
         if x0 + width > max_x:
             raise ValueError(f"{self.name}: {text!r} width {width} exceeds {max_x - x0} (x0={x0})")
-        y_band0, y_band1 = r * 8 + 3, r * 8 + 12
+        y_band0, y_band1 = r * 8 + 3, r * 8 + (7 if half else 12)
         # detect background and ink indices from the old glyph
         counts = Counter()
         for y in range(y_band0, y_band1 + 1):
@@ -258,6 +263,8 @@ class Screen:
                 if not bit:
                     continue
                 gx, gy = x0 + xx, top + yy
+                if half and gy > y_band1:
+                    continue
                 cell = self.cell_at(gx, gy)
                 if cell.dynamic:
                     raise ValueError(f"{self.name}: {text!r} draws into dynamic cell at x={gx},y={gy}")
@@ -307,6 +314,9 @@ def build(rom: bytes, verbose: bool = True):
             width, ink, bg = maps[m].edit(r, x0, cx0, cx1, max_x, text, compact)
             if verbose:
                 print(f"{m:9s} r{r:<2d} x{x0:<3d} {width:3d}px ink{ink} bg{bg}  {text!r}")
+        for (m, r, x0, cx0, cx1, max_x, text) in HALF_EDITS:
+            if m in maps:
+                maps[m].edit(r, x0, cx0, cx1, max_x, text, False, half=True)
         # Keep the original tile bank intact.  Unchanged cells keep their original
         # entries (including dynamic placeholder cells >= dynamic_min).  Changed
         # cells reuse an original tile with identical pixels, or take a free id.

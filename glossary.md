@@ -3,7 +3,10 @@
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: dropped. Name order: Western (given name first).
+- Honorifics (D12): kept exactly where the Japanese has one on a name: -chan, -san, -kun, -sama ("Icchan-san",
+  "Misaki Suzuhara-san"). A name without one in the Japanese gets none. In a pause, the honorific follows it
+  ("Tamayo... -chan?"). せんぱい is senpai. Family words and job titles stay English (Mom, Sis, Aunt Shoko, Chief Mihara,
+  "number 15"), and so do おきゃくさま and みなさん. Name order: Western (given name first).
 - Romanisation source: official English spellings (anime/manga); Hepburn where no official spelling exists.
 - Credits: English.
 - Register / flavour: keep the anime's light, energetic tone. Sound effects: italic emphasis, e.g. *Slam!*.
@@ -14,9 +17,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   characters yourself.
 - **Punctuation that works automatically:** `. ! ? : ; ( ) - / & # * + < = > @ ~` and `,` (build maps `,` to
   the Japanese comma glyph); `"` pairs become `「...」` automatically. Use `...` for ellipses (each dot is one cell).
-- **Forbidden characters (build rejects them):** apostrophe `'` (write full forms: DO NOT, I AM, IT IS, CANNOT;
-  avoid possessives with 's — rephrase "the Angel of Misaki" or "Misaki's" is not allowed), `$` (write DOLLARS),
-  `%` (write PERCENT), `_ ^ ` | \ [ ] { }`.
+- **Apostrophe `'`:** allowed since D11 (the build adds the glyph to the font). Characters speak with contractions
+  (I'm, don't, let's, it's) and possessives (Misaki's Angel); keep the full form at the end of a sentence ("yes, she
+  is"), before a pause ("I am...") and where a character is being stiff or emphatic on purpose.
+- **Heart `♥`:** the one non-ASCII character allowed; the build writes the game's own heart glyph for it.
+- **Forbidden characters (build rejects them):** `$` (write DOLLARS), `%` (write PERCENT), `_ ^ ` | \ [ ] { }`.
 - Keep every `[token]` control code (e.g. `[n]`, `[f1]`, `[wt20]`, `[s$6e]`) exactly as present; only `[n]` line
   breaks may be added or moved freely. Do not reorder the other tokens.
 - Line budget: `max` column is the safe character count per line (22 for story pages at present). Use `[n]` to wrap
@@ -27,14 +32,15 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 鈴原みさき / みさき | Misaki Suzuhara / Misaki | | main character, 12-year-old | Misaki-chan, Suzuhara-san |
+| 鈴原みさき / みさき | Misaki Suzuhara / Misaki | | main character, 12-year-old | |
 | 三原一郎 / いっちゃん | Ichiro Mihara / Icchan | | eccentric creator of Angelic Layer | I-chan, Itchan |
 | 小林虎太郎 / 虎太郎 | Kotaro Kobayashi / Kotaro | | Misaki's classmate and friend | Tora |
-| 小林鳩子 / 鳩子 | Hatoko Kobayashi / Hatoko | | Kotaro's younger sister | Hatoko-chan |
-| 木崎珠代 / 珠代 | Tamayo Kizaki / Tamayo | | Misaki's friend | Tamayo-chan |
+| 小林鳩子 / 鳩子 | Hatoko Kobayashi / Hatoko | | Kotaro's younger sister | |
+| 木崎珠代 / 珠代 | Tamayo Kizaki / Tamayo | | Misaki's friend | |
 | 浅見祥子 / 祥子 | Shoko Asami / Shoko | | Misaki's aunt, newscaster | Shouko, Sachiko |
 | 三原王二郎 / 王二郎 | Ojiro Mihara / Ojiro | | Icchan's brother / rival | Ohjiro |
-| ヒカル | Hikaru | | Misaki's Angel | Hikaru-chan |
+| ヒカル | Hikaru | | Misaki's Angel | |
+| ヒカルちゃん | Hikaru-chan / Hikaru | | Hikaru-chan only from the receptionist; elsewhere it is ヒカル + ちゃんと ("properly") | |
 | 鈴鹿 | Suzuka | | Angel | |
 | マオ | Mao | | Angel | |
 | エンジェル | Angel | | fighting doll | |
@@ -92,7 +98,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | マイエンジェルモード | My Angel Mode | | game mode | |
 | 氷川優子 | Yuko Hikawa | | character | |
 | 高速の鈴鹿 | Flash Suzuka | | Suzuka move/epithet | |
-| 岬 / 岬了 | Ryo Misaki / Ryo / Misaki / RYO | | character, surname Misaki (not Misaki Suzuhara), speaker tag RYO | |
+| 岬 / 岬了 | Ryo Misaki / Ryo / Misaki / RYO | | character, surname Misaki (not Misaki Suzuhara), speaker tag RYO; 岬くん = Misaki-kun, 岬さん = Misaki-san (sharing Misaki's name is the joke) | |
 | にょろ | Nyoro | | Icchan's chant/sound | |
 | ピッフルプリンセス | Piffle Princess | | store/venue | |
 | 藤森 | Fujimori | | character | |
@@ -163,6 +169,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | マジックガード | Magic Guard | | Wizard's move | |
 | レッグロックスロー | Leg Lock Throw | | move (CTR Leg Lock Throw) | |
 | バックてん | Backflip | | move and tutorial term | Back Turn |
+| バックフリップ | Back Toss | | throws the enemy behind you; not the backflip move above | Back Flip |
 | むごんのふくじゅう | Silent Obedience | | move | Silent Revenge |
 
 ## Decisions from earlier batches

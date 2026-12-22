@@ -43,7 +43,7 @@ TOKEN = re.compile(r"\[[^\[\]\s]+\]")  # control codes and placeholders; must su
 FREE = {"[n]"}  # layout codes the English may place freely
 VARIABLE = r"\[(?:s|v|f|af?)\$?[0-9a-fA-F]+\]"  # a name/number the game draws (speaker/face etc.)
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text (excluded units only)
-HONORIFICS = {}  # honorifics dropped per decision D1
+HONORIFICS = {"ちゃん": "-chan", "さん": "-san", "くん": "-kun", "さま": "-sama"}  # kept per decision D12
 NEWLINE = "[n]"  # how the script writes a line break inside en
 PADS = set()  # codes that draw a blank cell: none
 WIDTH_UNIT = "chars"  # full-width cells; English is converted to full-width cp932 by the build
@@ -240,7 +240,8 @@ def problems(entry, en, terms):
     plain = TOKEN.sub("", en)
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
-    if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)}):
+    # the build writes the heart as the infinity sign, which this game's font draws as a heart
+    if bad := sorted({c for c in plain if not encodable(c) and c not in "\n\u2665" and not JAPANESE.match(c)}):
         out.append(f"unencodable characters {bad}")
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job

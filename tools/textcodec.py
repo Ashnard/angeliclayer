@@ -11,7 +11,8 @@ Shared by tools/extract.py, build.py and the tests. Verified on hardware via wor
 - Several full-width punctuation forms map to wrong/blank tiles in this font (verified by screenshots):
   " ' , $ % [ ] { } ^ _ ` | \\ are unsafe. Safe ASCII punctuation: ! # & ( ) * + - . / : ; < = > ? @ ~
   Build mapping: comma -> Japanese comma (U+3001), double quote toggles corner brackets 「 」, space -> U+3000,
-  other ASCII printable -> U+FF01..U+FF5E full-width forms. Apostrophe, dollar and percent are rejected.
+  apostrophe -> U+2019 (its glyph is added by vwf.add_apostrophe), heart (U+2665) -> the infinity sign, which this
+  font draws as a heart, other ASCII printable -> U+FF01..U+FF5E full-width forms. Dollar and percent are rejected.
 """
 from __future__ import annotations
 
@@ -20,7 +21,8 @@ import re
 ROM_TOKEN = re.compile(r"%([^\s%\x00-\x1f\x7f-\uffff]+)")
 SCRIPT_TOKEN = re.compile(r"\[([^\s\[\]]+)\]")
 ASCII_PRINT = range(0x20, 0x7F)
-UNSAFE = set("'$%\\^_`{|}")  # rejected by page_problem (their full-width forms draw wrong/blank tiles)
+HEART = "\u2665"  # the one non-ASCII character English may use
+UNSAFE = set("$%\\^_`{|}")  # rejected by page_problem (their full-width forms draw wrong/blank tiles)
 SAFE_PUNCT = set("!#&()*+-./:;<=>?@~")  # verified drawing correctly; letters/digits/space handled separately
 
 
@@ -76,6 +78,10 @@ def _convert_plain(plain: str, state: dict) -> str:
             out.append("\u3000")
         elif ch == ",":
             out.append("\u3001")
+        elif ch == "'":
+            out.append("\u2019")  # glyph added by vwf.add_apostrophe
+        elif ch == HEART:
+            out.append("\u221e")  # the game font draws a heart for the infinity sign
         elif ch == '"':
             out.append("\u300d" if state["quote"] else "\u300c")
             state["quote"] = not state["quote"]
@@ -104,14 +110,14 @@ def encode_jp_rom(rom_text: str) -> bytes:
 def page_problem(en: str) -> str | None:
     """Static check on a script English page: only safe ASCII display characters and [tokens]."""
     plain = SCRIPT_TOKEN.sub("", en)
-    bad = sorted({c for c in plain if not (0x20 <= ord(c) <= 0x7E)})
+    bad = sorted({c for c in plain if not (0x20 <= ord(c) <= 0x7E or c == HEART)})
     if bad:
         return f"non-ASCII characters {bad!r} (write plain ASCII; the build makes it full-width)"
     if "[" in plain or "]" in plain:
         return "stray [ or ] in English (only [token] control codes may use brackets)"
     unsafe = sorted({c for c in plain if c in UNSAFE})
     if unsafe:
-        return f"unsafe characters {unsafe} draw wrong/blank in this font (apostrophe: write full forms like DO NOT; $/%=DOLLARS/PERCENT)"
+        return f"unsafe characters {unsafe} draw wrong/blank in this font ($/%: write DOLLARS/PERCENT)"
     if plain.count('"') % 2:
         return "unbalanced double quote"
     return None

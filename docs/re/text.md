@@ -71,9 +71,11 @@ encoding.
     and punctuation `! # & ( ) * + - . / : ; < = > ? @ ~` (full-width forms).
   - **Broken/blank for full-width ASCII forms:** `" ' , $ % [ ] { } ^ _ ` | \` (map to missing/wrong glyph tiles).
   - Safe substitutes chosen in `tools/textcodec.py`: `,` -> `、` (U+3001), `"` toggles `「`/`」`, and
-    apostrophe/dollar/percent are rejected by the lint (write full forms: DO NOT, DOLLARS, PERCENT).
-- The build validates every English page (`textcodec.page_problem`): ASCII only, no unsafe punctuation, balanced
-  double quotes.
+    dollar/percent are rejected by the lint (write DOLLARS, PERCENT).
+  - Apostrophe -> U+2019 (cp932 0x8166), which the original font lacks: `vwf.add_apostrophe` adds it (see `font.md`).
+  - Heart: the font draws U+221E (∞) as a heart. The script writes `♥` and the build converts it.
+- The build validates every English page (`textcodec.page_problem`): ASCII (plus `♥`) only, no unsafe punctuation,
+  balanced double quotes.
 - A `tbl/` table mapping cp932 bytes to characters can be generated; `jp_left.py --sjis` works on the Japanese ROM
   without a table.
 

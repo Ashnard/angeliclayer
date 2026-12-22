@@ -49,6 +49,15 @@ class PauseGfx(unittest.TestCase):
         self.assertEqual(self.mods["al_kanri.acg"][896 * 32:], self.orig_acg("al_kanri.acg")[896 * 32:])
         self.assertEqual(self.mods["fld_win.acg"][192 * 32:], self.orig_acg("fld_win.acg")[192 * 32:])
 
+    def test_menu_without_angel_starts_with_save(self):
+        """Map row 8 is the menu's top row until Misaki has an Angel: the top of "Save", as in row 2."""
+        asc, acg = self.mods["fld_win.asc"], self.mods["fld_win.acg"]
+
+        def row(r):
+            tiles = [acg[(e & 0x3FF) * 32:][:32] for (e,) in struct.iter_unpack("<H", asc[(r * 32 + 2) * 2:][:6])]
+            return [t[y * 4:y * 4 + 4] for y in range(3, 8) for t in tiles]
+        self.assertEqual(row(8), row(2))
+
     def orig_acg(self, name):
         return gfx_pause.get_block(self.rom, name)
 

@@ -19,5 +19,5 @@ Examples:
 - `みさき：ふー、とうちゃくした・・・` -> `MISAKI: Phew... I arrived...`
 - `いっちゃん：見とれとる場合やないで！` -> `ICCHAN: No time to stare!`
 
-Rules: script English is plain ASCII, no apostrophes/contractions (write DO NOT, I AM, IT IS, CANNOT), no `$`/`%`,
+Rules: script English is plain ASCII with natural contractions (I'm, don't, let's), no `$`/`%`,
 lines ≤ 22 characters (until the width gate is measured more precisely), `[n]` for line breaks.

@@ -14,6 +14,7 @@ For each glyph call (xcell, ycell, code):
   on a 3-line page, fitting inside the box interior without touching either border.
 - advance pen_x by the table's advance
 Other callers of 0x08012C80 (menus etc.) are untouched.
+add_apostrophe() also gives the font an apostrophe, in the slot of a kanji that no text uses.
 """
 from __future__ import annotations
 
@@ -34,6 +35,25 @@ STATE = 0x0203F500  # between the 0x200-byte palette backup at 0x0203F200 and th
 MAP_BASE = 0x03003EF0
 VRAM_PTR = 0x03000D38
 LOOKUP = 0x08012D50
+
+
+# The original font has no apostrophe. The slot of a kanji that no text uses gets one.
+APOSTROPHE = 0x8166  # cp932 right single quote, what textcodec writes for '
+SPARE_KANJI = 0x8C71  # 繋
+APOSTROPHE_ROWS = {4: 0x33, 5: 0x30, 6: 0x03}  # glyph row -> pixels 0 (low nibble) and 1, colour 3
+
+
+def add_apostrophe(rom: bytes) -> bytes:
+    swap = lambda c: (c & 0xFF) << 8 | c >> 8  # noqa: E731  (the chart holds the bytes in text order)
+    chart = struct.unpack_from("<512H", rom, CHART)
+    i = chart.index(swap(SPARE_KANJI))
+    out = bytearray(rom)
+    struct.pack_into("<H", out, CHART + i * 2, swap(APOSTROPHE))
+    at = FONT_BANK + i // 32 * 0x800 + i % 32 * 0x20
+    out[at:at + 32] = out[at + 0x400:at + 0x420] = bytes(32)
+    for y, pixels in APOSTROPHE_ROWS.items():
+        out[at + y * 4] = pixels
+    return bytes(out)
 
 
 def build_tables(rom: bytes):
@@ -347,6 +367,7 @@ def apply(rom: bytes) -> bytes:
         raise ValueError("unexpected ROM size")
     if any(rom[HOOK_ADDR - 0x08000000:HOOK_ADDR - 0x08000000 + 0x1000]):
         raise ValueError("VWF code cave is not zero")
+    rom = add_apostrophe(rom)
     minx_t, maxx_t, adv_t = build_tables(rom)
     code = hook_code()
     if len(code) > MINX_ADDR - HOOK_ADDR:

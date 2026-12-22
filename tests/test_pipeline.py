@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import extract  # noqa: E402
 import nsarchive  # noqa: E402
 import textcodec as tc  # noqa: E402
+import vwf  # noqa: E402
 
 ROM = ROOT / "rom" / "angeliclayer.gba"
 PAGES = ROOT / "script" / "pages.tsv"
@@ -47,9 +48,29 @@ class CodecRoundtrip(unittest.TestCase):
         self.assertIn("ＡＲＲＩＶＥＤ．．．」", dec)
 
     def test_unsafe_chars_rejected(self):
-        for bad in ("IT'S", "5$", "50%", "a_b", "x[y"):
+        for bad in ("5$", "50%", "a_b", "x[y", "caf\u00e9"):
             self.assertIsNotNone(tc.page_problem(bad), bad)
         self.assertIsNotNone(tc.page_problem('[oops'))
+
+    def test_apostrophe_and_heart(self):
+        en = "Don't stop" + tc.HEART
+        self.assertIsNone(tc.page_problem(en))
+        dec = tc.encode_en(en).decode("cp932")
+        self.assertEqual(dec, "\uff24\uff4f\uff4e\u2019\uff54\u3000\uff53\uff54\uff4f\uff50\u221e")
+
+    def test_apostrophe_glyph(self):
+        """The spare kanji's slot becomes the apostrophe; nothing else in the ROM changes, and no text uses the kanji."""
+        spare = vwf.SPARE_KANJI.to_bytes(2, "big").decode("cp932")
+        self.assertFalse([off for off, _, text in self.units if spare in text])
+        new = vwf.add_apostrophe(self.d)
+        chart = [new[vwf.CHART + i * 2:vwf.CHART + i * 2 + 2] for i in range(512)]
+        self.assertEqual(chart.count(vwf.APOSTROPHE.to_bytes(2, "big")), 1)
+        i = chart.index(vwf.APOSTROPHE.to_bytes(2, "big"))
+        top = vwf.FONT_BANK + i // 32 * 0x800 + i % 32 * 0x20
+        allowed = {vwf.CHART + i * 2, vwf.CHART + i * 2 + 1, *range(top, top + 32), *range(top + 0x400, top + 0x420)}
+        self.assertEqual(len(new), len(self.d))
+        self.assertLessEqual({k for k, (a, b) in enumerate(zip(self.d, new)) if a != b}, allowed)
+        self.assertTrue(any(new[top:top + 32]))
 
 
 class ExtractorRoundtrip(unittest.TestCase):

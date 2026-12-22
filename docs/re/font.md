@@ -28,6 +28,9 @@ Exclude this bank from graphics redraws.
   The box's usable text width is ~178 px; 22 full-width cells (the widest Japanese line) is the safe cell budget
   used for `max=22` until boxes.py measures per-group limits in phase 5.
 - Punctuation coverage and the safe substitute mapping are in `text.md` (Charset conversion).
+- The dialogue font's 512 characters are listed at 0x44A8C (cp932, 2 bytes each); glyph `i` is at
+  0x3AA240 + (i / 32) * 0x800 + (i % 32) * 0x20, lower half 0x400 later. A character not in the list cannot be drawn.
+  `vwf.add_apostrophe` replaces 繋 (0x8C71, used by no text) with an apostrophe (0x8166).
 
 ## Metrics (verified from screenshots)
 
