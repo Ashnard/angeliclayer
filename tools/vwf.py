@@ -66,8 +66,8 @@ def add_letters(rom: bytes) -> bytes:
     return accents.add(rom, CHART, FONT_BANK) if lang.spanish() else rom
 
 
-# The dialogue loop also starts a new line after 22 letters (cmp r0, #0x16). Spanish lines are fitted by their pixel
-# width (tools/spanish.py) and can hold more narrow letters, so that build raises the count out of the way.
+# The dialogue loop also starts a new line after 22 letters (cmp r0, #0x16). The script's lines are fitted by their pixel
+# width (tools/english.py, tools/spanish.py) and can hold more narrow letters, so the count is raised out of the way.
 LINE_CELLS = 0x12E9A
 
 
@@ -399,10 +399,9 @@ def apply(rom: bytes) -> bytes:
     hi = 0xF000 | ((offset >> 11) & 0x7FF)
     lo = 0xF800 | (offset & 0x7FF)
     struct.pack_into("<HH", out, CALL_SITE, hi, lo)
-    if lang.spanish():
-        if out[LINE_CELLS:LINE_CELLS + 2] != b"\x16\x28":
-            raise ValueError("unexpected line length code")
-        out[LINE_CELLS] = 0x60
+    if out[LINE_CELLS:LINE_CELLS + 2] != b"\x16\x28":
+        raise ValueError("unexpected line length code")
+    out[LINE_CELLS] = 0x60
     return bytes(out)
 
 

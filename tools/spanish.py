@@ -24,6 +24,7 @@ ROM = ROOT / "rom" / "angeliclayer.gba"
 PAGES = ROOT / "script" / "pages.tsv"
 SPANISH = ROOT / "script" / "es" / "pages.tsv"
 BOX_PX, BOX_LINES = 176, 3
+LAST_PX = 168  # the page arrow covers the end of the third line
 INSTANT_CELLS = 22  # save and settings prompts, which all start with [C], use the original one-cell-per-letter drawing
 FREE = {"n"}
 LONG_TESTS = {"u044fd0_01", "u045104_00"}  # the developers' line-break tests: never shown, longer than the box
@@ -73,7 +74,8 @@ class Fitter:
                 if px > box and start < end - 1:
                     break
                 n, slack, _ = best[start]
-                option = n + 1, slack + max(0, box - px) ** 2, start
+                covered = n == BOX_LINES - 1 and px > LAST_PX
+                option = n + 1, slack + max(0, box - px) ** 2 + covered * 10 ** 6, start
                 if best[end] is None or option < best[end]:
                     best[end] = option
         out, end = [], len(words)

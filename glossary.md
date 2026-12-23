@@ -24,8 +24,11 @@ Binding for the whole script: use these names, terms and style rules everywhere.
 - **Forbidden characters (build rejects them):** `$` (write DOLLARS), `%` (write PERCENT), `_ ^ ` | \ [ ] { }`.
 - Keep every `[token]` control code (e.g. `[n]`, `[f1]`, `[wt20]`, `[s$6e]`) exactly as present; only `[n]` line
   breaks may be added or moved freely. Do not reorder the other tokens.
-- Line budget: `max` column is the safe character count per line (22 for story pages at present). Use `[n]` to wrap
-  long lines into the box's rows (up to 3 lines) rather than shortening names.
+- Line budget: a dialogue line holds 176 pixels, about 28 letters, and a box holds 3 lines; `batches.py check` measures
+  them. Only `[C]` prompts keep the limit of 22 letters. `tools/english.py` breaks the lines: use the space for whole,
+  natural sentences instead of clipping them.
+- Write what the character would say in English, not the Japanese word for word: "Good luck!" or "Go get 'em!" for
+  がんばって, "Let's have a match" for 対戦しよう. Read each line aloud; if nobody would say it, rewrite it.
 - Preserve leading/trailing spaces exactly where the JP shows them (e.g. `[n]　　　　` indentation becomes spaces in
   English, usually 2-6 spaces to align continuation lines).
 
@@ -126,7 +129,7 @@ Binding for the whole script: use these names, terms and style rules everywhere.
 | ダンシングスタート | Dancing Start | | Ringo's battle call | |
 | エンジェリック、ファイト！ / エンジェリック！！ファイト！！ | Angelic Fight!! | | host's battle-start call | |
 | エンジェル、降臨！！ | Angel, descend!! | | standard summon call | |
-| エントリィーー！！　エンジェル！！ | Entryy!! Angel!! | | host's entry call | Entries!! Angels!! |
+| エントリィーー！！　エンジェル！！ | Entryyy!! Angel!! | | host's entry call | Entries!! Angels!! |
 | イーストコーナー / ウエストコーナー | East corner / West corner | | host's corner calls | |
 | 関西大会 | Kansai Tournament | | regional championship | |
 | 関東大会 | Kanto Tournament | | regional championship | |

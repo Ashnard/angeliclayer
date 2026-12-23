@@ -37,6 +37,8 @@ Exclude this bank from graphics redraws.
 - The runtime dialogue font is proportional (~9 px tall), average glyph pitch about 7-8 px; the dialogue box usable
   width is ~178 px. 22 full-width Japanese cells (the widest JP line) is the safe budget used for `max=22` until
   `boxes.py` measures per-group limits in phase 5. (Earlier note claiming 29 monospaced 8 px cells was wrong.)
+- The dialogue loop starts a new line after 22 letters (`cmp r0, #0x16` at file offset 0x12E9A). `tools/vwf.py` raises
+  this so that a line can use the full 176 px; the third line stops at 168 px, where the page arrow is drawn.
 - **VWF (variable width) implemented:** `tools/vwf.py` + `tools/vwf_hook.bin` patch the dialogue renderer call at
   0x08012EE4 (Thumb BL to 0x08012C80) to a Thumb-1 hook at 0x0820B338, state at EWRAM 0x0203F500 (0x0203F200-0x0203F3FF is the
   palette backup that menus, shop and name entry DMA into; the state used to sit inside it). Fullwidth

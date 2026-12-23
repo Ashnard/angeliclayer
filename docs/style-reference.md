@@ -16,8 +16,12 @@ Approved voices and example pairs (seed document; add examples as batches are re
   consistent with the glossary.
 
 Examples:
-- `みさき：ふー、とうちゃくした・・・` -> `MISAKI: Phew... I arrived...`
-- `いっちゃん：見とれとる場合やないで！` -> `ICCHAN: No time to stare!`
+- `みさき：やっぱり王二郎さんは強いです！またファイトして下さい！` ->
+  `MISAKI: You really are strong, Ojiro-san! Please fight me again!`
+- `いっちゃん：まずは名前からや　ヒカルにつけたように新しい天使にも名前をつけるんや` ->
+  `ICCHAN: First, a name! Just like you did with Hikaru, you've got to name your new Angel.`
+- `店員：おきゃくさまのエンジェルカードをはいけんさせていただきます` -> `May I please see your Angel Card?`
 
 Rules: script English is plain ASCII with natural contractions (I'm, don't, let's), no `$`/`%`,
-lines ≤ 22 characters (until the width gate is measured more precisely), `[n]` for line breaks.
+up to 3 lines of 176 pixels (about 28 letters) in a dialogue box, `[n]` for line breaks. Whole, natural sentences
+come first; clipped fragments and word-for-word phrasing are what the rewrite of D15 removed.

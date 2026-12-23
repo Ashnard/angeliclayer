@@ -141,6 +141,8 @@ def width(line, entry):
     return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
 
 
+BOX_PX, BOX_LINES, LAST_PX = 176, 3, 168  # the dialogue box; the page arrow covers the end of its third line
+LONG_TESTS = {"u044fd0_01", "u045104_00"}  # the developers' line-break tests: never shown, longer than the box
 _MENU = []  # [slots by row id, Metrics], loaded once; empty dict without the ROM
 
 
@@ -163,7 +165,16 @@ def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
     if (found := menu_problem(entry, en)) is not None:  # pixels decide; the cell limit is for dialogue
         return [found] if found else []
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
+    if entry.get("max") and not en.startswith("[C]") and entry["id"] not in LONG_TESTS and _MENU[1]:
+        found = []
+        for page in en.split("[p!]"):  # dialogue is drawn in variable-width letters: count pixels
+            px = _MENU[1].widths(page.removesuffix(NEWLINE))
+            found += [f"{max(px)} px, the box holds {BOX_PX}"] if max(px) > BOX_PX else []
+            found += [f"{len(px)} lines, the box holds {BOX_LINES}"] if len(px) > BOX_LINES else []
+            found += [f"line 3 is {px[2]} px, the page arrow covers it from {LAST_PX}"] if len(px) == 3 and px[2] > LAST_PX else []
+        return found
+    # [C] prompts are drawn one cell per letter, and so is everything in the original font
+    if en.startswith("[C]") and entry.get("max") and max(width(line, entry) for line in lines(en)) > int(entry["max"]):
         return [f"over the {entry['max']} limit"]
     return []
 

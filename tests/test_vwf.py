@@ -36,6 +36,10 @@ class VWF(unittest.TestCase):
         self.assertLessEqual(len(code), vwf.MINX_ADDR - vwf.HOOK_ADDR)
         self.assertEqual(out[ho:ho + len(code)], code)
 
+    def test_lines_are_not_cut_after_22_letters(self):
+        self.assertEqual(self.rom[vwf.LINE_CELLS], 22)
+        self.assertGreater(vwf.apply(self.rom)[vwf.LINE_CELLS], 176 // 3)  # more letters than a line can hold
+
     def test_glyph_ink_rows_fit_three_line_box_interior(self):
         # Hook shifts glyphs up 1 px and clears only interior rows 114..157; every glyph's ink must
         # source-fit rows 3..14 (dest 2..13) so 3 lines land at 114..125, 130..141, 146..157.

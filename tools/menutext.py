@@ -84,9 +84,7 @@ class Metrics:
     """Text widths in pixels, as the hook computes them."""
 
     def __init__(self, rom: bytes):
-        if lang.spanish():
-            rom = vwf.add_letters(rom)
-        adv = vwf.build_tables(rom)[2]
+        adv = vwf.build_tables(vwf.add_letters(rom))[2]
         self.wide = {}
         for i, code in enumerate(struct.unpack_from("<512H", rom, vwf.CHART)):
             self.wide.setdefault(code.to_bytes(2, "little"), adv[i])
